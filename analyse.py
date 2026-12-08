@@ -25,11 +25,11 @@ def analyse_main():
     current_year = 2026
     df = load_single_file(DATASET_DIR / f"QualiData_{current_year}.csv")
 
-    df_cleaned = load_single_file(DATASET_DIR / f"QualiData_{current_year}_cleaned.csv")
-    # df_cleaned = delete_anomalies(df, current_year)
+    # df_cleaned = load_single_file(DATASET_DIR / f"QualiData_{current_year}_cleaned.csv")
+    df_cleaned = delete_anomalies(df, current_year)
 
-    correlation_heatmap(df_cleaned)
-    # show_central_tendency(df_cleaned)
+    # correlation_heatmap(df_cleaned)
+    show_central_tendency(df_cleaned)
     # show_variability_metrics(df_cleaned)
     # bootstrap_analyze(df_cleaned["LapTime"], n_iterations=1000)
     # correlation_analyze(df_cleaned)

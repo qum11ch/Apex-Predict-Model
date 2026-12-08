@@ -4289,6 +4289,9 @@ HAR,Toro Rosso,65.366,2018,25.2,38.8,933.9,False,32.8,1.0,19.0,15.75,14.88,False
 ERI,Sauber,65.924,2018,24.9,45.8,933.7,False,34.9,2.0,13.0,17.5,16.19,False,WideAero,10,10.0,False,-1.31,4,4.318,0.15,Q1,red_bull_ring,Ferrari
 ERI,Sauber,65.479,2018,24.9,45.3,933.7,False,34.9,2.0,13.0,17.5,16.19,False,WideAero,10,10.0,False,-1.31,4,4.318,0.15,Q1,red_bull_ring,Ferrari
 HAM,Mercedes,64.567,2018,25.1,42.1,933.6,False,36.0,145.0,237.0,2.5,3.12,False,WideAero,10,10.9,False,0.62,11,4.318,0.61,Q2,red_bull_ring,Mercedes
+RAI,Ferrari,63.985,2018,24.5,41.2,933.6,False,32.9,83.0,214.0,3.88,2.88,False,WideAero,10,8.4,False,-1.0,15,4.318,0.39,Q2,red_bull_ring,Ferrari
+VER,Red Bull Racing,64.001,2018,24.6,41.9,933.7,False,32.9,68.0,164.0,7.62,6.19,False,WideAero,10,8.3,False,-1.43,3,4.318,0.41,Q2,red_bull_ring,Renault
+GRO,Haas F1 Team,64.059,2018,24.6,43.1,933.7,False,31.8,0.0,27.0,13.5,12.06,False,WideAero,10,7.2,False,-1.44,7,4.318,0.0,Q2,red_bull_ring,Ferrari
 RIC,Red Bull Racing,65.114,2018,24.4,41.1,933.7,False,31.8,96.0,164.0,4.75,6.19,False,WideAero,10,7.4,False,1.44,7,4.318,0.59,Q2,red_bull_ring,Renault
 RIC,Red Bull Racing,64.567,2018,24.2,40.2,933.7,True,31.9,96.0,164.0,4.75,6.19,False,WideAero,10,7.7,False,1.44,7,4.318,0.59,Q2,red_bull_ring,Renault
 RIC,Red Bull Racing,64.403,2018,25.2,39.8,933.8,False,33.0,96.0,164.0,4.75,6.19,False,WideAero,10,7.8,False,1.44,7,4.318,0.59,Q2,red_bull_ring,Renault
@@ -4307,10 +4310,16 @@ ALO,McLaren,65.324,2018,24.6,41.9,933.7,False,32.9,32.0,40.0,11.88,12.94,False,W
 STR,Williams,65.726,2018,25.1,40.7,933.7,False,33.1,4.0,4.0,17.12,16.88,False,WideAero,10,8.0,False,-0.24,1,4.318,1.0,Q2,red_bull_ring,Mercedes
 STR,Williams,65.286,2018,25.2,39.8,933.8,False,33.0,4.0,4.0,17.12,16.88,False,WideAero,10,7.8,False,-0.24,1,4.318,1.0,Q2,red_bull_ring,Mercedes
 VET,Ferrari,64.26,2018,24.9,37.6,933.9,False,32.0,131.0,214.0,1.88,2.88,False,WideAero,10,7.1,False,1.0,11,4.318,0.61,Q3,red_bull_ring,Ferrari
+RAI,Ferrari,63.982,2018,24.5,38.4,933.9,False,31.4,83.0,214.0,3.88,2.88,False,WideAero,10,6.9,False,-1.0,15,4.318,0.39,Q3,red_bull_ring,Ferrari
+VER,Red Bull Racing,64.061,2018,24.7,43.0,933.8,False,35.8,68.0,164.0,7.62,6.19,False,WideAero,10,11.1,False,-1.43,3,4.318,0.41,Q3,red_bull_ring,Renault
+VER,Red Bull Racing,63.925,2018,25.1,42.1,933.6,False,36.0,68.0,164.0,7.62,6.19,False,WideAero,10,10.9,False,-1.43,3,4.318,0.41,Q3,red_bull_ring,Renault
+GRO,Haas F1 Team,63.892,2018,25.5,39.4,933.6,False,36.2,0.0,27.0,13.5,12.06,False,WideAero,10,10.7,False,-1.44,7,4.318,0.0,Q3,red_bull_ring,Ferrari
 GRO,Haas F1 Team,64.079,2018,25.1,42.2,933.7,False,34.5,0.0,27.0,13.5,12.06,False,WideAero,10,9.4,False,-1.44,7,4.318,0.0,Q3,red_bull_ring,Ferrari
 RIC,Red Bull Racing,64.252,2018,25.0,42.7,933.6,False,34.1,96.0,164.0,4.75,6.19,False,WideAero,10,9.1,False,1.44,7,4.318,0.59,Q3,red_bull_ring,Renault
+RIC,Red Bull Racing,63.996,2018,24.9,42.6,933.7,False,34.2,96.0,164.0,4.75,6.19,False,WideAero,10,9.3,False,1.44,7,4.318,0.59,Q3,red_bull_ring,Renault
 RIC,Red Bull Racing,64.075,2018,24.5,41.0,933.6,False,33.0,96.0,164.0,4.75,6.19,False,WideAero,10,8.5,False,1.44,7,4.318,0.59,Q3,red_bull_ring,Renault
 MAG,Haas F1 Team,64.764,2018,24.5,41.6,933.6,False,32.9,27.0,27.0,10.62,12.06,False,WideAero,10,8.4,False,1.44,3,4.318,1.0,Q3,red_bull_ring,Ferrari
+MAG,Haas F1 Team,64.051,2018,24.6,41.9,933.7,False,32.9,27.0,27.0,10.62,12.06,False,WideAero,10,8.3,False,1.44,3,4.318,1.0,Q3,red_bull_ring,Ferrari
 SAI,Renault,64.905,2018,25.2,38.8,933.9,False,32.8,28.0,62.0,8.88,9.31,False,WideAero,10,7.6,False,0.43,3,4.318,0.45,Q3,red_bull_ring,Renault
 SAI,Renault,64.725,2018,25.4,38.5,933.9,False,32.7,28.0,62.0,8.88,9.31,False,WideAero,10,7.3,False,0.43,3,4.318,0.45,Q3,red_bull_ring,Renault
 HUL,Renault,65.019,2018,25.5,37.1,933.9,False,32.6,34.0,62.0,9.75,9.31,False,WideAero,10,7.1,False,-0.44,7,4.318,0.55,Q3,red_bull_ring,Renault
@@ -4376,12 +4385,18 @@ KUB,Williams,67.074,2019,30.3,25.9,941.7,False,50.0,0.0,0.0,19.5,19.0,False,Wide
 KUB,Williams,66.631,2019,30.4,25.8,941.7,False,49.6,0.0,0.0,19.5,19.0,False,WideAero,10,19.2,False,-0.5,5,4.318,0.5,Q1,red_bull_ring,Mercedes
 KUB,Williams,66.206,2019,29.9,27.0,941.9,False,52.6,0.0,0.0,19.5,19.0,False,WideAero,10,22.7,False,-0.5,5,4.318,0.5,Q1,red_bull_ring,Mercedes
 HAM,Mercedes,64.157,2019,29.3,27.6,942.0,False,51.0,187.0,338.0,1.75,2.06,False,WideAero,10,21.7,False,0.31,12,4.318,0.55,Q2,red_bull_ring,Mercedes
+HAM,Mercedes,63.896,2019,29.1,28.8,942.0,False,50.7,187.0,338.0,1.75,2.06,False,WideAero,10,21.6,False,0.31,12,4.318,0.55,Q2,red_bull_ring,Mercedes
+BOT,Mercedes,63.936,2019,30.1,25.6,941.9,False,51.3,151.0,338.0,2.38,2.06,False,WideAero,10,21.2,False,-0.32,6,4.318,0.45,Q2,red_bull_ring,Mercedes
+BOT,Mercedes,63.899,2019,29.9,25.7,941.9,False,50.9,151.0,338.0,2.38,2.06,False,WideAero,10,21.0,False,-0.32,6,4.318,0.45,Q2,red_bull_ring,Mercedes
+BOT,Mercedes,63.863,2019,30.1,25.8,941.9,False,51.0,151.0,338.0,2.38,2.06,False,WideAero,10,20.9,False,-0.32,6,4.318,0.45,Q2,red_bull_ring,Mercedes
 MAG,Haas F1 Team,64.466,2019,30.4,26.1,941.7,False,51.2,14.0,16.0,9.25,10.31,False,WideAero,10,20.8,False,1.06,4,4.318,0.88,Q2,red_bull_ring,Ferrari
 NOR,McLaren,64.211,2019,30.9,23.8,941.9,False,50.8,14.0,40.0,9.5,10.12,False,WideAero,10,19.9,False,0.62,0,4.318,0.35,Q2,red_bull_ring,Renault
 RAI,Alfa Romeo Racing,64.222,2019,30.9,24.3,941.9,False,50.7,19.0,19.0,13.38,12.56,False,WideAero,10,19.8,False,-0.82,16,4.318,1.0,Q2,red_bull_ring,Ferrari
+RAI,Alfa Romeo Racing,64.056,2019,30.5,25.5,941.8,False,50.3,19.0,19.0,13.38,12.56,False,WideAero,10,19.8,False,-0.82,16,4.318,1.0,Q2,red_bull_ring,Ferrari
 GIO,Alfa Romeo Racing,64.285,2019,30.1,26.4,941.8,False,49.9,0.0,19.0,13.43,12.56,False,WideAero,10,19.8,False,-0.87,1,4.318,0.0,Q2,red_bull_ring,Ferrari
 GIO,Alfa Romeo Racing,64.194,2019,29.5,27.2,941.8,False,50.1,0.0,19.0,13.43,12.56,False,WideAero,10,20.6,False,-0.87,1,4.318,0.0,Q2,red_bull_ring,Ferrari
 GAS,Red Bull Racing,64.167,2019,29.1,27.8,941.7,False,50.3,37.0,137.0,10.12,7.56,False,WideAero,10,21.2,False,-2.56,2,4.318,0.27,Q2,red_bull_ring,Honda
+GAS,Red Bull Racing,63.988,2019,29.8,26.8,941.9,False,50.3,37.0,137.0,10.12,7.56,False,WideAero,10,20.5,False,-2.56,2,4.318,0.27,Q2,red_bull_ring,Honda
 GRO,Haas F1 Team,64.759,2019,29.6,27.7,941.9,False,50.0,2.0,16.0,11.38,10.31,False,WideAero,10,20.4,False,-1.07,8,4.318,0.12,Q2,red_bull_ring,Ferrari
 GRO,Haas F1 Team,64.491,2019,28.9,27.4,941.7,False,50.1,2.0,16.0,11.38,10.31,False,WideAero,10,21.2,False,-1.07,8,4.318,0.12,Q2,red_bull_ring,Ferrari
 GRO,Haas F1 Team,64.49,2019,29.5,27.1,941.7,False,50.1,2.0,16.0,11.38,10.31,False,WideAero,10,20.6,False,-1.07,8,4.318,0.12,Q2,red_bull_ring,Ferrari
@@ -4390,6 +4405,8 @@ HUL,Renault,64.563,2019,30.3,25.9,941.7,False,50.0,16.0,32.0,12.38,10.56,False,W
 ALB,Toro Rosso,64.665,2019,30.3,25.9,941.7,False,49.6,7.0,17.0,12.0,11.0,False,WideAero,10,19.3,False,-1.0,0,4.318,0.41,Q2,red_bull_ring,Honda
 ALB,Toro Rosso,65.073,2019,29.6,28.3,942.0,False,52.4,7.0,17.0,12.0,11.0,False,WideAero,10,22.8,False,-1.0,0,4.318,0.41,Q2,red_bull_ring,Honda
 RIC,Renault,64.79,2019,29.9,27.0,941.9,False,52.6,16.0,32.0,8.75,10.56,False,WideAero,10,22.7,False,1.81,8,4.318,0.5,Q2,red_bull_ring,Renault
+HAM,Mercedes,63.9,2019,29.4,26.9,942.0,False,51.9,187.0,338.0,1.75,2.06,False,WideAero,10,22.5,False,0.31,12,4.318,0.55,Q3,red_bull_ring,Mercedes
+VER,Red Bull Racing,63.861,2019,30.1,25.4,941.9,False,51.9,100.0,137.0,5.0,7.56,False,WideAero,10,21.8,False,2.56,4,4.318,0.73,Q3,red_bull_ring,Honda
 MAG,Haas F1 Team,65.22,2019,30.1,26.4,941.8,False,49.9,14.0,16.0,9.25,10.31,False,WideAero,10,19.8,False,1.06,4,4.318,0.88,Q3,red_bull_ring,Ferrari
 MAG,Haas F1 Team,64.072,2019,29.5,27.2,941.8,False,50.1,14.0,16.0,9.25,10.31,False,WideAero,10,20.6,False,1.06,4,4.318,0.88,Q3,red_bull_ring,Ferrari
 NOR,McLaren,64.793,2019,29.0,27.9,941.8,False,50.1,14.0,40.0,9.5,10.12,False,WideAero,10,21.1,False,0.62,0,4.318,0.35,Q3,red_bull_ring,Renault
@@ -4406,6 +4423,7 @@ HAM,Mercedes,65.071,2020,24.6,34.7,940.7,False,49.5,413.0,739.0,2.29,2.64,False,
 HAM,Mercedes,64.435,2020,24.7,33.4,940.7,False,50.4,413.0,739.0,2.29,2.64,False,WideAero,10,25.7,False,0.35,13,4.318,0.56,Q1,red_bull_ring,Mercedes
 HAM,Mercedes,64.198,2020,24.5,34.4,940.8,False,50.2,413.0,739.0,2.29,2.64,False,WideAero,10,25.7,False,0.35,13,4.318,0.56,Q1,red_bull_ring,Mercedes
 VER,Red Bull Racing,64.326,2020,24.3,35.5,940.6,False,49.5,278.0,417.0,4.57,6.6,False,WideAero,10,25.2,False,2.03,5,4.318,0.67,Q1,red_bull_ring,Honda
+VER,Red Bull Racing,64.024,2020,24.9,34.9,940.7,False,48.0,278.0,417.0,4.57,6.6,False,WideAero,10,23.1,False,2.03,5,4.318,0.67,Q1,red_bull_ring,Honda
 NOR,McLaren,64.606,2020,23.7,35.1,940.6,False,48.6,49.0,145.0,9.43,9.86,False,WideAero,10,24.9,False,0.43,1,4.318,0.34,Q1,red_bull_ring,Renault
 ALB,Red Bull Racing,64.661,2020,23.6,35.4,940.5,False,48.4,92.0,417.0,10.55,6.6,False,WideAero,10,24.8,False,-3.95,1,4.318,0.22,Q1,red_bull_ring,Honda
 ALB,Red Bull Racing,64.853,2020,24.0,35.1,940.6,False,47.9,92.0,417.0,10.55,6.6,False,WideAero,10,23.9,False,-3.95,1,4.318,0.22,Q1,red_bull_ring,Honda
@@ -4451,11 +4469,19 @@ LAT,Williams,66.103,2020,23.6,35.4,940.5,False,48.4,0.0,1.0,0.0,18.9,False,WideA
 LAT,Williams,66.211,2020,24.6,33.7,940.6,False,48.4,0.0,1.0,0.0,18.9,False,WideAero,10,23.8,False,0.0,0,4.318,0.0,Q1,red_bull_ring,Mercedes
 LAT,Williams,65.757,2020,24.9,34.1,940.6,False,48.9,0.0,1.0,0.0,18.9,False,WideAero,10,24.0,False,0.0,0,4.318,0.0,Q1,red_bull_ring,Mercedes
 VER,Red Bull Racing,64.095,2020,25.0,33.4,940.5,False,48.9,278.0,417.0,4.57,6.6,False,WideAero,10,23.9,False,2.03,5,4.318,0.67,Q2,red_bull_ring,Honda
+VER,Red Bull Racing,64.0,2020,25.1,34.0,940.5,False,49.2,278.0,417.0,4.57,6.6,False,WideAero,10,24.1,False,2.03,5,4.318,0.67,Q2,red_bull_ring,Honda
 VER,Red Bull Racing,66.861,2020,25.6,33.7,940.5,False,49.2,278.0,417.0,4.57,6.6,False,WideAero,10,23.6,False,2.03,5,4.318,0.67,Q2,red_bull_ring,Honda
+NOR,McLaren,63.94,2020,25.1,33.3,940.4,False,48.8,49.0,145.0,9.43,9.86,False,WideAero,10,23.7,False,0.43,1,4.318,0.34,Q2,red_bull_ring,Renault
 ALB,Red Bull Racing,64.464,2020,24.3,36.9,940.8,False,50.4,92.0,417.0,10.55,6.6,False,WideAero,10,26.1,False,-3.95,1,4.318,0.22,Q2,red_bull_ring,Honda
+PER,Racing Point,63.982,2020,24.8,34.1,940.8,False,48.7,52.0,73.0,13.33,14.5,False,WideAero,10,23.9,False,1.17,9,4.318,0.71,Q2,red_bull_ring,Mercedes
+PER,Racing Point,63.86,2020,24.6,34.7,940.7,False,49.5,52.0,73.0,13.33,14.5,False,WideAero,10,24.9,False,1.17,9,4.318,0.71,Q2,red_bull_ring,Mercedes
+LEC,Ferrari,64.057,2020,24.5,34.0,940.6,False,50.3,264.0,504.0,4.0,4.19,False,WideAero,10,25.8,False,0.19,2,4.318,0.52,Q2,red_bull_ring,Ferrari
 LEC,Ferrari,64.041,2020,24.6,34.0,940.7,False,49.9,264.0,504.0,4.0,4.19,False,WideAero,10,25.3,False,0.19,2,4.318,0.52,Q2,red_bull_ring,Ferrari
 SAI,McLaren,64.108,2020,24.3,35.5,940.6,False,49.5,96.0,145.0,10.29,9.86,False,WideAero,10,25.2,False,-0.43,5,4.318,0.66,Q2,red_bull_ring,Renault
+SAI,McLaren,63.971,2020,23.7,35.1,940.6,False,48.6,96.0,145.0,10.29,9.86,False,WideAero,10,24.9,False,-0.43,5,4.318,0.66,Q2,red_bull_ring,Renault
+STR,Racing Point,63.955,2020,23.6,35.4,940.5,False,48.4,21.0,73.0,15.67,14.5,False,WideAero,10,24.8,False,-1.17,3,4.318,0.29,Q2,red_bull_ring,Mercedes
 STR,Racing Point,64.235,2020,24.0,35.1,940.6,False,47.9,21.0,73.0,15.67,14.5,False,WideAero,10,23.9,False,-1.17,3,4.318,0.29,Q2,red_bull_ring,Mercedes
+RIC,Renault,64.023,2020,24.8,34.0,940.5,False,49.0,54.0,91.0,10.52,10.76,False,WideAero,10,24.2,False,0.24,9,4.318,0.59,Q2,red_bull_ring,Renault
 RIC,Renault,64.118,2020,24.4,34.5,940.5,False,48.1,54.0,91.0,10.52,10.76,False,WideAero,10,23.7,False,0.24,9,4.318,0.59,Q2,red_bull_ring,Renault
 VET,Ferrari,64.331,2020,24.4,35.2,940.5,False,48.4,240.0,504.0,4.38,4.19,False,WideAero,10,24.0,False,-0.19,13,4.318,0.48,Q2,red_bull_ring,Ferrari
 VET,Ferrari,64.206,2020,25.0,33.4,940.5,False,48.9,240.0,504.0,4.38,4.19,False,WideAero,10,23.9,False,-0.19,13,4.318,0.48,Q2,red_bull_ring,Ferrari
@@ -4467,8 +4493,12 @@ OCO,Renault,64.893,2020,24.4,35.4,940.7,False,48.9,0.0,91.0,0.0,10.76,False,Wide
 OCO,Renault,64.643,2020,24.8,34.1,940.8,False,48.7,0.0,91.0,0.0,10.76,False,WideAero,10,23.9,False,0.0,4,4.318,0.0,Q2,red_bull_ring,Renault
 GRO,Haas F1 Team,65.022,2020,24.6,34.7,940.7,False,49.5,8.0,28.0,11.95,11.81,False,WideAero,10,24.9,False,-0.14,9,4.318,0.29,Q2,red_bull_ring,Ferrari
 GRO,Haas F1 Team,64.691,2020,24.5,34.0,940.6,False,50.3,8.0,28.0,11.95,11.81,False,WideAero,10,25.8,False,-0.14,9,4.318,0.29,Q2,red_bull_ring,Ferrari
+ALB,Red Bull Racing,63.868,2020,24.4,34.5,940.5,False,48.1,92.0,417.0,10.55,6.6,False,WideAero,10,23.7,False,-3.95,1,4.318,0.22,Q3,red_bull_ring,Honda
 PER,Racing Point,64.141,2020,25.0,33.4,940.5,False,48.9,52.0,73.0,13.33,14.5,False,WideAero,10,23.9,False,1.17,9,4.318,0.71,Q3,red_bull_ring,Mercedes
+PER,Racing Point,63.868,2020,25.2,34.5,940.5,False,49.2,52.0,73.0,13.33,14.5,False,WideAero,10,24.0,False,1.17,9,4.318,0.71,Q3,red_bull_ring,Mercedes
 LEC,Ferrari,64.539,2020,25.6,33.7,940.5,False,49.2,264.0,504.0,4.0,4.19,False,WideAero,10,23.6,False,0.19,2,4.318,0.52,Q3,red_bull_ring,Ferrari
+SAI,McLaren,63.971,2020,24.8,34.6,940.5,False,48.8,96.0,145.0,10.29,9.86,False,WideAero,10,24.0,False,-0.43,5,4.318,0.66,Q3,red_bull_ring,Renault
+STR,Racing Point,64.029,2020,24.4,35.4,940.7,False,48.9,21.0,73.0,15.67,14.5,False,WideAero,10,24.5,False,-1.17,3,4.318,0.29,Q3,red_bull_ring,Mercedes
 VER,Red Bull Racing,64.249,2021,25.0,28.7,936.4,False,51.9,156.0,252.0,2.0,4.12,False,WideAero,10,26.9,False,2.12,6,4.318,0.62,Q1,red_bull_ring,Honda
 NOR,McLaren,64.748,2021,25.1,28.0,936.6,False,52.2,86.0,120.0,6.62,8.5,False,WideAero,10,27.1,False,1.88,2,4.318,0.72,Q1,red_bull_ring,Mercedes
 NOR,McLaren,64.345,2021,25.2,28.3,936.6,False,52.3,86.0,120.0,6.62,8.5,False,WideAero,10,27.1,False,1.88,2,4.318,0.72,Q1,red_bull_ring,Mercedes
@@ -4516,6 +4546,7 @@ MAZ,Haas F1 Team,67.106,2021,25.7,27.1,936.3,False,51.8,0.0,0.0,19.25,17.44,Fals
 MAZ,Haas F1 Team,66.282,2021,25.9,27.7,936.2,False,52.3,0.0,0.0,19.25,17.44,False,WideAero,10,26.4,False,-1.81,0,4.318,0.5,Q1,red_bull_ring,Ferrari
 MAZ,Haas F1 Team,65.951,2021,25.7,26.7,936.2,False,52.1,0.0,0.0,19.25,17.44,False,WideAero,10,26.4,False,-1.81,0,4.318,0.5,Q1,red_bull_ring,Ferrari
 VER,Red Bull Racing,64.208,2021,25.9,26.9,936.2,False,52.1,156.0,252.0,2.0,4.12,False,WideAero,10,26.2,False,2.12,6,4.318,0.62,Q2,red_bull_ring,Honda
+VER,Red Bull Racing,63.927,2021,26.0,27.2,936.3,False,51.8,156.0,252.0,2.0,4.12,False,WideAero,10,25.8,False,2.12,6,4.318,0.62,Q2,red_bull_ring,Honda
 NOR,McLaren,64.483,2021,25.5,27.2,936.1,False,50.5,86.0,120.0,6.62,8.5,False,WideAero,10,25.0,False,1.88,2,4.318,0.72,Q2,red_bull_ring,Mercedes
 NOR,McLaren,64.415,2021,25.7,27.2,936.1,False,49.9,86.0,120.0,6.62,8.5,False,WideAero,10,24.2,False,1.88,2,4.318,0.72,Q2,red_bull_ring,Mercedes
 PER,Red Bull Racing,64.554,2021,25.8,27.2,936.1,False,49.9,96.0,252.0,6.25,4.12,False,WideAero,10,24.1,False,-2.13,10,4.318,0.38,Q2,red_bull_ring,Honda
@@ -4543,8 +4574,12 @@ RIC,McLaren,64.719,2021,25.0,28.7,936.4,False,51.9,34.0,120.0,10.38,8.5,False,Wi
 ALO,Alpine,64.856,2021,25.2,28.3,936.6,False,52.3,19.0,31.0,11.38,11.12,False,WideAero,10,27.1,False,-0.26,17,4.318,0.61,Q2,red_bull_ring,Renault
 ALO,Alpine,64.97,2021,25.4,27.6,936.4,False,52.3,19.0,31.0,11.38,11.12,False,WideAero,10,26.9,False,-0.26,17,4.318,0.61,Q2,red_bull_ring,Renault
 GIO,Alfa Romeo Racing,65.083,2021,25.6,27.8,936.4,False,52.3,1.0,2.0,14.12,14.88,False,WideAero,10,26.7,False,0.76,3,4.318,0.5,Q2,red_bull_ring,Ferrari
+NOR,McLaren,63.958,2021,25.8,26.4,936.3,False,51.7,86.0,120.0,6.62,8.5,False,WideAero,10,25.9,False,1.88,2,4.318,0.72,Q3,red_bull_ring,Mercedes
 PER,Red Bull Racing,64.218,2021,25.7,27.2,936.2,False,52.0,96.0,252.0,6.25,4.12,False,WideAero,10,26.3,False,-2.13,10,4.318,0.38,Q3,red_bull_ring,Honda
+PER,Red Bull Racing,63.99,2021,25.9,27.7,936.2,False,52.3,96.0,252.0,6.25,4.12,False,WideAero,10,26.4,False,-2.13,10,4.318,0.38,Q3,red_bull_ring,Honda
+HAM,Mercedes,64.014,2021,25.7,26.7,936.2,False,52.1,138.0,212.0,2.5,3.31,False,WideAero,10,26.4,False,0.81,14,4.318,0.65,Q3,red_bull_ring,Mercedes
 HAM,Mercedes,64.127,2021,25.9,26.9,936.2,False,52.1,138.0,212.0,2.5,3.31,False,WideAero,10,26.2,False,0.81,14,4.318,0.65,Q3,red_bull_ring,Mercedes
+BOT,Mercedes,64.049,2021,26.0,27.2,936.3,False,51.8,74.0,212.0,4.12,3.31,False,WideAero,10,25.8,False,-0.81,8,4.318,0.35,Q3,red_bull_ring,Mercedes
 BOT,Mercedes,64.282,2021,25.5,27.2,936.1,False,50.5,74.0,212.0,4.12,3.31,False,WideAero,10,25.0,False,-0.81,8,4.318,0.35,Q3,red_bull_ring,Mercedes
 GAS,AlphaTauri,64.489,2021,25.5,27.4,936.1,False,49.9,37.0,46.0,6.62,10.5,False,WideAero,10,24.4,False,3.88,4,4.318,0.8,Q3,red_bull_ring,Honda
 GAS,AlphaTauri,64.107,2021,25.8,27.2,936.1,False,49.9,37.0,46.0,6.62,10.5,False,WideAero,10,24.1,False,3.88,4,4.318,0.8,Q3,red_bull_ring,Honda
@@ -4631,7 +4666,9 @@ RIC,McLaren,64.808,2021,26.5,28.2,938.5,False,53.2,34.0,110.0,10.0,8.5,False,Wid
 VET,Aston Martin,64.875,2021,26.3,28.3,938.5,False,53.2,30.0,40.0,12.14,13.14,False,WideAero,10,26.9,False,1.0,14,4.318,0.75,Q2,red_bull_ring,Mercedes
 GIO,Alfa Romeo Racing,65.406,2021,26.1,28.2,938.4,False,51.3,1.0,2.0,14.0,14.64,False,WideAero,10,25.2,False,0.64,3,4.318,0.5,Q2,red_bull_ring,Ferrari
 GIO,Alfa Romeo Racing,64.913,2021,26.0,26.6,938.4,False,51.6,1.0,2.0,14.0,14.64,False,WideAero,10,25.6,False,0.64,3,4.318,0.5,Q2,red_bull_ring,Ferrari
+VER,Red Bull Racing,63.919,2021,25.6,28.2,938.7,False,55.0,131.0,215.0,2.14,4.29,False,WideAero,10,29.4,False,2.15,6,4.318,0.61,Q3,red_bull_ring,Honda
 BOT,Mercedes,64.311,2021,25.6,27.9,938.7,False,55.2,59.0,178.0,4.43,3.43,False,WideAero,10,29.6,False,-1.0,8,4.318,0.33,Q3,red_bull_ring,Mercedes
+BOT,Mercedes,64.035,2021,25.8,28.7,938.8,False,56.0,59.0,178.0,4.43,3.43,False,WideAero,10,30.2,False,-1.0,8,4.318,0.33,Q3,red_bull_ring,Mercedes
 HAM,Mercedes,64.205,2021,25.7,29.0,938.6,False,56.0,119.0,178.0,2.43,3.43,False,WideAero,10,30.3,False,1.0,14,4.318,0.67,Q3,red_bull_ring,Mercedes
 HAM,Mercedes,64.067,2021,25.8,29.8,938.7,False,56.0,119.0,178.0,2.43,3.43,False,WideAero,10,30.2,False,1.0,14,4.318,0.67,Q3,red_bull_ring,Mercedes
 NOR,McLaren,64.244,2021,25.7,28.8,938.7,False,50.4,76.0,110.0,7.0,8.5,False,WideAero,10,24.7,False,1.5,2,4.318,0.69,Q3,red_bull_ring,Mercedes
@@ -5773,6 +5810,7 @@ SAI,Renault,104.489,2018,14.3,59.5,965.0,True,23.4,30.0,82.0,9.08,9.5,False,Wide
 SAI,Renault,104.577,2018,13.2,66.8,964.9,True,20.7,30.0,82.0,9.08,9.5,False,WideAero,19,7.5,False,0.42,3,7.004,0.37,Q1,spa,Renault
 ALO,McLaren,104.917,2018,12.7,67.8,964.9,False,20.2,44.0,52.0,12.0,13.54,False,WideAero,19,7.5,False,1.54,16,7.004,0.85,Q1,spa,Renault
 ALO,McLaren,104.93,2018,12.5,73.2,965.0,False,20.2,44.0,52.0,12.0,13.54,False,WideAero,19,7.7,True,1.54,16,7.004,0.85,Q1,spa,Renault
+SIR,Williams,105.85,2018,12.4,71.5,965.1,False,20.1,0.0,4.0,16.75,16.92,False,WideAero,19,7.7,True,0.17,0,7.004,0.0,Q1,spa,Mercedes
 SIR,Williams,104.998,2018,15.2,52.9,964.5,False,26.8,0.0,4.0,16.75,16.92,False,WideAero,19,11.6,False,0.17,0,7.004,0.0,Q1,spa,Mercedes
 STR,Williams,105.593,2018,15.2,54.1,964.4,False,26.9,4.0,4.0,17.08,16.92,False,WideAero,19,11.7,False,-0.16,1,7.004,1.0,Q1,spa,Mercedes
 STR,Williams,105.134,2018,14.7,54.5,964.5,False,26.4,4.0,4.0,17.08,16.92,False,WideAero,19,11.7,False,-0.16,1,7.004,1.0,Q1,spa,Mercedes
@@ -5792,13 +5830,21 @@ GAS,Toro Rosso,103.844,2018,15.1,52.0,964.6,False,25.6,26.0,28.0,13.42,14.67,Fal
 HAR,Toro Rosso,103.865,2018,14.8,53.2,964.6,False,25.3,2.0,28.0,15.92,14.67,False,WideAero,19,10.5,False,-1.25,1,7.004,0.07,Q2,spa,Honda
 LEC,Sauber,104.161,2018,14.3,59.5,965.0,True,23.4,13.0,18.0,13.92,15.38,False,WideAero,19,9.1,False,1.46,0,7.004,0.72,Q2,spa,Ferrari
 ERI,Sauber,104.301,2018,12.5,70.7,965.0,False,20.0,5.0,18.0,16.83,15.38,False,WideAero,19,7.5,True,-1.45,4,7.004,0.28,Q2,spa,Ferrari
+GAS,Toro Rosso,106.435,2019,28.9,37.8,964.5,False,41.4,63.0,244.0,8.75,6.46,False,WideAero,19,12.5,False,-2.29,2,7.004,0.26,Q1,spa,Honda
 PER,Racing Point,105.732,2019,29.2,36.1,964.2,False,41.4,13.0,31.0,13.25,15.12,False,WideAero,19,12.2,False,1.87,8,7.004,0.42,Q1,spa,Mercedes
 LEC,Ferrari,103.587,2019,29.0,36.6,964.3,False,41.4,132.0,288.0,5.33,5.46,False,WideAero,19,12.4,False,0.13,1,7.004,0.46,Q1,spa,Ferrari
+STR,Racing Point,106.0,2019,29.1,35.5,964.1,False,41.4,18.0,31.0,17.0,15.12,False,WideAero,19,12.3,False,-1.88,2,7.004,0.58,Q1,spa,Mercedes
+MAG,Haas F1 Team,105.839,2019,29.5,35.8,964.2,False,42.0,18.0,26.0,10.17,10.54,False,WideAero,19,12.5,False,0.37,4,7.004,0.69,Q1,spa,Ferrari
 ALB,Red Bull Racing,105.528,2019,29.0,38.8,964.4,False,41.4,16.0,43.0,12.27,12.04,False,WideAero,19,12.4,False,-0.23,0,7.004,0.37,Q1,spa,Honda
+KVY,Toro Rosso,106.518,2019,29.2,36.1,964.2,False,41.4,27.0,43.0,12.83,12.04,False,WideAero,19,12.2,False,-0.79,4,7.004,0.63,Q1,spa,Honda
+HUL,Renault,105.899,2019,29.0,36.9,964.3,False,41.3,17.0,39.0,11.75,10.96,False,WideAero,19,12.3,False,-0.79,8,7.004,0.44,Q1,spa,Renault
 RIC,Renault,105.56,2019,29.1,35.5,964.1,False,41.4,22.0,39.0,10.17,10.96,False,WideAero,19,12.3,False,0.79,8,7.004,0.56,Q1,spa,Renault
 VER,Red Bull Racing,104.622,2019,29.5,35.8,964.2,False,42.0,181.0,244.0,4.17,6.46,False,WideAero,19,12.5,False,2.29,4,7.004,0.74,Q1,spa,Honda
+NOR,McLaren,106.154,2019,29.2,36.7,964.1,False,41.5,24.0,82.0,9.42,10.08,False,WideAero,19,12.3,False,0.66,0,7.004,0.29,Q1,spa,Renault
 HAM,Mercedes,105.26,2019,29.4,36.3,964.0,False,41.6,250.0,438.0,1.83,2.12,False,WideAero,19,12.2,False,0.29,12,7.004,0.57,Q1,spa,Mercedes
 VET,Ferrari,104.109,2019,29.4,35.2,964.0,False,41.4,156.0,288.0,5.58,5.46,False,WideAero,19,12.0,False,-0.12,12,7.004,0.54,Q1,spa,Ferrari
+SAI,McLaren,106.507,2019,29.2,35.5,964.0,False,41.1,58.0,82.0,10.75,10.08,False,WideAero,19,11.9,False,-0.67,4,7.004,0.71,Q1,spa,Renault
+RAI,Alfa Romeo Racing,105.842,2019,29.7,35.4,964.0,False,41.0,31.0,32.0,11.75,11.62,False,WideAero,19,11.3,False,-0.13,16,7.004,0.97,Q1,spa,Ferrari
 BOT,Mercedes,105.141,2019,29.4,35.4,963.8,False,40.6,188.0,438.0,2.42,2.12,False,WideAero,19,11.2,False,-0.3,6,7.004,0.43,Q1,spa,Mercedes
 GRO,Haas F1 Team,105.694,2019,29.2,35.7,963.8,False,40.7,8.0,26.0,10.92,10.54,False,WideAero,19,11.5,False,-0.38,8,7.004,0.31,Q1,spa,Ferrari
 GIO,Alfa Romeo Racing,105.637,2019,29.2,37.2,963.7,False,40.8,1.0,32.0,12.55,11.62,False,WideAero,19,11.6,False,-0.93,1,7.004,0.03,Q1,spa,Ferrari
@@ -5809,6 +5855,7 @@ LEC,Ferrari,102.938,2019,29.4,37.4,963.5,False,40.2,132.0,288.0,5.33,5.46,False,
 STR,Racing Point,105.047,2019,28.9,37.8,964.5,False,41.4,18.0,31.0,17.0,15.12,False,WideAero,19,12.5,False,-1.88,2,7.004,0.58,Q2,spa,Mercedes
 MAG,Haas F1 Team,105.149,2019,29.2,36.4,964.3,False,41.4,18.0,26.0,10.17,10.54,False,WideAero,19,12.2,False,0.37,4,7.004,0.69,Q2,spa,Ferrari
 MAG,Haas F1 Team,104.738,2019,29.0,36.6,964.3,False,41.4,18.0,26.0,10.17,10.54,False,WideAero,19,12.4,False,0.37,4,7.004,0.69,Q2,spa,Ferrari
+ALB,Red Bull Racing,105.799,2019,29.4,35.6,964.2,False,41.5,16.0,43.0,12.27,12.04,False,WideAero,19,12.1,False,-0.23,0,7.004,0.37,Q2,spa,Honda
 HUL,Renault,105.196,2019,29.4,36.3,964.0,False,41.6,17.0,39.0,11.75,10.96,False,WideAero,19,12.2,False,-0.79,8,7.004,0.44,Q2,spa,Renault
 HUL,Renault,104.549,2019,29.3,35.4,963.9,False,41.3,17.0,39.0,11.75,10.96,False,WideAero,19,12.0,False,-0.79,8,7.004,0.44,Q2,spa,Renault
 RIC,Renault,104.632,2019,29.2,35.5,964.0,False,41.1,22.0,39.0,10.17,10.96,False,WideAero,19,11.9,False,0.79,8,7.004,0.56,Q2,spa,Renault
@@ -5916,10 +5963,25 @@ VER,Red Bull Racing,104.581,2022,15.0,86.0,969.0,False,21.0,258.0,431.0,2.85,4.2
 SAI,Ferrari,105.05,2022,15.0,86.0,969.0,False,20.8,156.0,334.0,4.15,3.38,False,GroundEffect,19,5.8,True,-0.77,7,7.004,0.47,Q1,spa,Ferrari
 PER,Red Bull Racing,105.377,2022,15.0,85.0,969.0,False,20.8,173.0,431.0,5.62,4.23,False,GroundEffect,19,5.8,True,-1.39,11,7.004,0.4,Q1,spa,Honda RBPT
 LEC,Ferrari,105.572,2022,14.9,86.0,969.0,False,20.8,178.0,334.0,2.62,3.38,False,GroundEffect,19,5.9,True,0.76,4,7.004,0.53,Q1,spa,Ferrari
+OCO,Alpine,106.039,2022,15.2,84.0,969.0,False,20.7,58.0,99.0,10.92,9.5,False,GroundEffect,19,5.5,True,-1.42,6,7.004,0.59,Q1,spa,Renault
+ALO,Alpine,106.075,2022,15.2,84.0,969.0,False,20.9,41.0,99.0,8.08,9.5,False,GroundEffect,19,5.7,True,1.42,18,7.004,0.41,Q1,spa,Renault
+HAM,Mercedes,106.308,2022,15.5,83.0,969.0,False,20.9,146.0,304.0,7.31,6.96,False,GroundEffect,19,5.4,True,-0.35,15,7.004,0.48,Q1,spa,Mercedes
 HAM,Mercedes,105.736,2022,15.5,82.0,969.0,False,20.8,146.0,304.0,7.31,6.96,False,GroundEffect,19,5.3,True,-0.35,15,7.004,0.48,Q1,spa,Mercedes
+RUS,Mercedes,106.269,2022,15.0,86.0,969.0,False,21.0,158.0,304.0,6.62,6.96,False,GroundEffect,19,6.0,True,0.34,3,7.004,0.52,Q1,spa,Mercedes
+RUS,Mercedes,106.534,2022,14.9,86.0,969.2,False,20.8,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.9,True,0.34,3,7.004,0.52,Q1,spa,Mercedes
 RUS,Mercedes,105.65,2022,15.0,85.0,969.0,False,20.8,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.8,True,0.34,3,7.004,0.52,Q1,spa,Mercedes
+ALB,Williams,106.389,2022,14.9,86.0,969.0,False,20.7,3.0,3.0,16.0,17.23,False,GroundEffect,19,5.8,True,1.23,2,7.004,1.0,Q1,spa,Mercedes
 ALB,Williams,105.672,2022,15.2,84.0,969.0,False,20.7,3.0,3.0,16.0,17.23,False,GroundEffect,19,5.5,True,1.23,2,7.004,1.0,Q1,spa,Mercedes
+NOR,McLaren,106.23,2022,15.3,84.0,969.0,False,21.0,76.0,95.0,8.46,10.04,False,GroundEffect,19,5.7,True,1.58,3,7.004,0.8,Q1,spa,Mercedes
 NOR,McLaren,105.745,2022,15.5,84.0,969.0,False,21.2,76.0,95.0,8.46,10.04,False,GroundEffect,19,5.7,True,1.58,3,7.004,0.8,Q1,spa,Mercedes
+RIC,McLaren,106.212,2022,15.7,83.0,969.2,False,20.7,19.0,95.0,11.62,10.04,False,GroundEffect,19,5.0,True,-1.58,11,7.004,0.2,Q1,spa,Mercedes
+GAS,AlphaTauri,106.196,2022,15.5,83.0,969.0,False,20.9,16.0,27.0,12.54,13.08,False,GroundEffect,19,5.4,True,0.54,5,7.004,0.59,Q1,spa,Honda RBPT
+GAS,AlphaTauri,106.183,2022,15.5,82.0,969.0,False,20.8,16.0,27.0,12.54,13.08,False,GroundEffect,19,5.3,True,0.54,5,7.004,0.59,Q1,spa,Honda RBPT
+ZHO,Alfa Romeo,106.178,2022,15.5,82.0,969.0,False,20.9,5.0,51.0,14.54,12.23,False,GroundEffect,19,5.4,True,-2.31,0,7.004,0.1,Q1,spa,Ferrari
+STR,Aston Martin,106.256,2022,15.0,86.0,969.0,False,21.0,4.0,20.0,16.92,16.0,False,GroundEffect,19,6.0,True,-0.92,5,7.004,0.2,Q1,spa,Mercedes
+MSC,Haas F1 Team,106.342,2022,14.9,86.0,969.0,False,20.8,12.0,34.0,13.77,12.35,False,GroundEffect,19,5.9,True,-1.42,1,7.004,0.35,Q1,spa,Ferrari
+VET,Aston Martin,106.344,2022,15.3,84.0,969.0,False,21.0,16.0,20.0,14.64,16.0,False,GroundEffect,19,5.7,True,1.36,15,7.004,0.8,Q1,spa,Mercedes
+LAT,Williams,106.401,2022,15.5,83.0,969.0,False,20.9,0.0,3.0,18.46,17.23,False,GroundEffect,19,5.4,True,-1.23,2,7.004,0.0,Q1,spa,Mercedes
 VER,Red Bull Racing,104.723,2022,14.9,86.0,969.2,False,20.8,258.0,431.0,2.85,4.23,False,GroundEffect,19,5.9,True,1.38,7,7.004,0.6,Q2,spa,Honda RBPT
 SAI,Ferrari,105.418,2022,15.0,85.0,969.0,False,20.8,156.0,334.0,4.15,3.38,False,GroundEffect,19,5.8,True,-0.77,7,7.004,0.47,Q2,spa,Ferrari
 PER,Red Bull Racing,104.794,2022,14.9,86.0,969.0,False,20.8,173.0,431.0,5.62,4.23,False,GroundEffect,19,5.9,True,-1.39,11,7.004,0.4,Q2,spa,Honda RBPT
@@ -5929,10 +5991,14 @@ OCO,Alpine,105.475,2022,15.5,84.0,969.0,False,21.2,58.0,99.0,10.92,9.5,False,Gro
 ALO,Alpine,105.656,2022,15.6,83.0,969.0,False,20.9,41.0,99.0,8.08,9.5,False,GroundEffect,19,5.3,True,1.42,18,7.004,0.41,Q2,spa,Renault
 ALO,Alpine,105.552,2022,15.7,83.0,969.2,False,20.7,41.0,99.0,8.08,9.5,False,GroundEffect,19,5.0,True,1.42,18,7.004,0.41,Q2,spa,Renault
 HAM,Mercedes,105.42,2022,15.6,83.0,969.0,False,21.1,146.0,304.0,7.31,6.96,False,GroundEffect,19,5.5,True,-0.35,15,7.004,0.48,Q2,spa,Mercedes
+RUS,Mercedes,106.284,2022,15.5,82.0,969.0,False,20.8,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.3,True,0.34,3,7.004,0.52,Q2,spa,Mercedes
 RUS,Mercedes,105.461,2022,15.5,82.0,969.0,False,21.1,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.6,True,0.34,3,7.004,0.52,Q2,spa,Mercedes
 ALB,Williams,105.675,2022,14.9,86.0,969.2,False,20.8,3.0,3.0,16.0,17.23,False,GroundEffect,19,5.9,True,1.23,2,7.004,1.0,Q2,spa,Mercedes
 NOR,McLaren,105.603,2022,15.0,86.0,969.0,False,20.8,76.0,95.0,8.46,10.04,False,GroundEffect,19,5.8,True,1.58,3,7.004,0.8,Q2,spa,Mercedes
 RIC,McLaren,105.767,2022,15.0,86.0,969.2,False,20.8,19.0,95.0,11.62,10.04,False,GroundEffect,19,5.8,True,-1.58,11,7.004,0.2,Q2,spa,Mercedes
+GAS,AlphaTauri,106.293,2022,14.9,86.0,969.0,False,20.8,16.0,27.0,12.54,13.08,False,GroundEffect,19,5.9,True,0.54,5,7.004,0.59,Q2,spa,Honda RBPT
+GAS,AlphaTauri,105.827,2022,15.0,86.0,969.0,False,20.4,16.0,27.0,12.54,13.08,False,GroundEffect,19,5.4,True,0.54,5,7.004,0.59,Q2,spa,Honda RBPT
+ZHO,Alfa Romeo,106.085,2022,15.2,84.0,969.0,False,20.9,5.0,51.0,14.54,12.23,False,GroundEffect,19,5.7,True,-2.31,0,7.004,0.1,Q2,spa,Ferrari
 VER,Red Bull Racing,103.665,2022,15.6,83.0,969.2,False,20.8,258.0,431.0,2.85,4.23,False,GroundEffect,19,5.2,True,1.38,7,7.004,0.6,Q3,spa,Honda RBPT
 SAI,Ferrari,104.297,2022,15.5,83.0,969.0,False,20.9,156.0,334.0,4.15,3.38,False,GroundEffect,19,5.4,True,-0.77,7,7.004,0.47,Q3,spa,Ferrari
 SAI,Ferrari,104.714,2022,15.5,82.0,969.0,False,20.8,156.0,334.0,4.15,3.38,False,GroundEffect,19,5.3,True,-0.77,7,7.004,0.47,Q3,spa,Ferrari
@@ -5941,7 +6007,14 @@ PER,Red Bull Racing,104.992,2022,15.5,82.0,969.0,False,20.9,173.0,431.0,5.62,4.2
 LEC,Ferrari,104.553,2022,14.9,86.0,969.2,False,20.8,178.0,334.0,2.62,3.38,False,GroundEffect,19,5.9,True,0.76,4,7.004,0.53,Q3,spa,Ferrari
 OCO,Alpine,105.18,2022,15.0,86.0,969.0,False,20.8,58.0,99.0,10.92,9.5,False,GroundEffect,19,5.8,True,-1.42,6,7.004,0.59,Q3,spa,Renault
 ALO,Alpine,105.368,2022,15.0,86.0,969.2,False,20.8,41.0,99.0,8.08,9.5,False,GroundEffect,19,5.8,True,1.42,18,7.004,0.41,Q3,spa,Renault
+HAM,Mercedes,106.53,2022,14.9,86.0,969.0,False,20.9,146.0,304.0,7.31,6.96,False,GroundEffect,19,6.0,True,-0.35,15,7.004,0.48,Q3,spa,Mercedes
 HAM,Mercedes,105.503,2022,15.0,86.0,969.0,False,20.4,146.0,304.0,7.31,6.96,False,GroundEffect,19,5.4,True,-0.35,15,7.004,0.48,Q3,spa,Mercedes
+RUS,Mercedes,106.204,2022,15.0,85.0,969.2,False,20.6,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.6,True,0.34,3,7.004,0.52,Q3,spa,Mercedes
+RUS,Mercedes,105.776,2022,15.2,84.0,969.0,False,20.7,158.0,304.0,6.62,6.96,False,GroundEffect,19,5.5,True,0.34,3,7.004,0.52,Q3,spa,Mercedes
+ALB,Williams,106.369,2022,15.3,84.0,969.0,False,21.0,3.0,3.0,16.0,17.23,False,GroundEffect,19,5.7,True,1.23,2,7.004,1.0,Q3,spa,Mercedes
+ALB,Williams,105.837,2022,15.5,84.0,969.0,False,21.2,3.0,3.0,16.0,17.23,False,GroundEffect,19,5.7,True,1.23,2,7.004,1.0,Q3,spa,Mercedes
+NOR,McLaren,106.178,2022,15.7,83.0,969.2,False,20.8,76.0,95.0,8.46,10.04,False,GroundEffect,19,5.1,True,1.58,3,7.004,0.8,Q3,spa,Mercedes
+VER,Red Bull Racing,106.168,2023,19.9,87.0,961.5,False,23.6,281.0,452.0,3.18,6.59,False,GroundEffect,19,3.7,True,3.41,8,7.004,0.62,Q3,spa,Honda RBPT
 BOT,Mercedes,77.123,2018,25.5,66.6,982.3,True,32.9,122.0,310.0,3.36,3.36,False,WideAero,14,7.4,False,0.0,5,4.381,0.39,Q1,hungaroring,Mercedes
 RAI,Ferrari,77.589,2018,24.5,74.0,982.5,True,32.0,131.0,302.0,3.73,2.82,False,WideAero,14,7.5,True,-0.91,15,4.381,0.43,Q1,hungaroring,Ferrari
 VET,Ferrari,76.666,2018,22.8,79.6,982.7,True,31.8,171.0,302.0,1.91,2.82,False,WideAero,14,9.0,True,0.91,11,4.381,0.57,Q1,hungaroring,Ferrari
@@ -7103,6 +7176,7 @@ KVY,Toro Rosso,102.27,2019,16.9,67.3,1023.5,False,36.3,1.0,4.0,13.67,11.0,True,W
 KVY,Toro Rosso,102.308,2019,17.0,66.6,1023.6,False,35.9,1.0,4.0,13.67,11.0,True,WideAero,20,18.9,False,-2.67,4,6.003,0.25,Q2,baku,Honda
 NOR,McLaren,102.573,2019,16.7,67.8,1023.5,False,36.2,8.0,8.0,11.0,12.0,True,WideAero,20,19.5,False,1.0,0,6.003,1.0,Q2,baku,Renault
 NOR,McLaren,102.422,2019,17.0,66.6,1023.6,False,35.9,8.0,8.0,11.0,12.0,True,WideAero,20,18.9,False,1.0,0,6.003,1.0,Q2,baku,Renault
+GIO,Alfa Romeo Racing,106.244,2019,16.4,70.4,1023.3,False,31.5,0.0,12.0,15.0,10.17,True,WideAero,20,15.1,True,-4.83,1,6.003,0.0,Q2,baku,Ferrari
 LEC,Ferrari,101.995,2019,14.6,79.1,1023.1,False,26.9,36.0,73.0,3.33,3.0,True,WideAero,20,12.3,True,-0.33,1,6.003,0.49,Q2,baku,Ferrari
 SAI,McLaren,102.398,2019,14.6,79.0,1023.1,False,26.9,0.0,8.0,13.0,12.0,True,WideAero,20,12.3,True,-1.0,4,6.003,0.0,Q2,baku,Renault
 SAI,McLaren,102.421,2019,14.6,79.1,1023.2,False,27.1,0.0,8.0,13.0,12.0,True,WideAero,20,12.5,True,-1.0,4,6.003,0.0,Q2,baku,Renault
@@ -7223,6 +7297,7 @@ PER,Red Bull Racing,101.641,2022,24.6,70.0,1015.7,False,33.4,110.0,235.0,3.86,3.
 VER,Red Bull Racing,101.989,2022,24.6,69.0,1015.7,False,33.5,125.0,235.0,2.57,3.21,True,GroundEffect,20,8.9,False,0.64,7,6.003,0.53,Q3,baku,Honda RBPT
 VER,Red Bull Racing,101.706,2022,24.5,69.0,1015.9,False,33.9,125.0,235.0,2.57,3.21,True,GroundEffect,20,9.4,False,0.64,7,6.003,0.53,Q3,baku,Honda RBPT
 SAI,Ferrari,101.814,2022,24.3,70.0,1015.7,False,33.2,83.0,199.0,4.57,2.93,True,GroundEffect,20,8.9,False,-1.64,7,6.003,0.42,Q3,baku,Ferrari
+SAI,Ferrari,105.97,2022,24.2,70.0,1015.9,False,33.2,83.0,199.0,4.57,2.93,True,GroundEffect,20,9.0,False,-1.64,7,6.003,0.42,Q3,baku,Ferrari
 RUS,Mercedes,102.978,2022,24.8,70.0,1015.5,False,37.1,84.0,134.0,7.71,8.07,True,GroundEffect,20,12.3,False,0.36,3,6.003,0.63,Q3,baku,Mercedes
 RUS,Mercedes,102.712,2022,24.9,69.0,1015.5,False,36.8,84.0,134.0,7.71,8.07,True,GroundEffect,20,11.9,False,0.36,3,6.003,0.63,Q3,baku,Mercedes
 GAS,AlphaTauri,102.845,2022,25.0,69.0,1015.5,False,36.5,6.0,17.0,12.14,13.07,True,GroundEffect,20,11.5,False,0.93,5,6.003,0.35,Q3,baku,Honda RBPT
@@ -7383,6 +7458,7 @@ NOR,McLaren,103.906,2024,27.2,38.0,1016.0,False,37.7,241.0,438.0,3.31,4.12,True,
 NOR,McLaren,103.609,2024,27.4,38.0,1016.1,False,38.0,241.0,438.0,3.31,4.12,True,GroundEffect,20,10.6,False,0.81,5,6.003,0.55,Q1,baku,Mercedes
 BOT,Kick Sauber,104.876,2024,27.3,38.0,1016.0,False,37.6,0.0,0.0,15.25,16.81,True,GroundEffect,20,10.3,False,1.56,11,6.003,0.5,Q1,baku,Ferrari
 BOT,Kick Sauber,103.618,2024,27.6,37.0,1016.1,False,37.4,0.0,0.0,15.25,16.81,True,GroundEffect,20,9.8,False,1.56,11,6.003,0.5,Q1,baku,Ferrari
+ZHO,Kick Sauber,105.864,2024,27.6,37.0,1016.1,False,37.3,0.0,0.0,18.38,16.81,True,GroundEffect,20,9.7,False,-1.57,2,6.003,0.5,Q1,baku,Ferrari
 ZHO,Kick Sauber,105.266,2024,26.9,37.0,1016.2,False,37.0,0.0,0.0,18.38,16.81,True,GroundEffect,20,10.1,False,-1.57,2,6.003,0.5,Q1,baku,Ferrari
 OCO,Alpine,105.665,2024,26.7,36.0,1016.1,False,37.1,5.0,13.0,14.38,14.5,True,GroundEffect,20,10.4,False,0.12,8,6.003,0.38,Q1,baku,Renault
 OCO,Alpine,104.504,2024,27.0,36.0,1016.2,False,37.2,5.0,13.0,14.38,14.5,True,GroundEffect,20,10.2,False,0.12,8,6.003,0.38,Q1,baku,Renault
@@ -13474,15 +13550,76 @@ LAW,Racing Bulls,67.542,2026,33.3,25.5,942.8,False,51.5,30.0,45.0,11.0,11.57,Fal
 LAW,Racing Bulls,66.955,2026,33.5,25.3,942.8,False,51.2,30.0,45.0,11.0,11.57,False,ActiveAero,10,17.7,False,0.57,2,4.318,0.67,Q3,red_bull_ring,Ford RBPT
 LIN,Racing Bulls,67.672,2026,33.4,25.1,942.8,False,50.8,15.0,45.0,12.14,11.57,False,ActiveAero,10,17.4,False,-0.57,0,4.318,0.33,Q3,red_bull_ring,Ford RBPT
 LIN,Racing Bulls,67.007,2026,33.4,24.7,942.8,False,50.8,15.0,45.0,12.14,11.57,False,ActiveAero,10,17.4,False,-0.57,0,4.318,0.33,Q3,red_bull_ring,Ford RBPT
+ANT,Mercedes,106.304,2026,21.9,53.8,968.3,False,37.6,179.0,333.0,1.78,2.17,False,ActiveAero,19,15.7,False,0.39,1,7.004,0.54,Q1,spa,Mercedes
+ANT,Mercedes,106.617,2026,21.8,54.5,968.3,False,37.8,179.0,333.0,1.78,2.17,False,ActiveAero,19,16.0,False,0.39,1,7.004,0.54,Q1,spa,Mercedes
+VER,Red Bull Racing,105.93,2026,21.8,54.5,968.3,False,37.8,76.0,131.0,5.75,7.0,False,ActiveAero,19,16.0,False,1.25,11,7.004,0.58,Q1,spa,Ford RBPT
+NOR,McLaren,105.865,2026,21.6,54.8,968.3,False,37.8,97.0,181.0,5.33,5.61,False,ActiveAero,19,16.2,False,0.28,8,7.004,0.54,Q1,spa,Mercedes
+RUS,Mercedes,106.42,2026,21.3,54.2,968.4,False,37.0,154.0,333.0,2.56,2.17,False,ActiveAero,19,15.7,False,-0.39,7,7.004,0.46,Q1,spa,Mercedes
+RUS,Mercedes,106.185,2026,21.2,55.9,968.4,False,37.7,154.0,333.0,2.56,2.17,False,ActiveAero,19,16.5,False,-0.39,7,7.004,0.46,Q1,spa,Mercedes
+LEC,Ferrari,106.376,2026,21.1,54.3,968.4,False,36.5,108.0,255.0,4.56,4.39,False,ActiveAero,19,15.4,False,-0.17,8,7.004,0.42,Q1,spa,Ferrari
+LEC,Ferrari,106.278,2026,20.9,56.3,968.6,False,34.6,108.0,255.0,4.56,4.39,False,ActiveAero,19,13.7,False,-0.17,8,7.004,0.42,Q1,spa,Ferrari
+HAM,Ferrari,106.502,2026,20.7,57.3,968.5,False,34.5,147.0,255.0,4.22,4.39,False,ActiveAero,19,13.8,False,0.17,19,7.004,0.58,Q1,spa,Ferrari
+HAM,Ferrari,106.124,2026,20.8,55.6,968.5,False,34.7,147.0,255.0,4.22,4.39,False,ActiveAero,19,13.9,False,0.17,19,7.004,0.58,Q1,spa,Ferrari
+PIA,McLaren,106.48,2026,21.0,55.0,968.3,False,35.1,84.0,181.0,5.89,5.61,False,ActiveAero,19,14.1,False,-0.28,3,7.004,0.46,Q1,spa,Mercedes
+PIA,McLaren,106.433,2026,21.1,55.8,968.4,False,34.8,84.0,181.0,5.89,5.61,False,ActiveAero,19,13.7,False,-0.28,3,7.004,0.46,Q1,spa,Mercedes
+LIN,Racing Bulls,106.191,2026,20.4,56.3,968.5,False,35.3,22.0,63.0,11.56,11.11,False,ActiveAero,19,14.9,False,-0.45,0,7.004,0.35,Q1,spa,Ford RBPT
+LIN,Racing Bulls,106.425,2026,20.7,55.8,968.5,False,35.0,22.0,63.0,11.56,11.11,False,ActiveAero,19,14.3,False,-0.45,0,7.004,0.35,Q1,spa,Ford RBPT
+BOR,Audi,106.609,2026,21.0,55.5,968.4,False,34.8,6.0,6.0,13.33,12.5,False,ActiveAero,19,13.8,False,-0.83,1,7.004,1.0,Q1,spa,Audi
+BOR,Audi,107.118,2026,21.9,53.8,968.3,False,37.6,6.0,6.0,13.33,12.5,False,ActiveAero,19,15.7,False,-0.83,1,7.004,1.0,Q1,spa,Audi
+HAD,Red Bull Racing,106.062,2026,21.8,54.5,968.3,False,37.8,55.0,131.0,8.11,7.0,False,ActiveAero,19,16.0,False,-1.11,1,7.004,0.42,Q1,spa,Ford RBPT
+LAW,Racing Bulls,106.501,2026,21.8,54.5,968.3,False,37.8,41.0,63.0,10.67,11.11,False,ActiveAero,19,16.0,False,0.44,2,7.004,0.65,Q1,spa,Ford RBPT
+LAW,Racing Bulls,106.652,2026,21.6,54.8,968.3,False,37.8,41.0,63.0,10.67,11.11,False,ActiveAero,19,16.2,False,0.44,2,7.004,0.65,Q1,spa,Ford RBPT
+GAS,Alpine,107.539,2026,20.9,56.3,968.6,False,34.6,33.0,51.0,10.78,12.22,False,ActiveAero,19,13.7,False,1.44,9,7.004,0.65,Q1,spa,Mercedes
+GAS,Alpine,106.679,2026,20.8,57.6,968.4,False,35.0,33.0,51.0,10.78,12.22,False,ActiveAero,19,14.2,False,1.44,9,7.004,0.65,Q1,spa,Mercedes
+COL,Alpine,107.731,2026,20.8,55.6,968.5,False,34.7,18.0,51.0,13.67,12.22,False,ActiveAero,19,13.9,False,-1.45,2,7.004,0.35,Q1,spa,Mercedes
+COL,Alpine,106.795,2026,21.0,55.0,968.3,False,35.1,18.0,51.0,13.67,12.22,False,ActiveAero,19,14.1,False,-1.45,2,7.004,0.35,Q1,spa,Mercedes
+HUL,Audi,107.643,2026,21.1,55.8,968.4,False,34.8,0.0,6.0,11.67,12.5,False,ActiveAero,19,13.7,False,0.83,15,7.004,0.0,Q1,spa,Audi
+HUL,Audi,106.893,2026,20.4,56.3,968.5,False,35.3,0.0,6.0,11.67,12.5,False,ActiveAero,19,14.9,False,0.83,15,7.004,0.0,Q1,spa,Audi
+SAI,Williams,107.499,2026,20.7,55.8,968.5,False,35.0,6.0,11.0,15.12,15.71,False,ActiveAero,19,14.3,False,0.59,11,7.004,0.55,Q1,spa,Mercedes
+SAI,Williams,107.08,2026,21.0,55.5,968.4,False,34.8,6.0,11.0,15.12,15.71,False,ActiveAero,19,13.8,False,0.59,11,7.004,0.55,Q1,spa,Mercedes
+BEA,Haas F1 Team,107.616,2026,21.7,53.5,968.3,False,37.5,18.0,21.0,14.33,14.67,False,ActiveAero,19,15.8,False,0.34,1,7.004,0.86,Q1,spa,Ferrari
+BEA,Haas F1 Team,107.113,2026,21.8,54.5,968.3,False,37.8,18.0,21.0,14.33,14.67,False,ActiveAero,19,16.0,False,0.34,1,7.004,0.86,Q1,spa,Ferrari
+ALB,Williams,107.701,2026,21.7,54.8,968.3,False,37.8,5.0,11.0,16.22,15.71,False,ActiveAero,19,16.1,False,-0.51,6,7.004,0.45,Q1,spa,Mercedes
+ALB,Williams,107.12,2026,21.7,54.8,968.3,False,38.0,5.0,11.0,16.22,15.71,False,ActiveAero,19,16.3,False,-0.51,6,7.004,0.45,Q1,spa,Mercedes
+OCO,Haas F1 Team,108.255,2026,20.7,57.3,968.5,False,34.5,3.0,21.0,15.0,14.67,False,ActiveAero,19,13.8,False,-0.33,10,7.004,0.14,Q1,spa,Ferrari
+OCO,Haas F1 Team,107.801,2026,20.8,57.6,968.4,False,35.0,3.0,21.0,15.0,14.67,False,ActiveAero,19,14.2,False,-0.33,10,7.004,0.14,Q1,spa,Ferrari
+BOT,Cadillac,110.011,2026,20.8,56.1,968.4,False,34.2,0.0,0.0,19.78,19.61,False,ActiveAero,19,13.4,False,-0.17,12,7.004,0.5,Q1,spa,Ferrari
+BOT,Cadillac,108.622,2026,20.8,55.0,968.3,False,35.1,0.0,0.0,19.78,19.61,False,ActiveAero,19,14.3,False,-0.17,12,7.004,0.5,Q1,spa,Ferrari
+BOT,Cadillac,107.823,2026,21.2,55.7,968.4,False,35.1,0.0,0.0,19.78,19.61,False,ActiveAero,19,13.9,False,-0.17,12,7.004,0.5,Q1,spa,Ferrari
+PER,Cadillac,109.307,2026,20.8,56.7,968.4,False,34.7,0.0,0.0,19.44,19.61,False,ActiveAero,19,13.9,False,0.17,13,7.004,0.5,Q1,spa,Ferrari
+PER,Cadillac,108.504,2026,20.7,56.9,968.5,False,35.2,0.0,0.0,19.44,19.61,False,ActiveAero,19,14.5,False,0.17,13,7.004,0.5,Q1,spa,Ferrari
+PER,Cadillac,107.971,2026,21.9,54.2,968.3,False,38.8,0.0,0.0,19.44,19.61,False,ActiveAero,19,16.9,False,0.17,13,7.004,0.5,Q1,spa,Ferrari
+ALO,Aston Martin,110.196,2026,21.8,54.5,968.3,False,37.8,1.0,1.0,19.89,20.41,False,ActiveAero,19,16.0,False,0.52,22,7.004,1.0,Q1,spa,Honda
+ALO,Aston Martin,110.002,2026,21.7,55.0,968.3,False,37.9,1.0,1.0,19.89,20.41,False,ActiveAero,19,16.2,False,0.52,22,7.004,1.0,Q1,spa,Honda
+STR,Aston Martin,111.121,2026,21.6,54.8,968.3,False,37.8,0.0,1.0,21.0,20.41,False,ActiveAero,19,16.2,False,-0.59,9,7.004,0.0,Q1,spa,Honda
+STR,Aston Martin,110.177,2026,21.3,54.2,968.4,False,37.0,0.0,1.0,21.0,20.41,False,ActiveAero,19,15.7,False,-0.59,9,7.004,0.0,Q1,spa,Honda
 ANT,Mercedes,105.142,2026,21.2,55.9,968.4,False,37.7,179.0,333.0,1.78,2.17,False,ActiveAero,19,16.5,False,0.39,1,7.004,0.54,Q2,spa,Mercedes
 VER,Red Bull Racing,105.589,2026,21.1,54.3,968.4,False,36.5,76.0,131.0,5.75,7.0,False,ActiveAero,19,15.4,False,1.25,11,7.004,0.58,Q2,spa,Ford RBPT
 NOR,McLaren,105.454,2026,20.9,56.3,968.6,False,34.6,97.0,181.0,5.33,5.61,False,ActiveAero,19,13.7,False,0.28,8,7.004,0.54,Q2,spa,Mercedes
 RUS,Mercedes,105.689,2026,20.8,57.6,968.4,False,35.0,154.0,333.0,2.56,2.17,False,ActiveAero,19,14.2,False,-0.39,7,7.004,0.46,Q2,spa,Mercedes
+RUS,Mercedes,105.897,2026,20.8,55.6,968.5,False,34.7,154.0,333.0,2.56,2.17,False,ActiveAero,19,13.9,False,-0.39,7,7.004,0.46,Q2,spa,Mercedes
 LEC,Ferrari,105.397,2026,20.5,56.8,968.5,False,34.7,108.0,255.0,4.56,4.39,False,ActiveAero,19,14.2,False,-0.17,8,7.004,0.42,Q2,spa,Ferrari
 LEC,Ferrari,105.691,2026,20.5,56.5,968.4,False,33.9,108.0,255.0,4.56,4.39,False,ActiveAero,19,13.4,False,-0.17,8,7.004,0.42,Q2,spa,Ferrari
 HAM,Ferrari,105.543,2026,20.3,57.0,968.4,False,33.7,147.0,255.0,4.22,4.39,False,ActiveAero,19,13.4,False,0.17,19,7.004,0.58,Q2,spa,Ferrari
 PIA,McLaren,105.671,2026,21.0,55.0,968.3,False,35.1,84.0,181.0,5.89,5.61,False,ActiveAero,19,14.1,False,-0.28,3,7.004,0.46,Q2,spa,Mercedes
 LIN,Racing Bulls,105.629,2026,21.1,55.8,968.4,False,34.8,22.0,63.0,11.56,11.11,False,ActiveAero,19,13.7,False,-0.45,0,7.004,0.35,Q2,spa,Ford RBPT
+LIN,Racing Bulls,105.83,2026,20.4,56.3,968.5,False,35.3,22.0,63.0,11.56,11.11,False,ActiveAero,19,14.9,False,-0.45,0,7.004,0.35,Q2,spa,Ford RBPT
+BOR,Audi,106.082,2026,20.7,55.8,968.5,False,35.0,6.0,6.0,13.33,12.5,False,ActiveAero,19,14.3,False,-0.83,1,7.004,1.0,Q2,spa,Audi
+BOR,Audi,106.187,2026,21.0,55.5,968.4,False,34.8,6.0,6.0,13.33,12.5,False,ActiveAero,19,13.8,False,-0.83,1,7.004,1.0,Q2,spa,Audi
+HAD,Red Bull Racing,105.873,2026,21.9,54.2,968.3,False,38.8,55.0,131.0,8.11,7.0,False,ActiveAero,19,16.9,False,-1.11,1,7.004,0.42,Q2,spa,Ford RBPT
+HAD,Red Bull Racing,105.823,2026,21.8,54.5,968.3,False,37.8,55.0,131.0,8.11,7.0,False,ActiveAero,19,16.0,False,-1.11,1,7.004,0.42,Q2,spa,Ford RBPT
+LAW,Racing Bulls,106.161,2026,21.7,55.0,968.3,False,37.9,41.0,63.0,10.67,11.11,False,ActiveAero,19,16.2,False,0.44,2,7.004,0.65,Q2,spa,Ford RBPT
+LAW,Racing Bulls,106.12,2026,21.6,54.8,968.3,False,37.8,41.0,63.0,10.67,11.11,False,ActiveAero,19,16.2,False,0.44,2,7.004,0.65,Q2,spa,Ford RBPT
+GAS,Alpine,106.382,2026,21.3,54.2,968.4,False,37.0,33.0,51.0,10.78,12.22,False,ActiveAero,19,15.7,False,1.44,9,7.004,0.65,Q2,spa,Mercedes
+GAS,Alpine,106.331,2026,21.2,55.9,968.4,False,37.7,33.0,51.0,10.78,12.22,False,ActiveAero,19,16.5,False,1.44,9,7.004,0.65,Q2,spa,Mercedes
+COL,Alpine,107.086,2026,21.3,54.5,968.3,False,36.6,18.0,51.0,13.67,12.22,False,ActiveAero,19,15.3,False,-1.45,2,7.004,0.35,Q2,spa,Mercedes
+COL,Alpine,106.392,2026,20.7,57.3,968.5,False,34.5,18.0,51.0,13.67,12.22,False,ActiveAero,19,13.8,False,-1.45,2,7.004,0.35,Q2,spa,Mercedes
+HUL,Audi,106.715,2026,20.8,57.6,968.4,False,35.0,0.0,6.0,11.67,12.5,False,ActiveAero,19,14.2,False,0.83,15,7.004,0.0,Q2,spa,Audi
+HUL,Audi,106.671,2026,20.8,56.1,968.4,False,34.2,0.0,6.0,11.67,12.5,False,ActiveAero,19,13.4,False,0.83,15,7.004,0.0,Q2,spa,Audi
+SAI,Williams,107.403,2026,20.5,56.8,968.5,False,34.7,6.0,11.0,15.12,15.71,False,ActiveAero,19,14.2,False,0.59,11,7.004,0.55,Q2,spa,Mercedes
+SAI,Williams,106.777,2026,20.5,56.5,968.4,False,33.9,6.0,11.0,15.12,15.71,False,ActiveAero,19,13.4,False,0.59,11,7.004,0.55,Q2,spa,Mercedes
+BEA,Haas F1 Team,107.59,2026,20.6,57.3,968.4,False,33.9,18.0,21.0,14.33,14.67,False,ActiveAero,19,13.3,False,0.34,1,7.004,0.86,Q2,spa,Ferrari
+BEA,Haas F1 Team,106.779,2026,20.8,55.0,968.3,False,35.1,18.0,21.0,14.33,14.67,False,ActiveAero,19,14.3,False,0.34,1,7.004,0.86,Q2,spa,Ferrari
 ANT,Mercedes,104.84,2026,21.1,55.8,968.4,False,34.8,179.0,333.0,1.78,2.17,False,ActiveAero,19,13.7,False,0.39,1,7.004,0.54,Q3,spa,Mercedes
 ANT,Mercedes,104.361,2026,20.4,56.3,968.5,False,35.3,179.0,333.0,1.78,2.17,False,ActiveAero,19,14.9,False,0.39,1,7.004,0.54,Q3,spa,Mercedes
 VER,Red Bull Racing,104.984,2026,20.7,55.8,968.5,False,35.0,76.0,131.0,5.75,7.0,False,ActiveAero,19,14.3,False,1.25,11,7.004,0.58,Q3,spa,Ford RBPT
@@ -13496,7 +13633,9 @@ HAM,Ferrari,105.062,2026,21.2,55.9,968.4,False,37.7,147.0,255.0,4.22,4.39,False,
 HAM,Ferrari,104.895,2026,21.3,54.5,968.3,False,36.6,147.0,255.0,4.22,4.39,False,ActiveAero,19,15.3,False,0.17,19,7.004,0.58,Q3,spa,Ferrari
 PIA,McLaren,105.462,2026,20.7,57.3,968.5,False,34.5,84.0,181.0,5.89,5.61,False,ActiveAero,19,13.8,False,-0.28,3,7.004,0.46,Q3,spa,Mercedes
 PIA,McLaren,105.016,2026,20.8,57.6,968.4,False,35.0,84.0,181.0,5.89,5.61,False,ActiveAero,19,14.2,False,-0.28,3,7.004,0.46,Q3,spa,Mercedes
+LIN,Racing Bulls,106.054,2026,20.8,56.1,968.4,False,34.2,22.0,63.0,11.56,11.11,False,ActiveAero,19,13.4,False,-0.45,0,7.004,0.35,Q3,spa,Ford RBPT
 LIN,Racing Bulls,105.143,2026,20.8,55.0,968.3,False,35.1,22.0,63.0,11.56,11.11,False,ActiveAero,19,14.3,False,-0.45,0,7.004,0.35,Q3,spa,Ford RBPT
+BOR,Audi,106.479,2026,21.2,55.7,968.4,False,35.1,6.0,6.0,13.33,12.5,False,ActiveAero,19,13.9,False,-0.83,1,7.004,1.0,Q3,spa,Audi
 BOR,Audi,105.628,2026,20.4,56.3,968.5,False,35.3,6.0,6.0,13.33,12.5,False,ActiveAero,19,14.9,False,-0.83,1,7.004,1.0,Q3,spa,Audi
 NOR,McLaren,78.277,2026,26.7,22.3,984.3,False,49.2,103.0,197.0,5.1,5.55,False,ActiveAero,14,22.5,False,0.45,8,4.381,0.52,Q1,hungaroring,Mercedes
 HAM,Ferrari,78.73,2026,26.9,22.3,984.2,False,48.3,159.0,285.0,4.4,4.5,False,ActiveAero,14,21.4,False,0.1,19,4.381,0.56,Q1,hungaroring,Ferrari
@@ -13669,3 +13808,498 @@ NOR,McLaren,82.256,2026,33.9,34.8,994.7,False,52.8,159.0,265.0,4.42,5.08,False,A
 NOR,McLaren,82.573,2026,34.0,34.4,994.6,False,51.5,159.0,265.0,4.42,5.08,False,ActiveAero,11,17.5,False,0.66,8,5.793,0.6,Q3,monza,Mercedes
 LIN,Racing Bulls,82.413,2026,34.0,34.5,994.6,False,52.1,25.0,70.0,10.92,10.88,False,ActiveAero,11,18.1,False,-0.04,0,5.793,0.36,Q3,monza,Ford RBPT
 LIN,Racing Bulls,82.286,2026,33.9,35.3,994.5,False,52.3,25.0,70.0,10.92,10.88,False,ActiveAero,11,18.4,False,-0.04,0,5.793,0.36,Q3,monza,Ford RBPT
+BOT,Cadillac,98.011,2026,30.5,18.7,943.2,False,54.4,0.0,0.0,19.85,19.88,True,ActiveAero,22,23.9,False,0.03,12,5.474,0.5,Q1,madring,Ferrari
+PER,Cadillac,97.044,2026,30.5,18.7,943.2,False,54.4,0.0,0.0,19.92,19.88,True,ActiveAero,22,23.9,False,-0.04,14,5.474,0.5,Q1,madring,Ferrari
+ANT,Mercedes,93.566,2026,30.5,18.7,943.2,False,54.4,267.0,468.0,2.38,2.65,True,ActiveAero,22,23.9,False,0.27,1,5.474,0.57,Q1,madring,Mercedes
+RUS,Mercedes,94.376,2026,30.5,18.7,943.2,False,54.4,201.0,468.0,2.92,2.65,True,ActiveAero,22,23.9,False,-0.27,7,5.474,0.43,Q1,madring,Mercedes
+VER,Red Bull Racing,93.744,2026,30.5,18.7,943.2,False,54.4,127.0,204.0,5.58,7.2,True,ActiveAero,22,23.9,False,1.62,11,5.474,0.62,Q1,madring,Ford RBPT
+SAI,Williams,96.806,2026,30.6,18.4,943.0,False,54.7,6.0,11.0,15.5,16.08,True,ActiveAero,22,24.1,False,0.58,11,5.474,0.55,Q1,madring,Mercedes
+TSU,Racing Bulls,95.532,2026,30.6,18.4,943.0,False,54.7,1.0,75.0,14.5,11.08,True,ActiveAero,22,24.1,False,-3.42,5,5.474,0.01,Q1,madring,Ford RBPT
+LIN,Racing Bulls,95.149,2026,30.6,18.4,943.0,False,54.7,29.0,75.0,10.85,11.08,True,ActiveAero,22,24.1,False,0.23,0,5.474,0.39,Q1,madring,Ford RBPT
+LEC,Ferrari,94.045,2026,30.6,18.4,943.0,False,54.7,155.0,346.0,4.54,4.42,True,ActiveAero,22,24.1,False,-0.12,8,5.474,0.45,Q1,madring,Ferrari
+HAM,Ferrari,94.11,2026,30.6,18.4,943.0,False,54.7,191.0,346.0,4.31,4.42,True,ActiveAero,22,24.1,False,0.11,19,5.474,0.55,Q1,madring,Ferrari
+ALB,Williams,97.014,2026,30.6,18.4,943.0,False,54.7,5.0,11.0,16.62,16.08,True,ActiveAero,22,24.1,False,-0.54,6,5.474,0.45,Q1,madring,Mercedes
+HUL,Audi,94.417,2026,30.6,18.4,943.0,False,54.7,6.0,16.0,11.92,12.23,True,ActiveAero,22,24.1,False,0.31,14,5.474,0.38,Q1,madring,Audi
+BOR,Audi,93.986,2026,30.6,18.4,943.0,False,54.7,10.0,16.0,12.54,12.23,True,ActiveAero,22,24.1,False,-0.31,1,5.474,0.62,Q1,madring,Audi
+ALO,Aston Martin,95.754,2026,30.7,18.4,943.1,False,54.3,3.0,3.0,19.62,20.24,True,ActiveAero,22,23.6,False,0.62,22,5.474,1.0,Q1,madring,Honda
+NOR,McLaren,93.839,2026,30.8,19.2,943.0,False,54.6,171.0,287.0,4.77,5.15,True,ActiveAero,22,23.8,False,0.38,7,5.474,0.6,Q1,madring,Mercedes
+LAW,Red Bull Racing,93.316,2026,30.8,19.2,943.0,False,54.6,51.0,204.0,10.77,7.2,True,ActiveAero,22,23.8,False,-3.57,3,5.474,0.25,Q1,madring,Ford RBPT
+PIA,McLaren,94.245,2026,30.8,19.2,943.0,False,54.6,116.0,287.0,5.54,5.15,True,ActiveAero,22,23.8,False,-0.39,3,5.474,0.4,Q1,madring,Mercedes
+OCO,Haas F1 Team,94.667,2026,30.8,18.8,943.1,False,54.5,3.0,21.0,15.31,15.12,True,ActiveAero,22,23.7,False,-0.19,9,5.474,0.14,Q1,madring,Ferrari
+GAS,Alpine,94.602,2026,30.8,18.8,943.1,False,54.5,41.0,62.0,10.23,11.69,True,ActiveAero,22,23.7,False,1.46,9,5.474,0.66,Q1,madring,Mercedes
+COL,Alpine,94.35,2026,30.8,18.8,943.1,False,54.5,21.0,62.0,13.15,11.69,True,ActiveAero,22,23.7,False,-1.46,2,5.474,0.34,Q1,madring,Mercedes
+ALO,Aston Martin,96.069,2026,30.7,18.7,943.0,False,54.3,3.0,3.0,19.62,20.24,True,ActiveAero,22,23.6,False,0.62,22,5.474,1.0,Q1,madring,Honda
+VER,Red Bull Racing,93.381,2026,30.7,18.7,943.0,False,54.3,127.0,204.0,5.58,7.2,True,ActiveAero,22,23.6,False,1.62,11,5.474,0.62,Q1,madring,Ford RBPT
+SAI,Williams,95.672,2026,30.8,18.9,943.0,False,54.2,6.0,11.0,15.5,16.08,True,ActiveAero,22,23.4,False,0.58,11,5.474,0.55,Q1,madring,Mercedes
+TSU,Racing Bulls,95.781,2026,30.8,18.9,943.0,False,54.2,1.0,75.0,14.5,11.08,True,ActiveAero,22,23.4,False,-3.42,5,5.474,0.01,Q1,madring,Ford RBPT
+LIN,Racing Bulls,95.533,2026,30.8,18.9,943.0,False,54.2,29.0,75.0,10.85,11.08,True,ActiveAero,22,23.4,False,0.23,0,5.474,0.39,Q1,madring,Ford RBPT
+LEC,Ferrari,93.532,2026,30.8,18.9,943.0,False,54.2,155.0,346.0,4.54,4.42,True,ActiveAero,22,23.4,False,-0.12,8,5.474,0.45,Q1,madring,Ferrari
+HAM,Ferrari,93.531,2026,30.8,18.9,943.0,False,54.2,191.0,346.0,4.31,4.42,True,ActiveAero,22,23.4,False,0.11,19,5.474,0.55,Q1,madring,Ferrari
+ALB,Williams,95.951,2026,30.8,18.9,943.0,False,54.2,5.0,11.0,16.62,16.08,True,ActiveAero,22,23.4,False,-0.54,6,5.474,0.45,Q1,madring,Mercedes
+PER,Cadillac,96.441,2026,30.8,18.9,943.0,False,54.2,0.0,0.0,19.92,19.88,True,ActiveAero,22,23.4,False,-0.04,14,5.474,0.5,Q1,madring,Ferrari
+BOR,Audi,94.503,2026,30.8,18.6,943.0,False,54.4,10.0,16.0,12.54,12.23,True,ActiveAero,22,23.6,False,-0.31,1,5.474,0.62,Q1,madring,Audi
+RUS,Mercedes,93.594,2026,30.7,18.6,943.0,False,54.6,201.0,468.0,2.92,2.65,True,ActiveAero,22,23.9,False,-0.27,7,5.474,0.43,Q1,madring,Mercedes
+PIA,McLaren,93.829,2026,30.8,18.1,943.1,False,54.3,116.0,287.0,5.54,5.15,True,ActiveAero,22,23.5,False,-0.39,3,5.474,0.4,Q1,madring,Mercedes
+NOR,McLaren,93.469,2026,30.8,18.1,943.1,False,54.3,171.0,287.0,4.77,5.15,True,ActiveAero,22,23.5,False,0.38,7,5.474,0.6,Q1,madring,Mercedes
+ANT,Mercedes,93.267,2026,30.9,17.8,943.1,False,54.4,267.0,468.0,2.38,2.65,True,ActiveAero,22,23.5,False,0.27,1,5.474,0.57,Q1,madring,Mercedes
+SAI,Williams,95.312,2026,30.9,17.8,943.1,False,54.4,6.0,11.0,15.5,16.08,True,ActiveAero,22,23.5,False,0.58,11,5.474,0.55,Q1,madring,Mercedes
+ALO,Aston Martin,95.388,2026,30.9,17.8,943.1,False,54.4,3.0,3.0,19.62,20.24,True,ActiveAero,22,23.5,False,0.62,22,5.474,1.0,Q1,madring,Honda
+LAW,Red Bull Racing,93.31,2026,30.9,17.8,943.1,False,54.4,51.0,204.0,10.77,7.2,True,ActiveAero,22,23.5,False,-3.57,3,5.474,0.25,Q1,madring,Ford RBPT
+ALB,Williams,95.307,2026,30.9,17.8,943.1,False,54.4,5.0,11.0,16.62,16.08,True,ActiveAero,22,23.5,False,-0.54,6,5.474,0.45,Q1,madring,Mercedes
+LIN,Racing Bulls,94.34,2026,30.8,18.0,943.0,False,54.6,29.0,75.0,10.85,11.08,True,ActiveAero,22,23.8,False,0.23,0,5.474,0.39,Q1,madring,Ford RBPT
+TSU,Racing Bulls,94.311,2026,30.8,18.0,943.0,False,54.6,1.0,75.0,14.5,11.08,True,ActiveAero,22,23.8,False,-3.42,5,5.474,0.01,Q1,madring,Ford RBPT
+GAS,Alpine,94.246,2026,30.8,18.0,943.0,False,54.6,41.0,62.0,10.23,11.69,True,ActiveAero,22,23.8,False,1.46,9,5.474,0.66,Q1,madring,Mercedes
+COL,Alpine,93.963,2026,30.8,18.0,943.0,False,54.6,21.0,62.0,13.15,11.69,True,ActiveAero,22,23.8,False,-1.46,2,5.474,0.34,Q1,madring,Mercedes
+PER,Cadillac,95.913,2026,30.9,17.0,942.9,False,54.6,0.0,0.0,19.92,19.88,True,ActiveAero,22,23.7,False,-0.04,14,5.474,0.5,Q1,madring,Ferrari
+PIA,McLaren,93.993,2026,30.9,16.9,943.0,False,54.9,116.0,287.0,5.54,5.15,True,ActiveAero,22,24.0,False,-0.39,3,5.474,0.4,Q1,madring,Mercedes
+RUS,Mercedes,93.211,2026,30.9,16.9,943.0,False,54.9,201.0,468.0,2.92,2.65,True,ActiveAero,22,24.0,False,-0.27,7,5.474,0.43,Q1,madring,Mercedes
+ANT,Mercedes,92.603,2026,30.5,17.2,942.9,False,53.4,267.0,468.0,2.38,2.65,True,ActiveAero,22,22.9,False,0.27,1,5.474,0.57,Q2,madring,Mercedes
+RUS,Mercedes,92.85,2026,30.5,17.2,942.9,False,53.4,201.0,468.0,2.92,2.65,True,ActiveAero,22,22.9,False,-0.27,7,5.474,0.43,Q2,madring,Mercedes
+OCO,Haas F1 Team,94.462,2026,30.6,17.4,943.0,False,53.6,3.0,21.0,15.31,15.12,True,ActiveAero,22,23.0,False,-0.19,9,5.474,0.14,Q2,madring,Ferrari
+LEC,Ferrari,92.755,2026,30.8,17.2,942.9,False,53.0,155.0,346.0,4.54,4.42,True,ActiveAero,22,22.2,False,-0.12,8,5.474,0.45,Q2,madring,Ferrari
+HAM,Ferrari,92.71,2026,30.8,17.2,942.9,False,53.0,191.0,346.0,4.31,4.42,True,ActiveAero,22,22.2,False,0.11,19,5.474,0.55,Q2,madring,Ferrari
+ANT,Mercedes,92.591,2026,30.8,17.7,943.0,False,53.4,267.0,468.0,2.38,2.65,True,ActiveAero,22,22.6,False,0.27,1,5.474,0.57,Q2,madring,Mercedes
+GAS,Alpine,93.753,2026,30.8,17.7,943.0,False,53.4,41.0,62.0,10.23,11.69,True,ActiveAero,22,22.6,False,1.46,9,5.474,0.66,Q2,madring,Mercedes
+HUL,Audi,93.223,2026,30.9,17.5,942.9,False,53.5,6.0,16.0,11.92,12.23,True,ActiveAero,22,22.6,False,0.31,14,5.474,0.38,Q2,madring,Audi
+COL,Alpine,93.038,2026,30.9,17.5,942.9,False,53.5,21.0,62.0,13.15,11.69,True,ActiveAero,22,22.6,False,-1.46,2,5.474,0.34,Q2,madring,Mercedes
+BOR,Audi,93.388,2026,30.9,17.5,942.9,False,53.5,10.0,16.0,12.54,12.23,True,ActiveAero,22,22.6,False,-0.31,1,5.474,0.62,Q2,madring,Audi
+RUS,Mercedes,93.518,2026,30.9,17.5,942.9,False,53.5,201.0,468.0,2.92,2.65,True,ActiveAero,22,22.6,False,-0.27,7,5.474,0.43,Q2,madring,Mercedes
+VER,Red Bull Racing,92.431,2026,30.9,17.5,942.9,False,53.5,127.0,204.0,5.58,7.2,True,ActiveAero,22,22.6,False,1.62,11,5.474,0.62,Q2,madring,Ford RBPT
+NOR,McLaren,92.873,2026,30.9,17.5,942.9,False,53.5,171.0,287.0,4.77,5.15,True,ActiveAero,22,22.6,False,0.38,7,5.474,0.6,Q2,madring,Mercedes
+LIN,Racing Bulls,93.204,2026,30.9,17.5,942.9,False,53.5,29.0,75.0,10.85,11.08,True,ActiveAero,22,22.6,False,0.23,0,5.474,0.39,Q2,madring,Ford RBPT
+TSU,Racing Bulls,94.084,2026,30.9,17.5,942.9,False,53.5,1.0,75.0,14.5,11.08,True,ActiveAero,22,22.6,False,-3.42,5,5.474,0.01,Q2,madring,Ford RBPT
+OCO,Haas F1 Team,93.667,2026,30.9,17.9,942.9,False,53.3,3.0,21.0,15.31,15.12,True,ActiveAero,22,22.4,False,-0.19,9,5.474,0.14,Q2,madring,Ferrari
+LAW,Red Bull Racing,92.78,2026,30.9,17.9,942.9,False,53.3,51.0,204.0,10.77,7.2,True,ActiveAero,22,22.4,False,-3.57,3,5.474,0.25,Q2,madring,Ford RBPT
+LEC,Ferrari,93.026,2026,30.9,17.9,942.9,False,53.3,155.0,346.0,4.54,4.42,True,ActiveAero,22,22.4,False,-0.12,8,5.474,0.45,Q2,madring,Ferrari
+HAM,Ferrari,92.715,2026,30.9,17.9,942.9,False,53.3,191.0,346.0,4.31,4.42,True,ActiveAero,22,22.4,False,0.11,19,5.474,0.55,Q2,madring,Ferrari
+ANT,Mercedes,92.14,2026,31.2,17.9,942.7,False,53.3,267.0,468.0,2.38,2.65,True,ActiveAero,22,22.1,False,0.27,1,5.474,0.57,Q3,madring,Mercedes
+RUS,Mercedes,92.265,2026,31.2,17.9,942.7,False,53.3,201.0,468.0,2.92,2.65,True,ActiveAero,22,22.1,False,-0.27,7,5.474,0.43,Q3,madring,Mercedes
+COL,Alpine,93.389,2026,31.2,17.9,942.7,False,53.3,21.0,62.0,13.15,11.69,True,ActiveAero,22,22.1,False,-1.46,2,5.474,0.34,Q3,madring,Mercedes
+NOR,McLaren,92.525,2026,31.2,17.9,942.7,False,53.3,171.0,287.0,4.77,5.15,True,ActiveAero,22,22.1,False,0.38,7,5.474,0.6,Q3,madring,Mercedes
+LEC,Ferrari,92.285,2026,31.2,17.9,942.7,False,53.3,155.0,346.0,4.54,4.42,True,ActiveAero,22,22.1,False,-0.12,8,5.474,0.45,Q3,madring,Ferrari
+HAM,Ferrari,92.079,2026,31.2,18.3,942.7,False,53.5,191.0,346.0,4.31,4.42,True,ActiveAero,22,22.3,False,0.11,19,5.474,0.55,Q3,madring,Ferrari
+LIN,Racing Bulls,93.812,2026,31.2,18.3,942.7,False,53.5,29.0,75.0,10.85,11.08,True,ActiveAero,22,22.3,False,0.23,0,5.474,0.39,Q3,madring,Ford RBPT
+LAW,Red Bull Racing,92.633,2026,31.2,18.3,942.7,False,53.5,51.0,204.0,10.77,7.2,True,ActiveAero,22,22.3,False,-3.57,3,5.474,0.25,Q3,madring,Ford RBPT
+PIA,McLaren,92.542,2026,31.2,18.3,942.7,False,53.5,116.0,287.0,5.54,5.15,True,ActiveAero,22,22.3,False,-0.39,3,5.474,0.4,Q3,madring,Mercedes
+VER,Red Bull Racing,92.333,2026,31.2,18.3,942.7,False,53.5,127.0,204.0,5.58,7.2,True,ActiveAero,22,22.3,False,1.62,11,5.474,0.62,Q3,madring,Ford RBPT
+ANT,Mercedes,91.835,2026,30.9,17.9,942.7,False,53.1,267.0,468.0,2.38,2.65,True,ActiveAero,22,22.2,False,0.27,1,5.474,0.57,Q3,madring,Mercedes
+RUS,Mercedes,92.149,2026,30.9,17.9,942.7,False,53.1,201.0,468.0,2.92,2.65,True,ActiveAero,22,22.2,False,-0.27,7,5.474,0.43,Q3,madring,Mercedes
+COL,Alpine,92.903,2026,30.9,17.9,942.7,False,53.1,21.0,62.0,13.15,11.69,True,ActiveAero,22,22.2,False,-1.46,2,5.474,0.34,Q3,madring,Mercedes
+LIN,Racing Bulls,93.041,2026,30.9,17.9,942.7,False,53.1,29.0,75.0,10.85,11.08,True,ActiveAero,22,22.2,False,0.23,0,5.474,0.39,Q3,madring,Ford RBPT
+LEC,Ferrari,92.019,2026,30.9,17.9,942.7,False,53.1,155.0,346.0,4.54,4.42,True,ActiveAero,22,22.2,False,-0.12,8,5.474,0.45,Q3,madring,Ferrari
+HAM,Ferrari,92.013,2026,30.9,17.9,942.7,False,53.1,191.0,346.0,4.31,4.42,True,ActiveAero,22,22.2,False,0.11,19,5.474,0.55,Q3,madring,Ferrari
+LAW,Red Bull Racing,92.316,2026,30.9,17.9,942.7,False,53.1,51.0,204.0,10.77,7.2,True,ActiveAero,22,22.2,False,-3.57,3,5.474,0.25,Q3,madring,Ford RBPT
+NOR,McLaren,91.824,2026,30.9,18.1,942.7,False,53.6,171.0,287.0,4.77,5.15,True,ActiveAero,22,22.7,False,0.38,7,5.474,0.6,Q3,madring,Mercedes
+PIA,McLaren,92.294,2026,30.9,18.1,942.7,False,53.6,116.0,287.0,5.54,5.15,True,ActiveAero,22,22.7,False,-0.39,3,5.474,0.4,Q3,madring,Mercedes
+VER,Red Bull Racing,91.964,2026,30.9,18.1,942.7,False,53.6,127.0,204.0,5.58,7.2,True,ActiveAero,22,22.7,False,1.62,11,5.474,0.62,Q3,madring,Ford RBPT
+BOT,Cadillac,108.29,2026,24.6,68.1,1024.0,False,39.5,0.0,0.0,19.86,19.86,True,ActiveAero,20,14.9,False,0.0,12,6.003,0.5,Q1,baku,Ferrari
+COL,Alpine,105.768,2026,24.6,68.1,1024.0,False,39.5,27.0,68.0,12.86,11.68,True,ActiveAero,20,14.9,False,-1.18,2,6.003,0.4,Q1,baku,Mercedes
+PER,Cadillac,106.658,2026,24.6,68.1,1024.0,False,39.5,0.0,0.0,19.86,19.86,True,ActiveAero,20,14.9,False,0.0,14,6.003,0.5,Q1,baku,Ferrari
+GAS,Alpine,107.108,2026,24.6,68.1,1024.0,False,39.5,41.0,68.0,10.5,11.68,True,ActiveAero,20,14.9,False,1.18,9,6.003,0.6,Q1,baku,Mercedes
+BEA,Haas F1 Team,106.557,2026,24.6,68.1,1024.0,False,39.5,18.0,21.0,14.92,15.04,True,ActiveAero,20,14.9,False,0.12,2,6.003,0.86,Q1,baku,Ferrari
+ALO,Aston Martin,107.845,2026,24.6,68.1,1024.0,False,39.5,3.0,3.0,19.5,20.15,True,ActiveAero,20,14.9,False,0.65,22,6.003,1.0,Q1,baku,Honda
+HUL,Audi,106.689,2026,24.6,68.1,1024.0,False,39.5,7.0,17.0,11.86,12.18,True,ActiveAero,20,14.9,False,0.32,14,6.003,0.41,Q1,baku,Audi
+OCO,Haas F1 Team,106.247,2026,24.6,68.1,1024.0,False,39.5,3.0,21.0,15.14,15.04,True,ActiveAero,20,14.9,False,-0.1,9,6.003,0.14,Q1,baku,Ferrari
+BOR,Audi,106.124,2026,24.6,68.1,1024.0,False,39.5,10.0,17.0,12.5,12.18,True,ActiveAero,20,14.9,False,-0.32,1,6.003,0.59,Q1,baku,Audi
+LIN,Racing Bulls,106.331,2026,24.6,68.1,1024.0,False,39.5,31.0,77.0,10.79,11.18,True,ActiveAero,20,14.9,False,0.39,0,6.003,0.4,Q1,baku,Ford RBPT
+LAW,Racing Bulls,106.141,2026,24.6,68.1,1024.0,False,39.5,59.0,230.0,10.57,7.07,True,ActiveAero,20,14.9,False,-3.5,3,6.003,0.26,Q1,baku,Ford RBPT
+VER,Red Bull Racing,105.168,2026,24.6,68.2,1023.9,False,40.3,145.0,230.0,5.38,7.07,True,ActiveAero,20,15.7,False,1.69,11,6.003,0.63,Q1,baku,Ford RBPT
+RUS,Mercedes,105.896,2026,24.6,68.2,1023.9,False,40.3,211.0,503.0,3.14,2.75,True,ActiveAero,20,15.7,False,-0.39,7,6.003,0.42,Q1,baku,Mercedes
+ANT,Mercedes,105.504,2026,24.6,68.2,1023.9,False,40.3,292.0,503.0,2.36,2.75,True,ActiveAero,20,15.7,False,0.39,1,6.003,0.58,Q1,baku,Mercedes
+HAD,Red Bull Racing,104.702,2026,24.6,68.2,1023.9,False,40.3,71.0,230.0,8.27,7.07,True,ActiveAero,20,15.7,False,-1.2,1,6.003,0.31,Q1,baku,Ford RBPT
+ALB,Williams,107.082,2026,24.6,68.2,1023.9,False,40.3,5.0,11.0,16.57,16.11,True,ActiveAero,20,15.7,False,-0.46,6,6.003,0.45,Q1,baku,Mercedes
+SAI,Williams,105.903,2026,24.6,68.2,1023.9,False,40.3,6.0,11.0,15.62,16.11,True,ActiveAero,20,15.7,False,0.49,11,6.003,0.55,Q1,baku,Mercedes
+HAM,Ferrari,104.857,2026,24.6,68.2,1023.9,False,40.3,191.0,358.0,4.29,4.43,True,ActiveAero,20,15.7,False,0.14,19,6.003,0.53,Q1,baku,Ferrari
+LEC,Ferrari,105.401,2026,24.6,68.0,1023.9,False,40.5,167.0,358.0,4.57,4.43,True,ActiveAero,20,15.9,False,-0.14,8,6.003,0.47,Q1,baku,Ferrari
+NOR,McLaren,105.841,2026,24.6,68.0,1023.9,False,40.5,186.0,306.0,4.5,5.07,True,ActiveAero,20,15.9,False,0.57,7,6.003,0.61,Q1,baku,Mercedes
+PIA,McLaren,105.014,2026,24.6,68.0,1023.9,False,40.5,120.0,306.0,5.64,5.07,True,ActiveAero,20,15.9,False,-0.57,3,6.003,0.39,Q1,baku,Mercedes
+STR,Aston Martin,108.497,2026,24.6,67.8,1024.0,False,40.0,0.0,3.0,20.92,20.15,True,ActiveAero,20,15.4,False,-0.77,9,6.003,0.0,Q1,baku,Honda
+PER,Cadillac,106.845,2026,24.7,66.5,1024.0,False,40.0,0.0,0.0,19.86,19.86,True,ActiveAero,20,15.3,False,0.0,14,6.003,0.5,Q1,baku,Ferrari
+BEA,Haas F1 Team,106.146,2026,24.7,66.5,1024.0,False,40.0,18.0,21.0,14.92,15.04,True,ActiveAero,20,15.3,False,0.12,2,6.003,0.86,Q1,baku,Ferrari
+OCO,Haas F1 Team,105.662,2026,24.7,66.5,1024.0,False,40.0,3.0,21.0,15.14,15.04,True,ActiveAero,20,15.3,False,-0.1,9,6.003,0.14,Q1,baku,Ferrari
+HUL,Audi,106.365,2026,24.7,66.5,1024.0,False,40.0,7.0,17.0,11.86,12.18,True,ActiveAero,20,15.3,False,0.32,14,6.003,0.41,Q1,baku,Audi
+BOR,Audi,105.799,2026,24.7,66.5,1024.0,False,40.0,10.0,17.0,12.5,12.18,True,ActiveAero,20,15.3,False,-0.32,1,6.003,0.59,Q1,baku,Audi
+LAW,Racing Bulls,105.697,2026,24.7,66.5,1024.0,False,40.0,59.0,230.0,10.57,7.07,True,ActiveAero,20,15.3,False,-3.5,3,6.003,0.26,Q1,baku,Ford RBPT
+VER,Red Bull Racing,104.279,2026,24.7,66.5,1024.0,False,40.0,145.0,230.0,5.38,7.07,True,ActiveAero,20,15.3,False,1.69,11,6.003,0.63,Q1,baku,Ford RBPT
+LEC,Ferrari,104.36,2026,24.6,66.4,1024.0,False,38.5,167.0,358.0,4.57,4.43,True,ActiveAero,20,13.9,False,-0.14,8,6.003,0.47,Q1,baku,Ferrari
+SAI,Williams,108.054,2026,24.6,66.4,1024.0,False,38.5,6.0,11.0,15.62,16.11,True,ActiveAero,20,13.9,False,0.49,11,6.003,0.55,Q1,baku,Mercedes
+BEA,Haas F1 Team,106.286,2026,24.6,66.4,1024.0,False,38.5,18.0,21.0,14.92,15.04,True,ActiveAero,20,13.9,False,0.12,2,6.003,0.86,Q1,baku,Ferrari
+OCO,Haas F1 Team,105.788,2026,24.6,66.4,1024.0,False,38.5,3.0,21.0,15.14,15.04,True,ActiveAero,20,13.9,False,-0.1,9,6.003,0.14,Q1,baku,Ferrari
+ALB,Williams,106.068,2026,24.6,66.4,1024.0,False,38.5,5.0,11.0,16.57,16.11,True,ActiveAero,20,13.9,False,-0.46,6,6.003,0.45,Q1,baku,Mercedes
+LIN,Racing Bulls,106.093,2026,24.6,66.4,1024.0,False,38.5,31.0,77.0,10.79,11.18,True,ActiveAero,20,13.9,False,0.39,0,6.003,0.4,Q1,baku,Ford RBPT
+VER,Red Bull Racing,104.041,2026,24.6,66.4,1024.0,False,38.5,145.0,230.0,5.38,7.07,True,ActiveAero,20,13.9,False,1.69,11,6.003,0.63,Q1,baku,Ford RBPT
+GAS,Alpine,105.277,2026,24.6,66.4,1024.0,False,38.5,41.0,68.0,10.5,11.68,True,ActiveAero,20,13.9,False,1.18,9,6.003,0.6,Q1,baku,Mercedes
+ALO,Aston Martin,106.593,2026,24.5,67.2,1024.0,False,39.0,3.0,3.0,19.5,20.15,True,ActiveAero,20,14.5,False,0.65,22,6.003,1.0,Q1,baku,Honda
+HAD,Red Bull Racing,104.161,2026,24.5,67.2,1024.0,False,39.0,71.0,230.0,8.27,7.07,True,ActiveAero,20,14.5,False,-1.2,1,6.003,0.31,Q1,baku,Ford RBPT
+COL,Alpine,105.106,2026,24.5,67.2,1024.0,False,39.0,27.0,68.0,12.86,11.68,True,ActiveAero,20,14.5,False,-1.18,2,6.003,0.4,Q1,baku,Mercedes
+HAM,Ferrari,104.26,2026,24.5,67.2,1024.0,False,39.0,191.0,358.0,4.29,4.43,True,ActiveAero,20,14.5,False,0.14,19,6.003,0.53,Q1,baku,Ferrari
+NOR,McLaren,104.571,2026,24.5,68.3,1023.9,False,39.1,186.0,306.0,4.5,5.07,True,ActiveAero,20,14.6,False,0.57,7,6.003,0.61,Q1,baku,Mercedes
+PIA,McLaren,105.573,2026,24.5,68.3,1023.9,False,39.1,120.0,306.0,5.64,5.07,True,ActiveAero,20,14.6,False,-0.57,3,6.003,0.39,Q1,baku,Mercedes
+RUS,Mercedes,103.615,2026,24.5,68.3,1023.9,False,39.1,211.0,503.0,3.14,2.75,True,ActiveAero,20,14.6,False,-0.39,7,6.003,0.42,Q1,baku,Mercedes
+STR,Aston Martin,107.337,2026,24.5,67.8,1023.8,False,39.3,0.0,3.0,20.92,20.15,True,ActiveAero,20,14.8,False,-0.77,9,6.003,0.0,Q1,baku,Honda
+LEC,Ferrari,108.939,2026,24.5,67.8,1023.8,False,39.3,167.0,358.0,4.57,4.43,True,ActiveAero,20,14.8,False,-0.14,8,6.003,0.47,Q1,baku,Ferrari
+SAI,Williams,104.849,2026,24.4,68.6,1023.8,False,37.2,6.0,11.0,15.62,16.11,True,ActiveAero,20,12.8,False,0.49,11,6.003,0.55,Q2,baku,Mercedes
+ALB,Williams,105.019,2026,24.4,68.6,1023.8,False,37.2,5.0,11.0,16.57,16.11,True,ActiveAero,20,12.8,False,-0.46,6,6.003,0.45,Q2,baku,Mercedes
+VER,Red Bull Racing,104.282,2026,24.4,68.6,1023.8,False,37.2,145.0,230.0,5.38,7.07,True,ActiveAero,20,12.8,False,1.69,11,6.003,0.63,Q2,baku,Ford RBPT
+LAW,Racing Bulls,105.292,2026,24.4,68.6,1023.8,False,37.2,59.0,230.0,10.57,7.07,True,ActiveAero,20,12.8,False,-3.5,3,6.003,0.26,Q2,baku,Ford RBPT
+HAD,Red Bull Racing,104.236,2026,24.4,68.6,1023.8,False,37.2,71.0,230.0,8.27,7.07,True,ActiveAero,20,12.8,False,-1.2,1,6.003,0.31,Q2,baku,Ford RBPT
+BEA,Haas F1 Team,105.404,2026,24.4,68.6,1023.8,False,37.2,18.0,21.0,14.92,15.04,True,ActiveAero,20,12.8,False,0.12,2,6.003,0.86,Q2,baku,Ferrari
+OCO,Haas F1 Team,105.076,2026,24.4,68.6,1023.8,False,37.2,3.0,21.0,15.14,15.04,True,ActiveAero,20,12.8,False,-0.1,9,6.003,0.14,Q2,baku,Ferrari
+NOR,McLaren,104.02,2026,24.4,68.6,1023.8,False,37.2,186.0,306.0,4.5,5.07,True,ActiveAero,20,12.8,False,0.57,7,6.003,0.61,Q2,baku,Mercedes
+LIN,Racing Bulls,105.401,2026,24.4,68.6,1023.8,False,37.2,31.0,77.0,10.79,11.18,True,ActiveAero,20,12.8,False,0.39,0,6.003,0.4,Q2,baku,Ford RBPT
+PIA,McLaren,104.05,2026,24.4,68.1,1024.0,False,37.1,120.0,306.0,5.64,5.07,True,ActiveAero,20,12.7,False,-0.57,3,6.003,0.39,Q2,baku,Mercedes
+HAM,Ferrari,104.077,2026,24.4,68.1,1024.0,False,37.1,191.0,358.0,4.29,4.43,True,ActiveAero,20,12.7,False,0.14,19,6.003,0.53,Q2,baku,Ferrari
+LEC,Ferrari,103.835,2026,24.4,68.1,1024.0,False,37.1,167.0,358.0,4.57,4.43,True,ActiveAero,20,12.7,False,-0.14,8,6.003,0.47,Q2,baku,Ferrari
+RUS,Mercedes,103.686,2026,24.4,68.1,1024.0,False,37.1,211.0,503.0,3.14,2.75,True,ActiveAero,20,12.7,False,-0.39,7,6.003,0.42,Q2,baku,Mercedes
+VER,Red Bull Racing,104.752,2026,24.3,69.4,1023.8,False,36.9,145.0,230.0,5.38,7.07,True,ActiveAero,20,12.6,False,1.69,11,6.003,0.63,Q2,baku,Ford RBPT
+LAW,Racing Bulls,105.09,2026,24.3,69.4,1023.8,False,36.9,59.0,230.0,10.57,7.07,True,ActiveAero,20,12.6,False,-3.5,3,6.003,0.26,Q2,baku,Ford RBPT
+HAD,Red Bull Racing,103.88,2026,24.3,69.4,1023.8,False,36.9,71.0,230.0,8.27,7.07,True,ActiveAero,20,12.6,False,-1.2,1,6.003,0.31,Q2,baku,Ford RBPT
+BEA,Haas F1 Team,104.775,2026,24.3,69.4,1023.8,False,36.9,18.0,21.0,14.92,15.04,True,ActiveAero,20,12.6,False,0.12,2,6.003,0.86,Q2,baku,Ferrari
+OCO,Haas F1 Team,105.016,2026,24.3,69.4,1023.8,False,36.9,3.0,21.0,15.14,15.04,True,ActiveAero,20,12.6,False,-0.1,9,6.003,0.14,Q2,baku,Ferrari
+LIN,Racing Bulls,105.106,2026,24.3,69.4,1023.8,False,36.9,31.0,77.0,10.79,11.18,True,ActiveAero,20,12.6,False,0.39,0,6.003,0.4,Q2,baku,Ford RBPT
+HAM,Ferrari,104.037,2026,24.3,69.4,1023.8,False,36.9,191.0,358.0,4.29,4.43,True,ActiveAero,20,12.6,False,0.14,19,6.003,0.53,Q2,baku,Ferrari
+LEC,Ferrari,103.967,2026,24.3,69.9,1024.0,False,36.6,167.0,358.0,4.57,4.43,True,ActiveAero,20,12.3,False,-0.14,8,6.003,0.47,Q2,baku,Ferrari
+COL,Alpine,104.869,2026,24.3,69.6,1023.8,False,36.9,27.0,68.0,12.86,11.68,True,ActiveAero,20,12.6,False,-1.18,2,6.003,0.4,Q2,baku,Mercedes
+GAS,Alpine,104.106,2026,24.3,69.6,1023.8,False,36.9,41.0,68.0,10.5,11.68,True,ActiveAero,20,12.6,False,1.18,9,6.003,0.6,Q2,baku,Mercedes
+RUS,Mercedes,103.793,2026,24.2,69.8,1023.9,False,36.3,211.0,503.0,3.14,2.75,True,ActiveAero,20,12.1,False,-0.39,7,6.003,0.42,Q2,baku,Mercedes
+RUS,Mercedes,103.462,2026,24.2,69.4,1023.8,False,35.5,211.0,503.0,3.14,2.75,True,ActiveAero,20,11.3,False,-0.39,7,6.003,0.42,Q2,baku,Mercedes
+RUS,Mercedes,103.713,2026,24.1,70.8,1023.9,False,35.7,211.0,503.0,3.14,2.75,True,ActiveAero,20,11.6,True,-0.39,7,6.003,0.42,Q3,baku,Mercedes
+SAI,Williams,105.091,2026,24.1,70.6,1023.9,False,35.8,6.0,11.0,15.62,16.11,True,ActiveAero,20,11.7,True,0.49,11,6.003,0.55,Q3,baku,Mercedes
+VER,Red Bull Racing,104.487,2026,24.1,70.6,1023.9,False,35.8,145.0,230.0,5.38,7.07,True,ActiveAero,20,11.7,True,1.69,11,6.003,0.63,Q3,baku,Ford RBPT
+NOR,McLaren,103.672,2026,24.1,70.6,1023.9,False,35.8,186.0,306.0,4.5,5.07,True,ActiveAero,20,11.7,True,0.57,7,6.003,0.61,Q3,baku,Mercedes
+PIA,McLaren,103.571,2026,24.1,70.6,1023.9,False,35.8,120.0,306.0,5.64,5.07,True,ActiveAero,20,11.7,True,-0.57,3,6.003,0.39,Q3,baku,Mercedes
+HAD,Red Bull Racing,103.703,2026,24.0,70.4,1023.8,False,35.4,71.0,230.0,8.27,7.07,True,ActiveAero,20,11.4,True,-1.2,1,6.003,0.31,Q3,baku,Ford RBPT
+RUS,Mercedes,103.037,2026,24.0,70.4,1023.8,False,35.4,211.0,503.0,3.14,2.75,True,ActiveAero,20,11.4,True,-0.39,7,6.003,0.42,Q3,baku,Mercedes
+COL,Alpine,104.963,2026,24.0,70.2,1023.9,False,34.8,27.0,68.0,12.86,11.68,True,ActiveAero,20,10.8,True,-1.18,2,6.003,0.4,Q3,baku,Mercedes
+OCO,Haas F1 Team,98.879,2026,32.8,49.3,1006.8,False,57.9,7.0,27.0,15.07,14.86,False,ActiveAero,15,25.1,False,-0.21,9,5.543,0.26,Q1,sepang,Ferrari
+BEA,Haas F1 Team,98.994,2026,32.8,49.3,1006.8,False,57.9,20.0,27.0,14.64,14.86,False,ActiveAero,15,25.1,False,0.22,2,5.543,0.74,Q1,sepang,Ferrari
+ANT,Mercedes,97.041,2026,32.8,50.7,1006.7,False,58.0,302.0,538.0,3.27,3.13,False,ActiveAero,15,25.2,False,-0.14,1,5.543,0.56,Q1,sepang,Mercedes
+RUS,Mercedes,97.264,2026,32.8,50.7,1006.7,False,58.0,236.0,538.0,3.0,3.13,False,ActiveAero,15,25.2,False,0.13,7,5.543,0.44,Q1,sepang,Mercedes
+VER,Red Bull Racing,96.477,2026,32.8,50.4,1006.7,False,58.0,163.0,263.0,5.57,7.0,False,ActiveAero,15,25.2,False,1.43,11,5.543,0.62,Q1,sepang,Ford RBPT
+HAD,Red Bull Racing,96.898,2026,32.8,50.4,1006.7,False,58.0,86.0,263.0,7.92,7.0,False,ActiveAero,15,25.2,False,-0.92,1,5.543,0.33,Q1,sepang,Ford RBPT
+PER,Cadillac,99.74,2026,32.8,50.4,1006.7,False,58.0,0.0,0.0,19.87,19.93,False,ActiveAero,15,25.2,False,0.06,14,5.543,0.5,Q1,sepang,Ferrari
+STR,Aston Martin,99.113,2026,32.8,50.4,1006.7,False,58.0,0.0,3.0,20.92,20.14,False,ActiveAero,15,25.2,False,-0.78,9,5.543,0.0,Q1,sepang,Honda
+ALO,Aston Martin,97.914,2026,32.8,50.4,1006.7,False,58.0,3.0,3.0,19.47,20.14,False,ActiveAero,15,25.2,False,0.67,22,5.543,1.0,Q1,sepang,Honda
+LEC,Ferrari,96.73,2026,32.8,50.4,1006.7,False,58.0,179.0,378.0,4.4,4.4,False,ActiveAero,15,25.2,False,0.0,8,5.543,0.47,Q1,sepang,Ferrari
+GAS,Alpine,97.174,2026,32.8,50.4,1006.7,False,58.0,41.0,68.0,10.27,11.47,False,ActiveAero,15,25.2,False,1.2,9,5.543,0.6,Q1,sepang,Mercedes
+HAM,Ferrari,96.595,2026,32.8,50.7,1006.6,False,56.7,199.0,378.0,4.4,4.4,False,ActiveAero,15,23.9,False,0.0,19,5.543,0.53,Q1,sepang,Ferrari
+COL,Alpine,97.961,2026,32.8,50.7,1006.6,False,56.7,27.0,68.0,12.67,11.47,False,ActiveAero,15,23.9,False,-1.2,2,5.543,0.4,Q1,sepang,Mercedes
+LAW,Racing Bulls,97.835,2026,32.8,50.7,1006.6,False,56.7,59.0,263.0,10.67,7.0,False,ActiveAero,15,23.9,False,-3.67,3,5.543,0.22,Q1,sepang,Ford RBPT
+SAI,Williams,98.102,2026,32.8,50.7,1006.6,False,56.7,7.0,12.0,15.14,15.76,False,ActiveAero,15,23.9,False,0.62,11,5.543,0.58,Q1,sepang,Mercedes
+ALB,Williams,98.848,2026,32.8,50.7,1006.6,False,56.7,5.0,12.0,16.33,15.76,False,ActiveAero,15,23.9,False,-0.57,6,5.543,0.42,Q1,sepang,Mercedes
+LIN,Racing Bulls,97.883,2026,32.8,50.7,1006.6,False,56.7,37.0,83.0,11.07,11.33,False,ActiveAero,15,23.9,False,0.26,0,5.543,0.45,Q1,sepang,Ford RBPT
+HUL,Audi,98.227,2026,32.8,50.7,1006.6,False,56.7,7.0,17.0,12.27,12.53,False,ActiveAero,15,23.9,False,0.26,14,5.543,0.41,Q1,sepang,Audi
+BOR,Audi,97.99,2026,32.8,50.7,1006.6,False,56.7,10.0,17.0,12.8,12.53,False,ActiveAero,15,23.9,False,-0.27,1,5.543,0.59,Q1,sepang,Audi
+BOT,Cadillac,99.542,2026,32.8,50.7,1006.6,False,56.7,0.0,0.0,20.0,19.93,False,ActiveAero,15,23.9,False,-0.07,12,5.543,0.5,Q1,sepang,Ferrari
+NOR,McLaren,97.092,2026,32.8,50.7,1006.6,False,56.7,186.0,306.0,4.53,5.0,False,ActiveAero,15,23.9,False,0.47,7,5.543,0.61,Q1,sepang,Mercedes
+PIA,McLaren,96.852,2026,32.9,50.5,1006.6,False,56.5,120.0,306.0,5.47,5.0,False,ActiveAero,15,23.6,False,-0.47,3,5.543,0.39,Q1,sepang,Mercedes
+OCO,Haas F1 Team,98.595,2026,32.9,50.5,1006.6,False,56.5,7.0,27.0,15.07,14.86,False,ActiveAero,15,23.6,False,-0.21,9,5.543,0.26,Q1,sepang,Ferrari
+BEA,Haas F1 Team,99.78,2026,33.0,49.5,1006.6,False,56.5,20.0,27.0,14.64,14.86,False,ActiveAero,15,23.5,False,0.22,2,5.543,0.74,Q1,sepang,Ferrari
+OCO,Haas F1 Team,98.233,2026,32.9,50.9,1006.7,False,57.2,7.0,27.0,15.07,14.86,False,ActiveAero,15,24.3,False,-0.21,9,5.543,0.26,Q1,sepang,Ferrari
+LAW,Racing Bulls,97.332,2026,32.9,50.9,1006.7,False,57.2,59.0,263.0,10.67,7.0,False,ActiveAero,15,24.3,False,-3.67,3,5.543,0.22,Q1,sepang,Ford RBPT
+STR,Aston Martin,97.729,2026,32.9,51.1,1006.7,False,57.0,0.0,3.0,20.92,20.14,False,ActiveAero,15,24.1,False,-0.78,9,5.543,0.0,Q1,sepang,Honda
+PER,Cadillac,98.933,2026,32.9,51.1,1006.7,False,57.0,0.0,0.0,19.87,19.93,False,ActiveAero,15,24.1,False,0.06,14,5.543,0.5,Q1,sepang,Ferrari
+BOT,Cadillac,98.611,2026,32.9,51.1,1006.7,False,57.0,0.0,0.0,20.0,19.93,False,ActiveAero,15,24.1,False,-0.07,12,5.543,0.5,Q1,sepang,Ferrari
+ALO,Aston Martin,97.721,2026,32.9,51.1,1006.7,False,57.0,3.0,3.0,19.47,20.14,False,ActiveAero,15,24.1,False,0.67,22,5.543,1.0,Q1,sepang,Honda
+BEA,Haas F1 Team,97.98,2026,32.9,51.1,1006.7,False,57.0,20.0,27.0,14.64,14.86,False,ActiveAero,15,24.1,False,0.22,2,5.543,0.74,Q1,sepang,Ferrari
+SAI,Williams,97.651,2026,32.9,51.1,1006.7,False,57.0,7.0,12.0,15.14,15.76,False,ActiveAero,15,24.1,False,0.62,11,5.543,0.58,Q1,sepang,Mercedes
+ALB,Williams,98.6,2026,32.9,51.1,1006.7,False,57.0,5.0,12.0,16.33,15.76,False,ActiveAero,15,24.1,False,-0.57,6,5.543,0.42,Q1,sepang,Mercedes
+HUL,Audi,97.97,2026,32.9,51.1,1006.7,False,57.0,7.0,17.0,12.27,12.53,False,ActiveAero,15,24.1,False,0.26,14,5.543,0.41,Q1,sepang,Audi
+BOR,Audi,97.106,2026,32.9,51.1,1006.7,False,57.0,10.0,17.0,12.8,12.53,False,ActiveAero,15,24.1,False,-0.27,1,5.543,0.59,Q1,sepang,Audi
+GAS,Alpine,97.72,2026,33.0,50.7,1006.6,False,56.7,41.0,68.0,10.27,11.47,False,ActiveAero,15,23.7,False,1.2,9,5.543,0.6,Q1,sepang,Mercedes
+COL,Alpine,97.179,2026,33.0,50.7,1006.6,False,56.7,27.0,68.0,12.67,11.47,False,ActiveAero,15,23.7,False,-1.2,2,5.543,0.4,Q1,sepang,Mercedes
+HAD,Red Bull Racing,96.192,2026,32.8,48.7,1006.4,False,55.8,86.0,263.0,7.92,7.0,False,ActiveAero,15,23.0,False,-0.92,1,5.543,0.33,Q2,sepang,Ford RBPT
+VER,Red Bull Racing,95.696,2026,32.8,48.7,1006.4,False,55.8,163.0,263.0,5.57,7.0,False,ActiveAero,15,23.0,False,1.43,11,5.543,0.62,Q2,sepang,Ford RBPT
+ANT,Mercedes,96.075,2026,32.8,49.1,1006.4,False,55.1,302.0,538.0,3.27,3.13,False,ActiveAero,15,22.3,False,-0.14,1,5.543,0.56,Q2,sepang,Mercedes
+RUS,Mercedes,96.245,2026,32.8,49.1,1006.4,False,55.1,236.0,538.0,3.0,3.13,False,ActiveAero,15,22.3,False,0.13,7,5.543,0.44,Q2,sepang,Mercedes
+SAI,Williams,98.88,2026,32.8,49.1,1006.4,False,55.1,7.0,12.0,15.14,15.76,False,ActiveAero,15,22.3,False,0.62,11,5.543,0.58,Q2,sepang,Mercedes
+LEC,Ferrari,95.97,2026,32.8,49.1,1006.4,False,55.1,179.0,378.0,4.4,4.4,False,ActiveAero,15,22.3,False,0.0,8,5.543,0.47,Q2,sepang,Ferrari
+NOR,McLaren,96.173,2026,32.8,49.1,1006.4,False,55.1,186.0,306.0,4.53,5.0,False,ActiveAero,15,22.3,False,0.47,7,5.543,0.61,Q2,sepang,Mercedes
+HAM,Ferrari,96.032,2026,32.8,49.1,1006.4,False,55.1,199.0,378.0,4.4,4.4,False,ActiveAero,15,22.3,False,0.0,19,5.543,0.53,Q2,sepang,Ferrari
+STR,Aston Martin,98.807,2026,32.8,49.1,1006.4,False,55.1,0.0,3.0,20.92,20.14,False,ActiveAero,15,22.3,False,-0.78,9,5.543,0.0,Q2,sepang,Honda
+LAW,Racing Bulls,97.773,2026,32.7,48.8,1006.5,False,55.8,59.0,263.0,10.67,7.0,False,ActiveAero,15,23.1,False,-3.67,3,5.543,0.22,Q2,sepang,Ford RBPT
+BOR,Audi,97.12,2026,32.7,48.8,1006.5,False,55.8,10.0,17.0,12.8,12.53,False,ActiveAero,15,23.1,False,-0.27,1,5.543,0.59,Q2,sepang,Audi
+GAS,Alpine,96.657,2026,32.7,48.8,1006.5,False,55.8,41.0,68.0,10.27,11.47,False,ActiveAero,15,23.1,False,1.2,9,5.543,0.6,Q2,sepang,Mercedes
+PIA,McLaren,96.02,2026,32.7,48.8,1006.5,False,55.8,120.0,306.0,5.47,5.0,False,ActiveAero,15,23.1,False,-0.47,3,5.543,0.39,Q2,sepang,Mercedes
+ANT,Mercedes,95.959,2026,32.9,48.8,1006.3,False,55.4,302.0,538.0,3.27,3.13,False,ActiveAero,15,22.5,False,-0.14,1,5.543,0.56,Q2,sepang,Mercedes
+LAW,Racing Bulls,97.023,2026,32.7,48.7,1006.3,False,55.3,59.0,263.0,10.67,7.0,False,ActiveAero,15,22.6,False,-3.67,3,5.543,0.22,Q2,sepang,Ford RBPT
+STR,Aston Martin,97.566,2026,32.7,48.7,1006.3,False,55.3,0.0,3.0,20.92,20.14,False,ActiveAero,15,22.6,False,-0.78,9,5.543,0.0,Q2,sepang,Honda
+ALO,Aston Martin,97.22,2026,32.7,48.7,1006.3,False,55.3,3.0,3.0,19.47,20.14,False,ActiveAero,15,22.6,False,0.67,22,5.543,1.0,Q2,sepang,Honda
+GAS,Alpine,96.41,2026,32.7,48.7,1006.3,False,55.3,41.0,68.0,10.27,11.47,False,ActiveAero,15,22.6,False,1.2,9,5.543,0.6,Q2,sepang,Mercedes
+SAI,Williams,97.527,2026,32.7,48.7,1006.3,False,55.3,7.0,12.0,15.14,15.76,False,ActiveAero,15,22.6,False,0.62,11,5.543,0.58,Q2,sepang,Mercedes
+HAM,Ferrari,97.245,2026,32.7,48.7,1006.3,False,55.3,199.0,378.0,4.4,4.4,False,ActiveAero,15,22.6,False,0.0,19,5.543,0.53,Q2,sepang,Ferrari
+BOR,Audi,96.814,2026,32.7,48.7,1006.3,False,55.3,10.0,17.0,12.8,12.53,False,ActiveAero,15,22.6,False,-0.27,1,5.543,0.59,Q2,sepang,Audi
+RUS,Mercedes,96.032,2026,32.4,50.7,1006.3,False,54.7,236.0,538.0,3.0,3.13,False,ActiveAero,15,22.3,False,0.13,7,5.543,0.44,Q3,sepang,Mercedes
+HAD,Red Bull Racing,95.558,2026,32.4,50.7,1006.3,False,54.7,86.0,263.0,7.92,7.0,False,ActiveAero,15,22.3,False,-0.92,1,5.543,0.33,Q3,sepang,Ford RBPT
+LEC,Ferrari,95.878,2026,32.4,50.7,1006.3,False,54.7,179.0,378.0,4.4,4.4,False,ActiveAero,15,22.3,False,0.0,8,5.543,0.47,Q3,sepang,Ferrari
+HAM,Ferrari,95.745,2026,32.4,50.7,1006.3,False,54.7,199.0,378.0,4.4,4.4,False,ActiveAero,15,22.3,False,0.0,19,5.543,0.53,Q3,sepang,Ferrari
+GAS,Alpine,97.402,2026,32.4,50.7,1006.3,False,54.7,41.0,68.0,10.27,11.47,False,ActiveAero,15,22.3,False,1.2,9,5.543,0.6,Q3,sepang,Mercedes
+NOR,McLaren,95.982,2026,32.4,50.7,1006.3,False,54.7,186.0,306.0,4.53,5.0,False,ActiveAero,15,22.3,False,0.47,7,5.543,0.61,Q3,sepang,Mercedes
+PIA,McLaren,95.762,2026,32.3,50.1,1006.3,False,54.4,120.0,306.0,5.47,5.0,False,ActiveAero,15,22.1,False,-0.47,3,5.543,0.39,Q3,sepang,Mercedes
+VER,Red Bull Racing,95.25,2026,32.3,50.1,1006.3,False,54.4,163.0,263.0,5.57,7.0,False,ActiveAero,15,22.1,False,1.43,11,5.543,0.62,Q3,sepang,Ford RBPT
+BOR,Audi,97.673,2026,32.3,50.1,1006.3,False,54.4,10.0,17.0,12.8,12.53,False,ActiveAero,15,22.1,False,-0.27,1,5.543,0.59,Q3,sepang,Audi
+ANT,Mercedes,95.631,2026,32.4,50.1,1006.3,False,53.5,302.0,538.0,3.27,3.13,False,ActiveAero,15,21.1,False,-0.14,1,5.543,0.56,Q3,sepang,Mercedes
+HAD,Red Bull Racing,95.559,2026,32.5,51.0,1006.2,False,53.6,86.0,263.0,7.92,7.0,False,ActiveAero,15,21.1,False,-0.92,1,5.543,0.33,Q3,sepang,Ford RBPT
+VER,Red Bull Racing,95.13,2026,32.5,51.0,1006.2,False,53.6,163.0,263.0,5.57,7.0,False,ActiveAero,15,21.1,False,1.43,11,5.543,0.62,Q3,sepang,Ford RBPT
+LEC,Ferrari,95.666,2026,32.5,51.0,1006.2,False,53.6,179.0,378.0,4.4,4.4,False,ActiveAero,15,21.1,False,0.0,8,5.543,0.47,Q3,sepang,Ferrari
+HAM,Ferrari,95.428,2026,32.5,50.9,1006.2,False,53.8,199.0,378.0,4.4,4.4,False,ActiveAero,15,21.3,False,0.0,19,5.543,0.53,Q3,sepang,Ferrari
+GAS,Alpine,97.21,2026,32.5,50.9,1006.2,False,53.8,41.0,68.0,10.27,11.47,False,ActiveAero,15,21.3,False,1.2,9,5.543,0.6,Q3,sepang,Mercedes
+BOR,Audi,97.677,2026,32.5,50.9,1006.2,False,53.8,10.0,17.0,12.8,12.53,False,ActiveAero,15,21.3,False,-0.27,1,5.543,0.59,Q3,sepang,Audi
+PIA,McLaren,95.887,2026,32.5,50.9,1006.2,False,53.8,120.0,306.0,5.47,5.0,False,ActiveAero,15,21.3,False,-0.47,3,5.543,0.39,Q3,sepang,Mercedes
+RUS,Mercedes,95.871,2026,32.5,50.9,1006.2,False,53.8,236.0,538.0,3.0,3.13,False,ActiveAero,15,21.3,False,0.13,7,5.543,0.44,Q3,sepang,Mercedes
+NOR,McLaren,95.757,2026,32.5,50.9,1006.2,False,53.8,186.0,306.0,4.53,5.0,False,ActiveAero,15,21.3,False,0.47,7,5.543,0.61,Q3,sepang,Mercedes
+BOT,Cadillac,96.868,2026,30.2,77.9,1009.0,False,42.6,0.0,0.0,20.06,20.03,True,ActiveAero,19,12.4,True,-0.03,12,4.94,0.5,SQ1,marina_bay,Ferrari
+LEC,Ferrari,94.055,2026,30.2,77.9,1009.0,False,42.6,191.0,405.0,4.44,4.34,True,ActiveAero,19,12.4,True,-0.1,8,4.94,0.47,SQ1,marina_bay,Ferrari
+RUS,Mercedes,94.331,2026,30.2,77.9,1009.0,False,42.6,236.0,556.0,3.31,3.31,True,ActiveAero,19,12.4,True,0.0,7,4.94,0.42,SQ1,marina_bay,Mercedes
+ANT,Mercedes,94.392,2026,30.2,77.9,1009.0,False,42.6,320.0,556.0,3.31,3.31,True,ActiveAero,19,12.4,True,0.0,1,4.94,0.58,SQ1,marina_bay,Mercedes
+HUL,Audi,94.359,2026,30.2,77.9,1009.0,False,42.6,7.0,17.0,12.56,12.59,True,ActiveAero,19,12.4,True,0.03,14,4.94,0.41,SQ1,marina_bay,Audi
+BOR,Audi,96.03,2026,30.2,77.9,1009.0,False,42.6,10.0,17.0,12.62,12.59,True,ActiveAero,19,12.4,True,-0.03,1,4.94,0.59,SQ1,marina_bay,Audi
+HAM,Ferrari,93.782,2026,30.2,77.9,1009.0,False,42.6,214.0,405.0,4.25,4.34,True,ActiveAero,19,12.4,True,0.09,19,4.94,0.53,SQ1,marina_bay,Ferrari
+NOR,McLaren,94.257,2026,30.2,78.0,1009.0,False,43.4,188.0,316.0,4.62,5.09,True,ActiveAero,19,13.2,True,0.47,7,4.94,0.59,SQ1,marina_bay,Mercedes
+BEA,Haas F1 Team,94.95,2026,30.3,78.1,1009.0,False,41.9,20.0,27.0,14.87,15.1,True,ActiveAero,19,11.6,True,0.23,2,4.94,0.74,SQ1,marina_bay,Ferrari
+LIN,Racing Bulls,95.136,2026,30.3,78.1,1009.0,False,41.9,38.0,90.0,11.38,11.47,True,ActiveAero,19,11.6,True,0.09,0,4.94,0.42,SQ1,marina_bay,Ford RBPT
+ALO,Aston Martin,94.96,2026,30.3,78.1,1009.0,False,41.9,7.0,7.0,19.0,19.67,True,ActiveAero,19,11.6,True,0.67,22,4.94,1.0,SQ1,marina_bay,Honda
+STR,Aston Martin,95.662,2026,30.3,78.1,1009.0,False,41.9,0.0,7.0,20.43,19.67,True,ActiveAero,19,11.6,True,-0.76,9,4.94,0.0,SQ1,marina_bay,Honda
+LAW,Racing Bulls,94.855,2026,30.3,78.1,1009.0,False,41.9,65.0,298.0,10.69,6.68,True,ActiveAero,19,11.6,True,-4.01,3,4.94,0.22,SQ1,marina_bay,Ford RBPT
+ALB,Williams,96.13,2026,30.3,77.9,1009.0,False,42.7,5.0,12.0,16.56,15.81,True,ActiveAero,19,12.4,True,-0.75,6,4.94,0.42,SQ1,marina_bay,Mercedes
+SAI,Williams,97.376,2026,30.3,77.9,1009.0,False,42.7,7.0,12.0,15.0,15.81,True,ActiveAero,19,12.4,True,0.81,11,4.94,0.58,SQ1,marina_bay,Mercedes
+COL,Alpine,95.048,2026,30.3,77.9,1009.0,False,42.7,27.0,68.0,12.81,11.5,True,ActiveAero,19,12.4,True,-1.31,2,4.94,0.4,SQ1,marina_bay,Mercedes
+PIA,McLaren,94.277,2026,30.3,77.9,1009.0,False,42.7,128.0,316.0,5.56,5.09,True,ActiveAero,19,12.4,True,-0.47,3,4.94,0.41,SQ1,marina_bay,Mercedes
+GAS,Alpine,94.673,2026,30.3,77.9,1009.0,False,42.7,41.0,68.0,10.19,11.5,True,ActiveAero,19,12.4,True,1.31,9,4.94,0.6,SQ1,marina_bay,Mercedes
+VER,Red Bull Racing,93.477,2026,30.3,77.9,1009.0,False,42.7,188.0,298.0,5.27,6.68,True,ActiveAero,19,12.4,True,1.41,11,4.94,0.63,SQ1,marina_bay,Ford RBPT
+OCO,Haas F1 Team,95.004,2026,30.3,77.9,1009.0,False,42.7,7.0,27.0,15.31,15.1,True,ActiveAero,19,12.4,True,-0.21,9,4.94,0.26,SQ1,marina_bay,Ferrari
+HAD,Red Bull Racing,94.182,2026,30.3,77.9,1009.0,False,42.7,96.0,298.0,7.54,6.68,True,ActiveAero,19,12.4,True,-0.86,1,4.94,0.32,SQ1,marina_bay,Ford RBPT
+BOT,Cadillac,97.035,2026,30.3,77.9,1009.0,False,42.7,0.0,0.0,20.06,20.03,True,ActiveAero,19,12.4,True,-0.03,12,4.94,0.5,SQ1,marina_bay,Ferrari
+RUS,Mercedes,93.573,2026,30.4,77.6,1009.0,False,42.3,236.0,556.0,3.31,3.31,True,ActiveAero,19,11.9,True,0.0,7,4.94,0.42,SQ1,marina_bay,Mercedes
+ANT,Mercedes,94.566,2026,30.4,77.6,1009.0,False,42.3,320.0,556.0,3.31,3.31,True,ActiveAero,19,11.9,True,0.0,1,4.94,0.58,SQ1,marina_bay,Mercedes
+BOR,Audi,94.69,2026,30.4,77.6,1009.0,False,42.3,10.0,17.0,12.62,12.59,True,ActiveAero,19,11.9,True,-0.03,1,4.94,0.59,SQ1,marina_bay,Audi
+VER,Red Bull Racing,92.724,2026,30.1,76.8,1009.5,False,43.1,188.0,298.0,5.27,6.68,True,ActiveAero,19,13.0,True,1.41,11,4.94,0.63,SQ2,marina_bay,Ford RBPT
+BEA,Haas F1 Team,94.433,2026,30.1,76.8,1009.5,False,43.1,20.0,27.0,14.87,15.1,True,ActiveAero,19,13.0,True,0.23,2,4.94,0.74,SQ2,marina_bay,Ferrari
+OCO,Haas F1 Team,94.43,2026,30.1,76.8,1009.5,False,43.1,7.0,27.0,15.31,15.1,True,ActiveAero,19,13.0,True,-0.21,9,4.94,0.26,SQ2,marina_bay,Ferrari
+RUS,Mercedes,93.387,2026,30.1,76.8,1009.5,False,43.1,236.0,556.0,3.31,3.31,True,ActiveAero,19,13.0,True,0.0,7,4.94,0.42,SQ2,marina_bay,Mercedes
+ANT,Mercedes,93.037,2026,30.1,76.8,1009.5,False,43.1,320.0,556.0,3.31,3.31,True,ActiveAero,19,13.0,True,0.0,1,4.94,0.58,SQ2,marina_bay,Mercedes
+HUL,Audi,93.42,2026,30.1,76.8,1009.5,False,43.1,7.0,17.0,12.56,12.59,True,ActiveAero,19,13.0,True,0.03,14,4.94,0.41,SQ2,marina_bay,Audi
+BOR,Audi,93.927,2026,30.1,76.8,1009.5,False,43.1,10.0,17.0,12.62,12.59,True,ActiveAero,19,13.0,True,-0.03,1,4.94,0.59,SQ2,marina_bay,Audi
+LAW,Racing Bulls,93.408,2026,30.1,76.8,1009.5,False,43.1,65.0,298.0,10.69,6.68,True,ActiveAero,19,13.0,True,-4.01,3,4.94,0.22,SQ2,marina_bay,Ford RBPT
+ALO,Aston Martin,94.183,2026,30.1,76.6,1009.5,False,43.1,7.0,7.0,19.0,19.67,True,ActiveAero,19,13.0,True,0.67,22,4.94,1.0,SQ2,marina_bay,Honda
+COL,Alpine,94.245,2026,30.1,76.6,1009.5,False,43.1,27.0,68.0,12.81,11.5,True,ActiveAero,19,13.0,True,-1.31,2,4.94,0.4,SQ2,marina_bay,Mercedes
+GAS,Alpine,93.336,2026,30.1,76.6,1009.5,False,43.1,41.0,68.0,10.19,11.5,True,ActiveAero,19,13.0,True,1.31,9,4.94,0.6,SQ2,marina_bay,Mercedes
+HAM,Ferrari,92.562,2026,30.1,76.6,1009.5,False,43.1,214.0,405.0,4.25,4.34,True,ActiveAero,19,13.0,True,0.09,19,4.94,0.53,SQ2,marina_bay,Ferrari
+LEC,Ferrari,92.457,2026,30.1,76.6,1009.5,False,43.1,191.0,405.0,4.44,4.34,True,ActiveAero,19,13.0,True,-0.1,8,4.94,0.47,SQ2,marina_bay,Ferrari
+NOR,McLaren,92.572,2026,30.1,76.6,1009.5,False,43.1,188.0,316.0,4.62,5.09,True,ActiveAero,19,13.0,True,0.47,7,4.94,0.59,SQ2,marina_bay,Mercedes
+PIA,McLaren,93.106,2026,30.1,76.6,1009.5,False,43.1,128.0,316.0,5.56,5.09,True,ActiveAero,19,13.0,True,-0.47,3,4.94,0.41,SQ2,marina_bay,Mercedes
+HAD,Red Bull Racing,93.878,2026,30.2,76.9,1009.5,False,42.5,96.0,298.0,7.54,6.68,True,ActiveAero,19,12.3,True,-0.86,1,4.94,0.32,SQ2,marina_bay,Ford RBPT
+VER,Red Bull Racing,92.701,2026,30.4,76.4,1009.6,False,42.7,188.0,298.0,5.27,6.68,True,ActiveAero,19,12.3,True,1.41,11,4.94,0.63,SQ2,marina_bay,Ford RBPT
+HAD,Red Bull Racing,92.947,2026,30.4,75.9,1009.6,False,42.3,96.0,298.0,7.54,6.68,True,ActiveAero,19,11.9,True,-0.86,1,4.94,0.32,SQ2,marina_bay,Ford RBPT
+ANT,Mercedes,92.998,2026,30.4,75.9,1009.6,False,42.3,320.0,556.0,3.31,3.31,True,ActiveAero,19,11.9,True,0.0,1,4.94,0.58,SQ2,marina_bay,Mercedes
+LAW,Racing Bulls,93.133,2026,30.4,75.9,1009.6,False,42.3,65.0,298.0,10.69,6.68,True,ActiveAero,19,11.9,True,-4.01,3,4.94,0.22,SQ2,marina_bay,Ford RBPT
+ALO,Aston Martin,93.734,2026,30.4,75.9,1009.6,False,42.3,7.0,7.0,19.0,19.67,True,ActiveAero,19,11.9,True,0.67,22,4.94,1.0,SQ2,marina_bay,Honda
+BEA,Haas F1 Team,93.423,2026,30.4,75.9,1009.6,False,42.3,20.0,27.0,14.87,15.1,True,ActiveAero,19,11.9,True,0.23,2,4.94,0.74,SQ2,marina_bay,Ferrari
+OCO,Haas F1 Team,94.368,2026,30.4,74.5,1009.7,False,43.1,7.0,27.0,15.31,15.1,True,ActiveAero,19,12.7,True,-0.21,9,4.94,0.26,SQ2,marina_bay,Ferrari
+LEC,Ferrari,92.246,2026,30.4,74.5,1009.7,False,43.1,191.0,405.0,4.44,4.34,True,ActiveAero,19,12.7,True,-0.1,8,4.94,0.47,SQ2,marina_bay,Ferrari
+COL,Alpine,93.249,2026,30.4,74.5,1009.7,False,43.1,27.0,68.0,12.81,11.5,True,ActiveAero,19,12.7,True,-1.31,2,4.94,0.4,SQ2,marina_bay,Mercedes
+GAS,Alpine,93.155,2026,30.4,74.5,1009.7,False,43.1,41.0,68.0,10.19,11.5,True,ActiveAero,19,12.7,True,1.31,9,4.94,0.6,SQ2,marina_bay,Mercedes
+HUL,Audi,93.662,2026,30.4,74.5,1009.7,False,43.1,7.0,17.0,12.56,12.59,True,ActiveAero,19,12.7,True,0.03,14,4.94,0.41,SQ2,marina_bay,Audi
+BOR,Audi,93.466,2026,30.4,74.5,1009.7,False,43.1,10.0,17.0,12.62,12.59,True,ActiveAero,19,12.7,True,-0.03,1,4.94,0.59,SQ2,marina_bay,Audi
+PIA,McLaren,93.279,2026,30.4,74.5,1009.7,False,43.1,128.0,316.0,5.56,5.09,True,ActiveAero,19,12.7,True,-0.47,3,4.94,0.41,SQ2,marina_bay,Mercedes
+RUS,Mercedes,92.614,2026,30.5,74.3,1009.7,False,42.2,236.0,556.0,3.31,3.31,True,ActiveAero,19,11.7,True,0.0,7,4.94,0.42,SQ2,marina_bay,Mercedes
+NOR,McLaren,91.587,2026,30.5,74.2,1009.7,False,44.3,188.0,316.0,4.62,5.09,True,ActiveAero,19,13.8,True,0.47,7,4.94,0.59,SQ3,marina_bay,Mercedes
+RUS,Mercedes,91.837,2026,30.5,74.2,1009.7,False,44.3,236.0,556.0,3.31,3.31,True,ActiveAero,19,13.8,True,0.0,7,4.94,0.42,SQ3,marina_bay,Mercedes
+PIA,McLaren,91.776,2026,30.5,74.2,1009.7,False,44.3,128.0,316.0,5.56,5.09,True,ActiveAero,19,13.8,True,-0.47,3,4.94,0.41,SQ3,marina_bay,Mercedes
+ANT,Mercedes,92.105,2026,30.5,74.2,1009.7,False,44.3,320.0,556.0,3.31,3.31,True,ActiveAero,19,13.8,True,0.0,1,4.94,0.58,SQ3,marina_bay,Mercedes
+LEC,Ferrari,91.568,2026,30.5,75.4,1009.7,False,43.5,191.0,405.0,4.44,4.34,True,ActiveAero,19,13.0,True,-0.1,8,4.94,0.47,SQ3,marina_bay,Ferrari
+HAM,Ferrari,91.702,2026,30.6,75.8,1009.8,False,43.5,214.0,405.0,4.25,4.34,True,ActiveAero,19,12.9,True,0.09,19,4.94,0.53,SQ3,marina_bay,Ferrari
+LEC,Ferrari,91.399,2026,30.6,76.5,1009.9,False,40.9,191.0,405.0,4.44,4.34,True,ActiveAero,19,10.3,True,-0.1,8,4.94,0.47,SQ3,marina_bay,Ferrari
+VER,Red Bull Racing,91.156,2026,30.6,76.1,1009.8,False,42.3,188.0,298.0,5.27,6.68,True,ActiveAero,19,11.7,True,1.41,11,4.94,0.63,SQ3,marina_bay,Ford RBPT
+HAD,Red Bull Racing,92.048,2026,30.6,76.1,1009.8,False,42.3,96.0,298.0,7.54,6.68,True,ActiveAero,19,11.7,True,-0.86,1,4.94,0.32,SQ3,marina_bay,Ford RBPT
+GAS,Alpine,93.319,2026,30.6,76.1,1009.8,False,42.3,41.0,68.0,10.19,11.5,True,ActiveAero,19,11.7,True,1.31,9,4.94,0.6,SQ3,marina_bay,Mercedes
+LAW,Racing Bulls,92.341,2026,30.6,76.1,1009.8,False,42.3,65.0,298.0,10.69,6.68,True,ActiveAero,19,11.7,True,-4.01,3,4.94,0.22,SQ3,marina_bay,Ford RBPT
+NOR,McLaren,91.653,2026,30.6,76.1,1009.8,False,42.3,188.0,316.0,4.62,5.09,True,ActiveAero,19,11.7,True,0.47,7,4.94,0.59,SQ3,marina_bay,Mercedes
+PIA,McLaren,91.454,2026,30.6,76.1,1009.8,False,42.3,128.0,316.0,5.56,5.09,True,ActiveAero,19,11.7,True,-0.47,3,4.94,0.41,SQ3,marina_bay,Mercedes
+RUS,Mercedes,91.276,2026,30.6,75.7,1009.8,False,41.9,236.0,556.0,3.31,3.31,True,ActiveAero,19,11.3,True,0.0,7,4.94,0.42,SQ3,marina_bay,Mercedes
+ANT,Mercedes,91.849,2026,30.6,75.7,1009.8,False,41.9,320.0,556.0,3.31,3.31,True,ActiveAero,19,11.3,True,0.0,1,4.94,0.58,SQ3,marina_bay,Mercedes
+ALB,Williams,95.162,2026,29.8,76.3,1009.8,False,40.3,5.0,12.0,16.56,15.81,True,ActiveAero,19,10.5,True,-0.75,6,4.94,0.42,Q1,marina_bay,Mercedes
+PER,Cadillac,95.857,2026,29.8,76.3,1009.8,False,40.3,0.0,0.0,20.0,20.03,True,ActiveAero,19,10.5,True,0.03,14,4.94,0.5,Q1,marina_bay,Ferrari
+SAI,Williams,94.35,2026,29.8,75.7,1009.8,False,40.2,7.0,12.0,15.0,15.81,True,ActiveAero,19,10.4,True,0.81,11,4.94,0.58,Q1,marina_bay,Mercedes
+NOR,McLaren,93.047,2026,29.8,75.7,1009.8,False,40.2,188.0,316.0,4.62,5.09,True,ActiveAero,19,10.4,True,0.47,7,4.94,0.59,Q1,marina_bay,Mercedes
+COL,Alpine,93.782,2026,29.8,75.7,1009.8,False,40.2,27.0,68.0,12.81,11.5,True,ActiveAero,19,10.4,True,-1.31,2,4.94,0.4,Q1,marina_bay,Mercedes
+PIA,McLaren,93.076,2026,29.8,75.7,1009.8,False,40.2,128.0,316.0,5.56,5.09,True,ActiveAero,19,10.4,True,-0.47,3,4.94,0.41,Q1,marina_bay,Mercedes
+BOT,Cadillac,95.984,2026,29.8,75.7,1009.8,False,40.2,0.0,0.0,20.06,20.03,True,ActiveAero,19,10.4,True,-0.03,12,4.94,0.5,Q1,marina_bay,Ferrari
+LAW,Racing Bulls,93.765,2026,29.8,75.4,1009.7,False,38.8,65.0,298.0,10.69,6.68,True,ActiveAero,19,9.0,True,-4.01,3,4.94,0.22,Q1,marina_bay,Ford RBPT
+LIN,Racing Bulls,94.987,2026,29.8,75.4,1009.7,False,38.8,38.0,90.0,11.38,11.47,True,ActiveAero,19,9.0,True,0.09,0,4.94,0.42,Q1,marina_bay,Ford RBPT
+STR,Aston Martin,94.946,2026,29.8,75.3,1009.8,False,39.6,0.0,7.0,20.43,19.67,True,ActiveAero,19,9.8,True,-0.76,9,4.94,0.0,Q1,marina_bay,Honda
+RUS,Mercedes,93.705,2026,29.8,75.3,1009.8,False,39.6,236.0,556.0,3.31,3.31,True,ActiveAero,19,9.8,True,0.0,7,4.94,0.42,Q1,marina_bay,Mercedes
+ALO,Aston Martin,94.542,2026,29.8,75.3,1009.8,False,39.6,7.0,7.0,19.0,19.67,True,ActiveAero,19,9.8,True,0.67,22,4.94,1.0,Q1,marina_bay,Honda
+LEC,Ferrari,93.594,2026,29.8,75.3,1009.8,False,38.9,191.0,405.0,4.44,4.34,True,ActiveAero,19,9.1,True,-0.1,8,4.94,0.47,Q1,marina_bay,Ferrari
+HUL,Audi,93.478,2026,29.8,75.3,1009.8,False,38.9,7.0,17.0,12.56,12.59,True,ActiveAero,19,9.1,True,0.03,14,4.94,0.41,Q1,marina_bay,Audi
+OCO,Haas F1 Team,94.687,2026,29.8,75.3,1009.8,False,38.9,7.0,27.0,15.31,15.1,True,ActiveAero,19,9.1,True,-0.21,9,4.94,0.26,Q1,marina_bay,Ferrari
+BEA,Haas F1 Team,93.356,2026,29.8,75.3,1009.8,False,38.9,20.0,27.0,14.87,15.1,True,ActiveAero,19,9.1,True,0.23,2,4.94,0.74,Q1,marina_bay,Ferrari
+NOR,McLaren,92.775,2026,29.8,75.3,1009.8,False,38.9,188.0,316.0,4.62,5.09,True,ActiveAero,19,9.1,True,0.47,7,4.94,0.59,Q1,marina_bay,Mercedes
+GAS,Alpine,93.523,2026,29.9,74.7,1009.8,False,39.2,41.0,68.0,10.19,11.5,True,ActiveAero,19,9.3,True,1.31,9,4.94,0.6,Q1,marina_bay,Mercedes
+PIA,McLaren,93.298,2026,29.9,74.7,1009.8,False,39.2,128.0,316.0,5.56,5.09,True,ActiveAero,19,9.3,True,-0.47,3,4.94,0.41,Q1,marina_bay,Mercedes
+HAM,Ferrari,92.68,2026,29.9,74.7,1009.8,False,39.2,214.0,405.0,4.25,4.34,True,ActiveAero,19,9.3,True,0.09,19,4.94,0.53,Q1,marina_bay,Ferrari
+BOR,Audi,94.169,2026,29.9,74.7,1009.8,False,39.2,10.0,17.0,12.62,12.59,True,ActiveAero,19,9.3,True,-0.03,1,4.94,0.59,Q1,marina_bay,Audi
+ANT,Mercedes,92.818,2026,29.9,74.8,1009.8,False,39.5,320.0,556.0,3.31,3.31,True,ActiveAero,19,9.6,True,0.0,1,4.94,0.58,Q1,marina_bay,Mercedes
+ALB,Williams,94.55,2026,29.9,74.8,1009.8,False,39.5,5.0,12.0,16.56,15.81,True,ActiveAero,19,9.6,True,-0.75,6,4.94,0.42,Q1,marina_bay,Mercedes
+SAI,Williams,93.774,2026,29.9,74.8,1009.9,False,40.6,7.0,12.0,15.0,15.81,True,ActiveAero,19,10.7,True,0.81,11,4.94,0.58,Q1,marina_bay,Mercedes
+LEC,Ferrari,92.774,2026,29.9,74.8,1009.9,False,40.6,191.0,405.0,4.44,4.34,True,ActiveAero,19,10.7,True,-0.1,8,4.94,0.47,Q1,marina_bay,Ferrari
+RUS,Mercedes,93.617,2026,29.8,74.8,1010.0,False,39.7,236.0,556.0,3.31,3.31,True,ActiveAero,19,9.9,True,0.0,7,4.94,0.42,Q1,marina_bay,Mercedes
+HUL,Audi,93.147,2026,29.8,74.6,1009.9,False,40.1,7.0,17.0,12.56,12.59,True,ActiveAero,19,10.3,True,0.03,14,4.94,0.41,Q1,marina_bay,Audi
+PER,Cadillac,95.123,2026,29.8,74.6,1009.9,False,40.1,0.0,0.0,20.0,20.03,True,ActiveAero,19,10.3,True,0.03,14,4.94,0.5,Q1,marina_bay,Ferrari
+COL,Alpine,93.261,2026,29.8,74.6,1009.9,False,40.1,27.0,68.0,12.81,11.5,True,ActiveAero,19,10.3,True,-1.31,2,4.94,0.4,Q1,marina_bay,Mercedes
+ALB,Williams,94.289,2026,29.8,74.6,1009.9,False,40.1,5.0,12.0,16.56,15.81,True,ActiveAero,19,10.3,True,-0.75,6,4.94,0.42,Q1,marina_bay,Mercedes
+OCO,Haas F1 Team,93.803,2026,29.8,74.6,1009.9,False,40.1,7.0,27.0,15.31,15.1,True,ActiveAero,19,10.3,True,-0.21,9,4.94,0.26,Q1,marina_bay,Ferrari
+LIN,Racing Bulls,93.288,2026,29.8,74.6,1009.9,False,40.1,38.0,90.0,11.38,11.47,True,ActiveAero,19,10.3,True,0.09,0,4.94,0.42,Q1,marina_bay,Ford RBPT
+LAW,Racing Bulls,92.885,2026,29.8,74.6,1009.9,False,40.1,65.0,298.0,10.69,6.68,True,ActiveAero,19,10.3,True,-4.01,3,4.94,0.22,Q1,marina_bay,Ford RBPT
+GAS,Alpine,93.182,2026,29.8,74.6,1009.9,False,40.1,41.0,68.0,10.19,11.5,True,ActiveAero,19,10.3,True,1.31,9,4.94,0.6,Q1,marina_bay,Mercedes
+ALO,Aston Martin,94.223,2026,29.8,75.0,1010.0,False,39.9,7.0,7.0,19.0,19.67,True,ActiveAero,19,10.1,True,0.67,22,4.94,1.0,Q1,marina_bay,Honda
+SAI,Williams,93.818,2026,29.8,75.0,1010.0,False,39.9,7.0,12.0,15.0,15.81,True,ActiveAero,19,10.1,True,0.81,11,4.94,0.58,Q1,marina_bay,Mercedes
+LEC,Ferrari,94.914,2026,29.8,75.0,1010.0,False,39.9,191.0,405.0,4.44,4.34,True,ActiveAero,19,10.1,True,-0.1,8,4.94,0.47,Q1,marina_bay,Ferrari
+STR,Aston Martin,95.728,2026,29.8,75.0,1010.0,False,39.9,0.0,7.0,20.43,19.67,True,ActiveAero,19,10.1,True,-0.76,9,4.94,0.0,Q1,marina_bay,Honda
+HAM,Ferrari,92.429,2026,29.8,75.0,1010.0,False,39.9,214.0,405.0,4.25,4.34,True,ActiveAero,19,10.1,True,0.09,19,4.94,0.53,Q1,marina_bay,Ferrari
+BOR,Audi,94.182,2026,29.8,75.0,1010.0,False,39.9,10.0,17.0,12.62,12.59,True,ActiveAero,19,10.1,True,-0.03,1,4.94,0.59,Q1,marina_bay,Audi
+RUS,Mercedes,92.323,2026,29.7,75.3,1010.1,False,42.4,236.0,556.0,3.31,3.31,True,ActiveAero,19,12.7,True,0.0,7,4.94,0.42,Q2,marina_bay,Mercedes
+ANT,Mercedes,92.165,2026,29.7,74.9,1010.1,False,40.2,320.0,556.0,3.31,3.31,True,ActiveAero,19,10.5,True,0.0,1,4.94,0.58,Q2,marina_bay,Mercedes
+HUL,Audi,93.165,2026,29.7,74.9,1010.1,False,40.2,7.0,17.0,12.56,12.59,True,ActiveAero,19,10.5,True,0.03,14,4.94,0.41,Q2,marina_bay,Audi
+BOR,Audi,94.792,2026,29.7,74.9,1010.1,False,40.2,10.0,17.0,12.62,12.59,True,ActiveAero,19,10.5,True,-0.03,1,4.94,0.59,Q2,marina_bay,Audi
+NOR,McLaren,92.368,2026,29.7,74.9,1010.1,False,40.2,188.0,316.0,4.62,5.09,True,ActiveAero,19,10.5,True,0.47,7,4.94,0.59,Q2,marina_bay,Mercedes
+HAM,Ferrari,91.766,2026,29.7,74.9,1010.1,False,40.2,214.0,405.0,4.25,4.34,True,ActiveAero,19,10.5,True,0.09,19,4.94,0.53,Q2,marina_bay,Ferrari
+LEC,Ferrari,92.434,2026,29.7,74.9,1010.1,False,40.2,191.0,405.0,4.44,4.34,True,ActiveAero,19,10.5,True,-0.1,8,4.94,0.47,Q2,marina_bay,Ferrari
+PIA,McLaren,92.42,2026,29.7,75.2,1010.3,False,40.5,128.0,316.0,5.56,5.09,True,ActiveAero,19,10.8,True,-0.47,3,4.94,0.41,Q2,marina_bay,Mercedes
+LAW,Racing Bulls,92.741,2026,29.7,75.2,1010.3,False,40.5,65.0,298.0,10.69,6.68,True,ActiveAero,19,10.8,True,-4.01,3,4.94,0.22,Q2,marina_bay,Ford RBPT
+LIN,Racing Bulls,92.759,2026,29.7,75.2,1010.3,False,40.5,38.0,90.0,11.38,11.47,True,ActiveAero,19,10.8,True,0.09,0,4.94,0.42,Q2,marina_bay,Ford RBPT
+VER,Red Bull Racing,92.292,2026,29.7,75.2,1010.3,False,40.5,188.0,298.0,5.27,6.68,True,ActiveAero,19,10.8,True,1.41,11,4.94,0.63,Q2,marina_bay,Ford RBPT
+COL,Alpine,93.866,2026,29.7,75.2,1010.3,False,40.5,27.0,68.0,12.81,11.5,True,ActiveAero,19,10.8,True,-1.31,2,4.94,0.4,Q2,marina_bay,Mercedes
+GAS,Alpine,93.174,2026,29.7,75.2,1010.3,False,40.5,41.0,68.0,10.19,11.5,True,ActiveAero,19,10.8,True,1.31,9,4.94,0.6,Q2,marina_bay,Mercedes
+BEA,Haas F1 Team,93.492,2026,29.7,75.6,1010.2,False,41.1,20.0,27.0,14.87,15.1,True,ActiveAero,19,11.4,True,0.23,2,4.94,0.74,Q2,marina_bay,Ferrari
+OCO,Haas F1 Team,93.323,2026,29.7,75.6,1010.2,False,41.1,7.0,27.0,15.31,15.1,True,ActiveAero,19,11.4,True,-0.21,9,4.94,0.26,Q2,marina_bay,Ferrari
+SAI,Williams,93.526,2026,29.8,75.3,1010.3,False,40.1,7.0,12.0,15.0,15.81,True,ActiveAero,19,10.3,True,0.81,11,4.94,0.58,Q2,marina_bay,Mercedes
+NOR,McLaren,91.895,2026,29.8,75.3,1010.3,False,40.1,188.0,316.0,4.62,5.09,True,ActiveAero,19,10.3,True,0.47,7,4.94,0.59,Q2,marina_bay,Mercedes
+HUL,Audi,92.963,2026,29.9,75.1,1010.3,False,40.0,7.0,17.0,12.56,12.59,True,ActiveAero,19,10.1,True,0.03,14,4.94,0.41,Q2,marina_bay,Audi
+BOR,Audi,93.658,2026,29.9,75.1,1010.3,False,40.0,10.0,17.0,12.62,12.59,True,ActiveAero,19,10.1,True,-0.03,1,4.94,0.59,Q2,marina_bay,Audi
+LEC,Ferrari,92.182,2026,29.9,75.0,1010.3,False,39.9,191.0,405.0,4.44,4.34,True,ActiveAero,19,10.0,True,-0.1,8,4.94,0.47,Q2,marina_bay,Ferrari
+HAM,Ferrari,91.529,2026,29.9,75.0,1010.3,False,39.9,214.0,405.0,4.25,4.34,True,ActiveAero,19,10.0,True,0.09,19,4.94,0.53,Q2,marina_bay,Ferrari
+PIA,McLaren,92.245,2026,29.9,73.4,1010.4,False,39.6,128.0,316.0,5.56,5.09,True,ActiveAero,19,9.7,True,-0.47,3,4.94,0.41,Q2,marina_bay,Mercedes
+VER,Red Bull Racing,91.639,2026,29.9,73.3,1010.4,False,39.5,188.0,298.0,5.27,6.68,True,ActiveAero,19,9.6,True,1.41,11,4.94,0.63,Q2,marina_bay,Ford RBPT
+ANT,Mercedes,92.079,2026,29.9,73.4,1010.4,False,39.6,320.0,556.0,3.31,3.31,True,ActiveAero,19,9.7,True,0.0,1,4.94,0.58,Q2,marina_bay,Mercedes
+NOR,McLaren,92.364,2026,29.9,73.4,1010.4,False,39.6,188.0,316.0,4.62,5.09,True,ActiveAero,19,9.7,True,0.47,7,4.94,0.59,Q2,marina_bay,Mercedes
+COL,Alpine,93.787,2026,29.9,73.0,1010.5,False,39.8,27.0,68.0,12.81,11.5,True,ActiveAero,19,9.9,True,-1.31,2,4.94,0.4,Q2,marina_bay,Mercedes
+GAS,Alpine,92.602,2026,29.9,73.0,1010.5,False,39.8,41.0,68.0,10.19,11.5,True,ActiveAero,19,9.9,True,1.31,9,4.94,0.6,Q2,marina_bay,Mercedes
+HUL,Audi,92.784,2026,29.9,73.0,1010.5,False,39.8,7.0,17.0,12.56,12.59,True,ActiveAero,19,9.9,True,0.03,14,4.94,0.41,Q2,marina_bay,Audi
+BEA,Haas F1 Team,92.908,2026,29.9,73.0,1010.5,False,39.8,20.0,27.0,14.87,15.1,True,ActiveAero,19,9.9,True,0.23,2,4.94,0.74,Q2,marina_bay,Ferrari
+LIN,Racing Bulls,92.498,2026,29.9,73.0,1010.5,False,39.8,38.0,90.0,11.38,11.47,True,ActiveAero,19,9.9,True,0.09,0,4.94,0.42,Q2,marina_bay,Ford RBPT
+LEC,Ferrari,91.953,2026,29.9,73.0,1010.5,False,39.8,191.0,405.0,4.44,4.34,True,ActiveAero,19,9.9,True,-0.1,8,4.94,0.47,Q2,marina_bay,Ferrari
+BOR,Audi,93.697,2026,29.9,73.0,1010.5,False,39.8,10.0,17.0,12.62,12.59,True,ActiveAero,19,9.9,True,-0.03,1,4.94,0.59,Q2,marina_bay,Audi
+LAW,Racing Bulls,92.319,2026,29.9,73.5,1010.4,False,39.0,65.0,298.0,10.69,6.68,True,ActiveAero,19,9.1,True,-4.01,3,4.94,0.22,Q2,marina_bay,Ford RBPT
+OCO,Haas F1 Team,93.496,2026,29.9,73.5,1010.4,False,39.0,7.0,27.0,15.31,15.1,True,ActiveAero,19,9.1,True,-0.21,9,4.94,0.26,Q2,marina_bay,Ferrari
+RUS,Mercedes,92.212,2026,29.9,73.5,1010.4,False,39.0,236.0,556.0,3.31,3.31,True,ActiveAero,19,9.1,True,0.0,7,4.94,0.42,Q2,marina_bay,Mercedes
+HAM,Ferrari,94.825,2026,29.9,73.5,1010.4,False,39.0,214.0,405.0,4.25,4.34,True,ActiveAero,19,9.1,True,0.09,19,4.94,0.53,Q2,marina_bay,Ferrari
+VER,Red Bull Racing,91.373,2026,29.7,74.0,1010.5,False,41.2,188.0,298.0,5.27,6.68,True,ActiveAero,19,11.5,True,1.41,11,4.94,0.63,Q3,marina_bay,Ford RBPT
+LEC,Ferrari,91.661,2026,29.7,74.0,1010.5,False,41.2,191.0,405.0,4.44,4.34,True,ActiveAero,19,11.5,True,-0.1,8,4.94,0.47,Q3,marina_bay,Ferrari
+LIN,Racing Bulls,92.781,2026,29.7,74.0,1010.5,False,41.2,38.0,90.0,11.38,11.47,True,ActiveAero,19,11.5,True,0.09,0,4.94,0.42,Q3,marina_bay,Ford RBPT
+LAW,Racing Bulls,92.372,2026,29.7,74.0,1010.5,False,41.2,65.0,298.0,10.69,6.68,True,ActiveAero,19,11.5,True,-4.01,3,4.94,0.22,Q3,marina_bay,Ford RBPT
+NOR,McLaren,91.712,2026,29.7,74.0,1010.5,False,41.2,188.0,316.0,4.62,5.09,True,ActiveAero,19,11.5,True,0.47,7,4.94,0.59,Q3,marina_bay,Mercedes
+PIA,McLaren,92.193,2026,29.7,74.0,1010.5,False,41.2,128.0,316.0,5.56,5.09,True,ActiveAero,19,11.5,True,-0.47,3,4.94,0.41,Q3,marina_bay,Mercedes
+GAS,Alpine,92.502,2026,29.7,73.8,1010.5,False,39.6,41.0,68.0,10.19,11.5,True,ActiveAero,19,9.9,True,1.31,9,4.94,0.6,Q3,marina_bay,Mercedes
+HAM,Ferrari,91.496,2026,29.7,73.8,1010.5,False,39.6,214.0,405.0,4.25,4.34,True,ActiveAero,19,9.9,True,0.09,19,4.94,0.53,Q3,marina_bay,Ferrari
+RUS,Mercedes,91.747,2026,29.7,73.8,1010.5,False,39.6,236.0,556.0,3.31,3.31,True,ActiveAero,19,9.9,True,0.0,7,4.94,0.42,Q3,marina_bay,Mercedes
+ANT,Mercedes,91.562,2026,29.7,73.8,1010.5,False,39.6,320.0,556.0,3.31,3.31,True,ActiveAero,19,9.9,True,0.0,1,4.94,0.58,Q3,marina_bay,Mercedes
+NOR,McLaren,91.876,2026,29.7,74.2,1010.5,False,39.2,188.0,316.0,4.62,5.09,True,ActiveAero,19,9.5,True,0.47,7,4.94,0.59,Q3,marina_bay,Mercedes
+PIA,McLaren,91.86,2026,29.7,74.2,1010.5,False,39.2,128.0,316.0,5.56,5.09,True,ActiveAero,19,9.5,True,-0.47,3,4.94,0.41,Q3,marina_bay,Mercedes
+HAM,Ferrari,91.648,2026,29.7,74.2,1010.5,False,39.2,214.0,405.0,4.25,4.34,True,ActiveAero,19,9.5,True,0.09,19,4.94,0.53,Q3,marina_bay,Ferrari
+LEC,Ferrari,91.427,2026,29.7,74.5,1010.5,False,39.1,191.0,405.0,4.44,4.34,True,ActiveAero,19,9.4,True,-0.1,8,4.94,0.47,Q3,marina_bay,Ferrari
+LIN,Racing Bulls,92.819,2026,29.7,74.5,1010.5,False,39.1,38.0,90.0,11.38,11.47,True,ActiveAero,19,9.4,True,0.09,0,4.94,0.42,Q3,marina_bay,Ford RBPT
+LAW,Racing Bulls,92.369,2026,29.7,74.5,1010.5,False,39.1,65.0,298.0,10.69,6.68,True,ActiveAero,19,9.4,True,-4.01,3,4.94,0.22,Q3,marina_bay,Ford RBPT
+GAS,Alpine,92.225,2026,29.7,74.5,1010.5,False,39.1,41.0,68.0,10.19,11.5,True,ActiveAero,19,9.4,True,1.31,9,4.94,0.6,Q3,marina_bay,Mercedes
+VER,Red Bull Racing,91.625,2026,29.7,74.5,1010.5,False,39.1,188.0,298.0,5.27,6.68,True,ActiveAero,19,9.4,True,1.41,11,4.94,0.63,Q3,marina_bay,Ford RBPT
+BOT,Cadillac,98.853,2026,29.5,38.9,1001.8,False,39.8,0.0,0.0,20.12,20.06,False,ActiveAero,20,10.3,False,-0.06,12,5.513,0.5,Q1,americas,Ferrari
+PER,Cadillac,98.428,2026,29.5,38.9,1001.8,False,39.8,0.0,0.0,20.0,20.06,False,ActiveAero,20,10.3,False,0.06,14,5.513,0.5,Q1,americas,Ferrari
+BEA,Haas F1 Team,97.254,2026,29.5,38.9,1001.8,False,39.8,23.0,30.0,14.69,14.94,False,ActiveAero,20,10.3,False,0.25,2,5.513,0.77,Q1,americas,Ferrari
+STR,Aston Martin,97.614,2026,29.5,38.9,1001.8,False,39.8,0.0,7.0,20.33,19.56,False,ActiveAero,20,10.3,False,-0.77,9,5.513,0.0,Q1,americas,Honda
+ALB,Williams,97.952,2026,29.5,38.9,1001.8,False,39.8,5.0,12.0,16.65,15.82,False,ActiveAero,20,10.3,False,-0.83,6,5.513,0.42,Q1,americas,Mercedes
+SAI,Williams,97.728,2026,29.5,38.9,1001.8,False,38.9,7.0,12.0,14.94,15.82,False,ActiveAero,20,9.4,False,0.88,11,5.513,0.58,Q1,americas,Mercedes
+ALO,Aston Martin,97.242,2026,29.5,38.9,1001.8,False,38.9,7.0,7.0,18.88,19.56,False,ActiveAero,20,9.4,False,0.68,22,5.513,1.0,Q1,americas,Honda
+OCO,Haas F1 Team,96.944,2026,29.5,38.9,1001.8,False,38.9,7.0,30.0,15.18,14.94,False,ActiveAero,20,9.4,False,-0.24,9,5.513,0.23,Q1,americas,Ferrari
+LEC,Ferrari,95.2,2026,29.5,38.9,1001.8,False,38.9,215.0,444.0,4.29,4.24,False,ActiveAero,20,9.4,False,-0.05,8,5.513,0.48,Q1,americas,Ferrari
+HAM,Ferrari,95.355,2026,29.5,39.0,1001.8,False,38.9,229.0,444.0,4.18,4.24,False,ActiveAero,20,9.4,False,0.06,19,5.513,0.52,Q1,americas,Ferrari
+PIA,McLaren,96.507,2026,29.5,39.2,1001.8,False,38.0,138.0,339.0,5.65,5.15,False,ActiveAero,20,8.5,False,-0.5,3,5.513,0.41,Q1,americas,Mercedes
+NOR,McLaren,95.557,2026,29.5,39.2,1001.8,False,38.0,201.0,339.0,4.65,5.15,False,ActiveAero,20,8.5,False,0.5,7,5.513,0.59,Q1,americas,Mercedes
+RUS,Mercedes,96.241,2026,29.5,39.2,1001.8,False,38.0,238.0,578.0,3.47,3.41,False,ActiveAero,20,8.5,False,-0.06,7,5.513,0.41,Q1,americas,Mercedes
+ANT,Mercedes,96.124,2026,29.5,39.2,1001.8,False,38.0,340.0,578.0,3.35,3.41,False,ActiveAero,20,8.5,False,0.06,1,5.513,0.59,Q1,americas,Mercedes
+VER,Red Bull Racing,95.215,2026,29.5,39.2,1001.8,False,38.0,221.0,332.0,5.0,6.97,False,ActiveAero,20,8.5,False,1.97,11,5.513,0.67,Q1,americas,Ford RBPT
+HAD,Red Bull Racing,95.286,2026,29.5,39.2,1001.8,False,38.0,97.0,332.0,8.57,6.97,False,ActiveAero,20,8.5,False,-1.6,1,5.513,0.29,Q1,americas,Ford RBPT
+HUL,Audi,96.064,2026,29.5,39.6,1001.8,False,38.3,13.0,23.0,12.47,12.62,False,ActiveAero,20,8.8,False,0.15,14,5.513,0.57,Q1,americas,Audi
+COL,Alpine,96.878,2026,29.6,39.1,1001.8,False,39.3,27.0,68.0,13.0,11.53,False,ActiveAero,20,9.7,False,-1.47,2,5.513,0.4,Q1,americas,Mercedes
+GAS,Alpine,96.764,2026,29.6,39.1,1001.8,False,39.3,41.0,68.0,10.06,11.53,False,ActiveAero,20,9.7,False,1.47,9,5.513,0.6,Q1,americas,Mercedes
+LAW,Racing Bulls,95.662,2026,29.6,39.1,1001.8,False,39.3,75.0,332.0,10.59,6.97,False,ActiveAero,20,9.7,False,-3.62,3,5.513,0.23,Q1,americas,Ford RBPT
+LIN,Racing Bulls,96.519,2026,29.6,39.1,1001.8,False,39.3,38.0,100.0,11.29,11.35,False,ActiveAero,20,9.7,False,0.06,0,5.513,0.38,Q1,americas,Ford RBPT
+BOR,Audi,95.918,2026,29.6,39.1,1001.8,False,39.3,10.0,23.0,12.76,12.62,False,ActiveAero,20,9.7,False,-0.14,1,5.513,0.43,Q1,americas,Audi
+BOT,Cadillac,98.065,2026,29.7,38.9,1001.8,False,39.8,0.0,0.0,20.12,20.06,False,ActiveAero,20,10.1,False,-0.06,12,5.513,0.5,Q1,americas,Ferrari
+BEA,Haas F1 Team,96.365,2026,29.7,38.9,1001.8,False,39.8,23.0,30.0,14.69,14.94,False,ActiveAero,20,10.1,False,0.25,2,5.513,0.77,Q1,americas,Ferrari
+STR,Aston Martin,96.732,2026,29.7,38.9,1001.8,False,39.8,0.0,7.0,20.33,19.56,False,ActiveAero,20,10.1,False,-0.77,9,5.513,0.0,Q1,americas,Honda
+ALB,Williams,97.23,2026,29.6,38.9,1001.9,False,40.0,5.0,12.0,16.65,15.82,False,ActiveAero,20,10.4,False,-0.83,6,5.513,0.42,Q1,americas,Mercedes
+SAI,Williams,96.77,2026,29.6,38.9,1001.9,False,40.0,7.0,12.0,14.94,15.82,False,ActiveAero,20,10.4,False,0.88,11,5.513,0.58,Q1,americas,Mercedes
+ALO,Aston Martin,96.442,2026,29.6,38.9,1001.9,False,40.0,7.0,7.0,18.88,19.56,False,ActiveAero,20,10.4,False,0.68,22,5.513,1.0,Q1,americas,Honda
+PER,Cadillac,97.9,2026,29.6,38.9,1001.9,False,40.0,0.0,0.0,20.0,20.06,False,ActiveAero,20,10.4,False,0.06,14,5.513,0.5,Q1,americas,Ferrari
+OCO,Haas F1 Team,96.967,2026,29.4,39.2,1001.8,False,39.3,7.0,30.0,15.18,14.94,False,ActiveAero,20,9.9,False,-0.24,9,5.513,0.23,Q1,americas,Ferrari
+PIA,McLaren,95.842,2026,29.3,39.5,1001.8,False,38.6,138.0,339.0,5.65,5.15,False,ActiveAero,20,9.3,False,-0.5,3,5.513,0.41,Q1,americas,Mercedes
+RUS,Mercedes,95.73,2026,29.3,39.5,1001.8,False,38.6,238.0,578.0,3.47,3.41,False,ActiveAero,20,9.3,False,-0.06,7,5.513,0.41,Q1,americas,Mercedes
+ANT,Mercedes,95.39,2026,29.3,39.5,1001.8,False,38.6,340.0,578.0,3.35,3.41,False,ActiveAero,20,9.3,False,0.06,1,5.513,0.59,Q1,americas,Mercedes
+ALB,Williams,96.967,2026,29.6,39.5,1001.9,False,40.7,5.0,12.0,16.65,15.82,False,ActiveAero,20,11.1,False,-0.83,6,5.513,0.42,Q1,americas,Mercedes
+SAI,Williams,98.264,2026,29.7,39.0,1001.8,False,40.6,7.0,12.0,14.94,15.82,False,ActiveAero,20,10.9,False,0.88,11,5.513,0.58,Q1,americas,Mercedes
+STR,Aston Martin,96.677,2026,29.7,39.0,1001.8,False,40.6,0.0,7.0,20.33,19.56,False,ActiveAero,20,10.9,False,-0.77,9,5.513,0.0,Q1,americas,Honda
+COL,Alpine,95.898,2026,29.7,39.0,1001.8,False,40.6,27.0,68.0,13.0,11.53,False,ActiveAero,20,10.9,False,-1.47,2,5.513,0.4,Q1,americas,Mercedes
+GAS,Alpine,95.969,2026,29.8,38.5,1001.9,False,39.7,41.0,68.0,10.06,11.53,False,ActiveAero,20,9.9,False,1.47,9,5.513,0.6,Q1,americas,Mercedes
+HUL,Audi,95.704,2026,29.8,38.5,1001.9,False,39.7,13.0,23.0,12.47,12.62,False,ActiveAero,20,9.9,False,0.15,14,5.513,0.57,Q1,americas,Audi
+NOR,McLaren,95.029,2026,29.8,38.5,1001.9,False,39.7,201.0,339.0,4.65,5.15,False,ActiveAero,20,9.9,False,0.5,7,5.513,0.59,Q1,americas,Mercedes
+LIN,Racing Bulls,95.755,2026,29.8,38.5,1001.9,False,39.7,38.0,100.0,11.29,11.35,False,ActiveAero,20,9.9,False,0.06,0,5.513,0.38,Q1,americas,Ford RBPT
+BOR,Audi,95.632,2026,29.8,38.5,1001.9,False,39.7,10.0,23.0,12.76,12.62,False,ActiveAero,20,9.9,False,-0.14,1,5.513,0.43,Q1,americas,Audi
+BEA,Haas F1 Team,96.175,2026,29.8,38.5,1001.9,False,39.7,23.0,30.0,14.69,14.94,False,ActiveAero,20,9.9,False,0.25,2,5.513,0.77,Q1,americas,Ferrari
+OCO,Haas F1 Team,96.531,2026,29.8,38.5,1001.9,False,39.7,7.0,30.0,15.18,14.94,False,ActiveAero,20,9.9,False,-0.24,9,5.513,0.23,Q1,americas,Ferrari
+PER,Cadillac,97.433,2026,29.8,38.5,1001.9,False,39.7,0.0,0.0,20.0,20.06,False,ActiveAero,20,9.9,False,0.06,14,5.513,0.5,Q1,americas,Ferrari
+BOT,Cadillac,97.523,2026,29.8,38.5,1001.9,False,39.7,0.0,0.0,20.12,20.06,False,ActiveAero,20,9.9,False,-0.06,12,5.513,0.5,Q1,americas,Ferrari
+ALO,Aston Martin,96.24,2026,29.8,38.5,1001.8,False,38.9,7.0,7.0,18.88,19.56,False,ActiveAero,20,9.1,False,0.68,22,5.513,1.0,Q1,americas,Honda
+LEC,Ferrari,95.026,2026,29.3,39.6,1001.8,False,37.0,215.0,444.0,4.29,4.24,False,ActiveAero,20,7.7,False,-0.05,8,5.513,0.48,Q2,americas,Ferrari
+HAM,Ferrari,94.833,2026,29.3,39.6,1001.8,False,37.0,229.0,444.0,4.18,4.24,False,ActiveAero,20,7.7,False,0.06,19,5.513,0.52,Q2,americas,Ferrari
+HUL,Audi,95.158,2026,29.3,39.6,1001.8,False,37.0,13.0,23.0,12.47,12.62,False,ActiveAero,20,7.7,False,0.15,14,5.513,0.57,Q2,americas,Audi
+VER,Red Bull Racing,94.471,2026,29.3,39.6,1001.8,False,37.0,221.0,332.0,5.0,6.97,False,ActiveAero,20,7.7,False,1.97,11,5.513,0.67,Q2,americas,Ford RBPT
+COL,Alpine,95.877,2026,29.3,39.6,1001.8,False,37.0,27.0,68.0,13.0,11.53,False,ActiveAero,20,7.7,False,-1.47,2,5.513,0.4,Q2,americas,Mercedes
+GAS,Alpine,95.777,2026,29.3,39.6,1001.8,False,37.0,41.0,68.0,10.06,11.53,False,ActiveAero,20,7.7,False,1.47,9,5.513,0.6,Q2,americas,Mercedes
+HAD,Red Bull Racing,94.887,2026,29.3,39.6,1001.8,False,37.0,97.0,332.0,8.57,6.97,False,ActiveAero,20,7.7,False,-1.6,1,5.513,0.29,Q2,americas,Ford RBPT
+LIN,Racing Bulls,95.494,2026,29.3,39.6,1001.8,False,37.0,38.0,100.0,11.29,11.35,False,ActiveAero,20,7.7,False,0.06,0,5.513,0.38,Q2,americas,Ford RBPT
+LAW,Racing Bulls,95.28,2026,29.3,39.6,1001.8,False,36.7,75.0,332.0,10.59,6.97,False,ActiveAero,20,7.4,False,-3.62,3,5.513,0.23,Q2,americas,Ford RBPT
+BEA,Haas F1 Team,96.031,2026,29.3,39.6,1001.8,False,36.7,23.0,30.0,14.69,14.94,False,ActiveAero,20,7.4,False,0.25,2,5.513,0.77,Q2,americas,Ferrari
+ALO,Aston Martin,96.234,2026,29.3,39.6,1001.8,False,36.7,7.0,7.0,18.88,19.56,False,ActiveAero,20,7.4,False,0.68,22,5.513,1.0,Q2,americas,Honda
+NOR,McLaren,94.539,2026,29.3,39.6,1001.8,False,36.7,201.0,339.0,4.65,5.15,False,ActiveAero,20,7.4,False,0.5,7,5.513,0.59,Q2,americas,Mercedes
+PIA,McLaren,95.397,2026,29.3,39.6,1001.8,False,36.7,138.0,339.0,5.65,5.15,False,ActiveAero,20,7.4,False,-0.5,3,5.513,0.41,Q2,americas,Mercedes
+RUS,Mercedes,94.78,2026,29.3,39.6,1001.8,False,36.7,238.0,578.0,3.47,3.41,False,ActiveAero,20,7.4,False,-0.06,7,5.513,0.41,Q2,americas,Mercedes
+ANT,Mercedes,94.756,2026,29.3,39.6,1001.8,False,36.7,340.0,578.0,3.35,3.41,False,ActiveAero,20,7.4,False,0.06,1,5.513,0.59,Q2,americas,Mercedes
+HUL,Audi,95.377,2026,29.9,38.0,1001.8,False,38.7,13.0,23.0,12.47,12.62,False,ActiveAero,20,8.8,False,0.15,14,5.513,0.57,Q2,americas,Audi
+RUS,Mercedes,94.305,2026,29.8,38.2,1001.6,False,38.9,238.0,578.0,3.47,3.41,False,ActiveAero,20,9.1,False,-0.06,7,5.513,0.41,Q2,americas,Mercedes
+ANT,Mercedes,94.278,2026,29.8,38.2,1001.6,False,38.9,340.0,578.0,3.35,3.41,False,ActiveAero,20,9.1,False,0.06,1,5.513,0.59,Q2,americas,Mercedes
+LEC,Ferrari,94.198,2026,29.8,38.2,1001.6,False,38.9,215.0,444.0,4.29,4.24,False,ActiveAero,20,9.1,False,-0.05,8,5.513,0.48,Q2,americas,Ferrari
+BOR,Audi,95.691,2026,29.9,38.1,1001.7,False,38.7,10.0,23.0,12.76,12.62,False,ActiveAero,20,8.8,False,-0.14,1,5.513,0.43,Q2,americas,Audi
+PIA,McLaren,94.818,2026,29.9,38.1,1001.7,False,38.7,138.0,339.0,5.65,5.15,False,ActiveAero,20,8.8,False,-0.5,3,5.513,0.41,Q2,americas,Mercedes
+COL,Alpine,95.722,2026,29.9,38.1,1001.7,False,38.7,27.0,68.0,13.0,11.53,False,ActiveAero,20,8.8,False,-1.47,2,5.513,0.4,Q2,americas,Mercedes
+BEA,Haas F1 Team,95.592,2026,29.9,38.1,1001.7,False,38.7,23.0,30.0,14.69,14.94,False,ActiveAero,20,8.8,False,0.25,2,5.513,0.77,Q2,americas,Ferrari
+ALO,Aston Martin,95.818,2026,29.9,38.1,1001.7,False,38.7,7.0,7.0,18.88,19.56,False,ActiveAero,20,8.8,False,0.68,22,5.513,1.0,Q2,americas,Honda
+GAS,Alpine,95.08,2026,29.9,38.1,1001.7,False,38.7,41.0,68.0,10.06,11.53,False,ActiveAero,20,8.8,False,1.47,9,5.513,0.6,Q2,americas,Mercedes
+LIN,Racing Bulls,94.95,2026,29.9,38.1,1001.7,False,38.7,38.0,100.0,11.29,11.35,False,ActiveAero,20,8.8,False,0.06,0,5.513,0.38,Q2,americas,Ford RBPT
+LAW,Racing Bulls,95.058,2026,29.9,38.1,1001.7,False,38.7,75.0,332.0,10.59,6.97,False,ActiveAero,20,8.8,False,-3.62,3,5.513,0.23,Q2,americas,Ford RBPT
+RUS,Mercedes,94.476,2026,29.8,38.2,1001.8,False,36.5,238.0,578.0,3.47,3.41,False,ActiveAero,20,6.7,False,-0.06,7,5.513,0.41,Q3,americas,Mercedes
+ANT,Mercedes,94.035,2026,29.8,38.2,1001.8,False,36.5,340.0,578.0,3.35,3.41,False,ActiveAero,20,6.7,False,0.06,1,5.513,0.59,Q3,americas,Mercedes
+VER,Red Bull Racing,94.214,2026,29.8,38.2,1001.8,False,36.5,221.0,332.0,5.0,6.97,False,ActiveAero,20,6.7,False,1.97,11,5.513,0.67,Q3,americas,Ford RBPT
+HAD,Red Bull Racing,94.25,2026,29.8,38.2,1001.8,False,36.5,97.0,332.0,8.57,6.97,False,ActiveAero,20,6.7,False,-1.6,1,5.513,0.29,Q3,americas,Ford RBPT
+LEC,Ferrari,94.336,2026,29.8,38.2,1001.8,False,36.5,215.0,444.0,4.29,4.24,False,ActiveAero,20,6.7,False,-0.05,8,5.513,0.48,Q3,americas,Ferrari
+LIN,Racing Bulls,96.049,2026,29.8,38.2,1001.8,False,36.5,38.0,100.0,11.29,11.35,False,ActiveAero,20,6.7,False,0.06,0,5.513,0.38,Q3,americas,Ford RBPT
+HAM,Ferrari,94.613,2026,29.8,38.4,1001.7,False,37.5,229.0,444.0,4.18,4.24,False,ActiveAero,20,7.7,False,0.06,19,5.513,0.52,Q3,americas,Ferrari
+NOR,McLaren,95.049,2026,29.8,38.4,1001.7,False,37.5,201.0,339.0,4.65,5.15,False,ActiveAero,20,7.7,False,0.5,7,5.513,0.59,Q3,americas,Mercedes
+PIA,McLaren,94.803,2026,29.8,38.4,1001.7,False,37.5,138.0,339.0,5.65,5.15,False,ActiveAero,20,7.7,False,-0.5,3,5.513,0.41,Q3,americas,Mercedes
+RUS,Mercedes,94.552,2026,29.8,39.2,1001.8,False,37.4,238.0,578.0,3.47,3.41,False,ActiveAero,20,7.6,False,-0.06,7,5.513,0.41,Q3,americas,Mercedes
+ANT,Mercedes,99.211,2026,29.8,39.2,1001.8,False,37.4,340.0,578.0,3.35,3.41,False,ActiveAero,20,7.6,False,0.06,1,5.513,0.59,Q3,americas,Mercedes
+LEC,Ferrari,94.267,2026,29.8,39.2,1001.8,False,37.4,215.0,444.0,4.29,4.24,False,ActiveAero,20,7.6,False,-0.05,8,5.513,0.48,Q3,americas,Ferrari
+VER,Red Bull Racing,94.482,2026,29.8,39.2,1001.8,False,37.4,221.0,332.0,5.0,6.97,False,ActiveAero,20,7.6,False,1.97,11,5.513,0.67,Q3,americas,Ford RBPT
+HAD,Red Bull Racing,94.363,2026,29.8,39.2,1001.8,False,37.4,97.0,332.0,8.57,6.97,False,ActiveAero,20,7.6,False,-1.6,1,5.513,0.29,Q3,americas,Ford RBPT
+HAM,Ferrari,94.311,2026,29.8,39.1,1001.7,False,37.5,229.0,444.0,4.18,4.24,False,ActiveAero,20,7.7,False,0.06,19,5.513,0.52,Q3,americas,Ferrari
+NOR,McLaren,94.379,2026,29.8,39.1,1001.7,False,37.5,201.0,339.0,4.65,5.15,False,ActiveAero,20,7.7,False,0.5,7,5.513,0.59,Q3,americas,Mercedes
+PIA,McLaren,94.805,2026,29.8,39.1,1001.7,False,37.5,138.0,339.0,5.65,5.15,False,ActiveAero,20,7.7,False,-0.5,3,5.513,0.41,Q3,americas,Mercedes

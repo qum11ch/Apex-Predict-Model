@@ -1,0 +1,209 @@
+{
+  "dataset": "C:\\Users\\PC\\Desktop\\f1_py\\dataset\\QualiData_2026_cleaned.csv",
+  "dataset_sha1_prefix": "8668ce585f",
+  "split": {
+    "train_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "val_years": [
+      2025
+    ],
+    "test_years": [
+      2026
+    ],
+    "unseen_test_circuits": [
+      "madring",
+      "sepang"
+    ]
+  },
+  "best_hyperparameters": {
+    "units1": 160,
+    "units2": 64,
+    "dropout": 0.25,
+    "reg_type": "l1",
+    "reg_factor": 0.00018704656029838528,
+    "learning_rate": 0.0005,
+    "activation": "relu",
+    "batch_norm": true
+  },
+  "best_epoch": 41,
+  "native_catboost_iterations": 204,
+  "test_actual_weather": {
+    "neural_network": {
+      "laps": {
+        "MAE_seconds": 3.7698390868647835,
+        "RMSE_seconds": 5.099192654842028,
+        "MAPE": 0.04318016958828478,
+        "R2": 0.7408293823399884
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.5292720994038279,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.931003754372563,
+        "FastestDriverHitRate": 0.16666666666666666,
+        "MeanTop3Overlap": 0.34444444444444444,
+        "BestLapMAE_seconds": 3.620863465549658
+      }
+    },
+    "catboost_processed": {
+      "laps": {
+        "MAE_seconds": 3.325925257124188,
+        "RMSE_seconds": 4.7592235212856115,
+        "MAPE": 0.03742932300312432,
+        "R2": 0.7742357732784935
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.6776741711246058,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.5433195371450013,
+        "FastestDriverHitRate": 0.26666666666666666,
+        "MeanTop3Overlap": 0.4166666666666667,
+        "BestLapMAE_seconds": 3.7896528717381606
+      }
+    },
+    "catboost_native": {
+      "laps": {
+        "MAE_seconds": 2.1531454964932166,
+        "RMSE_seconds": 2.840687912454165,
+        "MAPE": 0.02449136123226288,
+        "R2": 0.919567796029852
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.6617496033636777,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.5336412536838235,
+        "FastestDriverHitRate": 0.23333333333333334,
+        "MeanTop3Overlap": 0.43333333333333335,
+        "BestLapMAE_seconds": 2.1438800072475757
+      }
+    },
+    "median_baseline": {
+      "laps": {
+        "MAE_seconds": 2.808063148788927,
+        "RMSE_seconds": 4.444044703288546,
+        "MAPE": 0.03204622750725296,
+        "R2": 0.8031480322064584
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": NaN,
+        "SessionsWithoutSpearman": 60,
+        "MeanPositionError": 7.0147916666666665,
+        "FastestDriverHitRate": 0.16666666666666666,
+        "MeanTop3Overlap": 0.2555555555555556,
+        "BestLapMAE_seconds": 2.621645379449626
+      }
+    }
+  },
+  "test_predicted_tracktemp_other_weather_actual": {
+    "neural_network": {
+      "laps": {
+        "MAE_seconds": 3.764342906665912,
+        "RMSE_seconds": 5.085797383657821,
+        "MAPE": 0.04312852022495582,
+        "R2": 0.7421892449769585
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.5239274695103114,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.9319555340743424,
+        "FastestDriverHitRate": 0.15,
+        "MeanTop3Overlap": 0.34444444444444444,
+        "BestLapMAE_seconds": 3.615478575066943
+      }
+    },
+    "catboost_processed": {
+      "laps": {
+        "MAE_seconds": 3.047614724342038,
+        "RMSE_seconds": 4.469540728915137,
+        "MAPE": 0.03451807349665531,
+        "R2": 0.8008828254884268
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.6979495139005188,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.421765155424211,
+        "FastestDriverHitRate": 0.25,
+        "MeanTop3Overlap": 0.45000000000000007,
+        "BestLapMAE_seconds": 3.423400594305614
+      }
+    },
+    "catboost_native": {
+      "laps": {
+        "MAE_seconds": 2.117126187315626,
+        "RMSE_seconds": 2.7699236090249593,
+        "MAPE": 0.0241960416112456,
+        "R2": 0.9235251724151401
+      },
+      "ranking": {
+        "Sessions": 60,
+        "MeanSpearman": 0.6845195405254351,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.3466436190371947,
+        "FastestDriverHitRate": 0.23333333333333334,
+        "MeanTop3Overlap": 0.46111111111111114,
+        "BestLapMAE_seconds": 2.11350226549314
+      }
+    }
+  },
+  "weather_models": {
+    "AirTemp": {
+      "validation": {
+        "MAE_seconds": 2.035124408326334,
+        "RMSE_seconds": 2.7265427473361306,
+        "MAPE": 0.09079976350638563,
+        "R2": 0.5946633181877192
+      },
+      "test": {
+        "MAE_seconds": 1.909804744674731,
+        "RMSE_seconds": 2.327452411390288,
+        "MAPE": 0.0819487733052723,
+        "R2": 0.8543546116677131
+      }
+    },
+    "TrackTemp": {
+      "validation": {
+        "MAE_seconds": 3.579519507240071,
+        "RMSE_seconds": 4.594052843320468,
+        "MAPE": 0.09911846100064611,
+        "R2": 0.5060043033743509
+      },
+      "test": {
+        "MAE_seconds": 5.601617332961647,
+        "RMSE_seconds": 6.935541639912598,
+        "MAPE": 0.13874663709096136,
+        "R2": 0.4433354800922933
+      }
+    },
+    "Pressure": {
+      "validation": {
+        "MAE_seconds": 13.02548968615347,
+        "RMSE_seconds": 22.07877498116452,
+        "MAPE": 0.013392353981286772,
+        "R2": 0.8095629278324722
+      },
+      "test": {
+        "MAE_seconds": 27.906238696678273,
+        "RMSE_seconds": 72.78627737879064,
+        "MAPE": 0.028734068832119933,
+        "R2": -8.21607762161024
+      }
+    }
+  },
+  "notes": [
+    "Ranking metrics use each driver's best kept lap per session phase, not the official classification.",
+    "Chain evaluation still uses actual AirTemp/Humidity/Pressure, so it is optimistic.",
+    "AirTemp and TrackTemp models use each other as inputs and cannot both be unknown."
+  ]
+}

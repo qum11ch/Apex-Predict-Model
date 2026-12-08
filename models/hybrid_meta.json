@@ -1,0 +1,110 @@
+{
+  "method": "session mean of NN ensemble + (CatBoost - session mean of CatBoost)",
+  "nn_target": "seconds_per_km",
+  "cb_target": "seconds",
+  "features": [
+    "Driver",
+    "Team",
+    "Year",
+    "AirTemp",
+    "Humidity",
+    "Pressure",
+    "Rainfall",
+    "TrackTemp",
+    "DriverPoints",
+    "TeamPoints",
+    "DriverAvgQualiPos",
+    "TeamAvgQualiPos",
+    "IsStreetCircuit",
+    "F1Era",
+    "CircuitCorners",
+    "TrackAirDiff",
+    "IsHighHumidity",
+    "DriverQualiPace",
+    "DriverSeasons",
+    "CircuitLength",
+    "TeamPointsContribution",
+    "CarEngine",
+    "Event",
+    "CircuitId"
+  ],
+  "numeric_features": [
+    "Rainfall",
+    "IsStreetCircuit",
+    "IsHighHumidity",
+    "Year",
+    "AirTemp",
+    "Humidity",
+    "Pressure",
+    "TrackTemp",
+    "DriverPoints",
+    "TeamPoints",
+    "DriverAvgQualiPos",
+    "TeamAvgQualiPos",
+    "CircuitCorners",
+    "TrackAirDiff",
+    "DriverQualiPace",
+    "DriverSeasons",
+    "CircuitLength",
+    "TeamPointsContribution"
+  ],
+  "categorical_features": [
+    "Driver",
+    "Team",
+    "CircuitId",
+    "F1Era",
+    "CarEngine",
+    "Event"
+  ],
+  "tracktemp_features": [
+    "Year",
+    "AirTemp",
+    "Humidity",
+    "Pressure",
+    "Rainfall",
+    "IsStreetCircuit",
+    "IsHighHumidity",
+    "CircuitId",
+    "Event"
+  ],
+  "cb_params": {
+    "depth": 6,
+    "l2_leaf_reg": 3.0,
+    "iterations": 1000
+  },
+  "nn_params": {
+    "units": [
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "lr": 0.001,
+    "epochs": 32
+  },
+  "nn_models": [
+    "hybrid_nn_0.keras",
+    "hybrid_nn_1.keras",
+    "hybrid_nn_2.keras",
+    "hybrid_nn_3.keras",
+    "hybrid_nn_4.keras"
+  ],
+  "nn_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "trained_seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "laps": 15269
+}

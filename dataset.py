@@ -1,453 +1,81 @@
 from typing import Optional
-
-from main import load_single_file
-import numpy as np
-import fastf1
-from fastf1.ergast import Ergast
-import pandas as pd
-import os
-import random
-import time
-from requests.exceptions import RequestException
 from pathlib import Path
+from types import SimpleNamespace
+from bisect import bisect_right
 
-os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'
+import logging
+import re
+import time
+import numpy as np
+import pandas as pd
+import requests
+from fastf1.ergast import Ergast
+from quali_output import quali_csv, quali_json
 
-pd.set_option('display.max_rows', 500)
-pd.set_option('display.max_columns', 500)
-pd.set_option('display.width', 1000)
+from season_tables import get_driver_seasons, get_engine_seasons
 
 ROOT = Path(__file__).resolve().parent
 DATASET_DIR = ROOT / "dataset"
 ERGAST_DIR = ROOT / "ergast"
-CACHE_DIR = ROOT / ".fastf1_cache"
-CACHE_DIR.mkdir(exist_ok=True)
 
-fastf1.Cache.enable_cache(CACHE_DIR)
+BASE_URL = "https://api.openf1.org/v1"
 
 
-def request_with_backoff(request_func, *args, max_retries=5, **kwargs):
-    for attempt in range(max_retries):
-        try:
-            return request_func(*args, **kwargs)
+def load_single_file(file_path: str) -> pd.DataFrame:
+    file_path = Path(file_path)
 
-        except RequestException as error:
-            if attempt == max_retries - 1:
-                raise
+    if not file_path.is_file():
+        raise FileNotFoundError(f"Файл не найден: {file_path}")
 
-            delay = min(60, 2 ** attempt + random.uniform(0.5, 1.5))
-            print(
-                f"Ошибка API: {error}. "
-                f"Повтор через {delay:.1f} секунд..."
-            )
-            time.sleep(delay)
+    encodings = ("utf-8-sig", "utf-8", "cp1251", "latin1", "windows-1252")
+    separators = (",", ";", "\t")
 
+    errors = []
 
-def add_quali_data():
-    ergast = Ergast(result_type="pandas", auto_cast=True)
+    for encoding in encodings:
+        for separator in separators:
+            try:
+                df = pd.read_csv(
+                    file_path,
+                    sep=separator,
+                    encoding=encoding,
+                    engine="python",
+                    skipinitialspace=True,
+                    quotechar='"',
+                    on_bad_lines="warn",
+                )
 
-    gp_list = [
-        "Monaco",
-        "Barcelona",
-        "Austria",
-        "Britain",
-        "Belgium",
-        "Hungary",
-        "Netherland",
-        "Monza",
-    ]
+                if not df.empty:
+                    return df
 
-    current_year = 2026
+            except (UnicodeDecodeError, pd.errors.ParserError) as error:
+                errors.append(f"encoding={encoding}, sep={separator!r}: {error}")
+                continue
 
-    dataset_path = DATASET_DIR / f"QualiData_{current_year}_cleaned.csv"
-    df = load_single_file(dataset_path)
-
-    for gp in gp_list:
-        last_year = 2027
-
-        for year in range(2026, last_year):
-            print(fastf1.get_event_schedule(2026))
-            event1 = fastf1.get_session(year, gp, 1)
-
-            if (event1.event["Location"] == gp) or (event1.event["Country"] == gp):
-                gp_round = event1.event["RoundNumber"]
-                race = ergast.get_race_schedule(season=year, round=gp_round)
-
-                event1.load(laps=True, weather=True)
-
-                current_season_quali = None
-                if year > 2024:
-                    current_season_quali = get_current_season_quali(
-                        ergast, year, gp_round
-                    )
-
-                driver = get_driver_standings(ergast, year, gp_round)
-                constructor = get_constructor_standings(ergast, year, gp_round)
-
-                if (year == 2020) and (gp == "Imola"):
-                    data = {"name": ["None"]}
-                    event3 = pd.DataFrame(data)
-                else:
-                    event3 = fastf1.get_session(year, gp, 3)
-
-                event4 = fastf1.get_session(year, gp, 4)
-                event4.load(laps=True, weather=True)
-
-                print(event4.load)
-
-                if year == 2018:
-                    event4_compounds = event4.laps.pick_compounds(
-                        ["HYPERSOFT", "ULTRASOFT", "SUPERSOFT", "SOFT"]
-                    ).pick_quicklaps()
-                else:
-                    event4_compounds = event4.laps.pick_compounds(
-                        ["SOFT", "MEDIUM"]
-                    ).pick_quicklaps()
-
-                event2_data = None
-                event3_data = None
-                event4_data = None
-
-                if (year == 2021) or (year == 2022) or (year == 2023):
-                    if event4.name != "Qualifying":
-                        event2 = fastf1.get_session(year, gp, 2)
-                        event2.load(laps=True, weather=True)
-
-                        event2_compounds = event2.laps.pick_compounds(
-                            ["SOFT", "MEDIUM"]
-                        ).pick_quicklaps()
-
-                        if event2_compounds.size != 0:
-                            q1, q2, q3 = event2_compounds.split_qualifying_sessions()
-
-                            if q1 is not None:
-                                q1["Event"] = "Q1"
-                            if q2 is not None:
-                                q2["Event"] = "Q2"
-                            if q3 is not None:
-                                q3["Event"] = "Q3"
-
-                            event2_total = pd.concat([q1, q2, q3], ignore_index=True)
-                            event2_weather = event2.laps.get_weather_data().reset_index(
-                                drop=True
-                            )
-
-                            event2_data = pd.concat(
-                                [
-                                    event2_total,
-                                    event2_weather.loc[
-                                        :, ~(event2_weather.columns == "Time")
-                                    ],
-                                ],
-                                axis=1,
-                            )
-                            event2_data = event2_data.dropna(subset=["Driver"])
-                            event2_data = add_season_stats(
-                                event2_data,
-                                driver,
-                                constructor,
-                                gp_round,
-                                year,
-                                current_season_quali,
-                                event2,
-                                ergast,
-                            )
-
-                    if year == 2023:
-                        event3.load(laps=True, weather=True)
-                        event3_compounds = event3.laps.pick_compounds(
-                            ["SOFT", "MEDIUM"]
-                        ).pick_quicklaps()
-
-                        if event3_compounds.size != 0:
-                            sq1, sq2, sq3 = event3_compounds.split_qualifying_sessions()
-
-                            if sq1 is not None:
-                                sq1["Event"] = "SQ1"
-                            if sq2 is not None:
-                                sq2["Event"] = "SQ2"
-                            if sq3 is not None:
-                                sq3["Event"] = "SQ3"
-
-                            event3_total = pd.concat([sq1, sq2, sq3], ignore_index=True)
-                            event3_weather = event3.laps.get_weather_data().reset_index(
-                                drop=True
-                            )
-
-                            event3_data = pd.concat(
-                                [
-                                    event3_total,
-                                    event3_weather.loc[
-                                        :, ~(event3_weather.columns == "Time")
-                                    ],
-                                ],
-                                axis=1,
-                            )
-                            event3_data = event3_data.dropna(subset=["Driver"])
-                            event3_data = add_season_stats(
-                                event3_data,
-                                driver,
-                                constructor,
-                                gp_round,
-                                year,
-                                current_season_quali,
-                                event3,
-                                ergast,
-                            )
-
-                    if (event2_data is not None) or (event3_data is not None):
-                        frames = [event2_data, event3_data]
-                    elif event2_data is not None:
-                        frames = [event2_data]
-                    else:
-                        frames = None
-                else:
-                    if event4_compounds.size != 0:
-                        q1, q2, q3 = event4_compounds.split_qualifying_sessions()
-
-                        if q1 is not None:
-                            q1["Event"] = "Q1"
-                        if q2 is not None:
-                            q2["Event"] = "Q2"
-                        if q3 is not None:
-                            q3["Event"] = "Q3"
-
-                        event4_total = pd.concat([q1, q2, q3], ignore_index=True)
-                        event4_weather = event4.laps.get_weather_data().reset_index(
-                            drop=True
-                        )
-
-                        event4_data = pd.concat(
-                            [
-                                event4_total,
-                                event4_weather.loc[
-                                    :, ~(event4_weather.columns == "Time")
-                                ],
-                            ],
-                            axis=1,
-                        )
-                        event4_data = event4_data.dropna(subset=["Driver"])
-                        event4_data = add_season_stats(
-                            event4_data,
-                            driver,
-                            constructor,
-                            gp_round,
-                            year,
-                            current_season_quali,
-                            event4,
-                            ergast,
-                        )
-
-                    if event4_data is not None:
-                        frames = [event4_data]
-                    else:
-                        frames = None
-
-                if (year == 2020) and (gp == "Imola"):
-                    reg = "Practice 3"
-                else:
-                    reg = event3.name
-
-                if reg != "Practice 3":
-                    event2 = fastf1.get_session(year, gp, 2)
-                    event2.load(laps=True, weather=True)
-
-                    event2_compounds = event2.laps.pick_compounds(
-                        ["SOFT", "MEDIUM"]
-                    ).pick_quicklaps()
-
-                    if event2_compounds.size != 0:
-                        sq1, sq2, sq3 = event2_compounds.split_qualifying_sessions()
-
-                        if sq1 is not None:
-                            sq1["Event"] = "SQ1"
-                        if sq2 is not None:
-                            sq2["Event"] = "SQ2"
-                        if sq3 is not None:
-                            sq3["Event"] = "SQ3"
-
-                        event2_total = pd.concat([sq1, sq2, sq3], ignore_index=True)
-                        event2_weather = event2.laps.get_weather_data().reset_index(
-                            drop=True
-                        )
-
-                        event2_data = pd.concat(
-                            [
-                                event2_total,
-                                event2_weather.loc[
-                                    :, ~(event2_weather.columns == "Time")
-                                ],
-                            ],
-                            axis=1,
-                        )
-                        event2_data = event2_data.dropna(subset=["Driver"])
-                        event2_data = add_season_stats(
-                            event2_data,
-                            driver,
-                            constructor,
-                            gp_round,
-                            year,
-                            current_season_quali,
-                            event2,
-                            ergast,
-                        )
-
-                    if (event2_data is not None) or (event4_data is not None):
-                        frames = [event2_data, event4_data]
-                    elif event4_data is not None:
-                        frames = [event4_data]
-                    else:
-                        frames = None
-
-                if frames is not None:
-                    joined_data = pd.concat(frames).reset_index(drop=True)
-                    joined_data = joined_data.query(
-                        'Deleted == False & TrackStatus == "1"'
-                    )
-                    joined_data = joined_data[
-                        [
-                            "Driver",
-                            "Team",
-                            "LapTime",
-                            "AirTemp",
-                            "Humidity",
-                            "Pressure",
-                            "Rainfall",
-                            "TrackTemp",
-                            "DriverPoints",
-                            "TeamPoints",
-                            "DriverAvgQualiPos",
-                            "TeamAvgQualiPos",
-                            "Event",
-                        ]
-                    ]
-
-                    circuits_len_df = get_circuits_len()
-                    joined_data["LapTime"] = joined_data["LapTime"].dt.total_seconds()
-                    joined_data["CircuitId"] = race.circuitId.values[0]
-                    joined_data["Year"] = year
-                    joined_data["IsStreetCircuit"] = is_street_circuit(
-                        race.circuitId.values[0]
-                    )
-                    joined_data["F1Era"] = f1_era(year)
-                    joined_data["CircuitCorners"] = (
-                        event4.get_circuit_info().corners["Number"].values[-1]
-                    )
-                    joined_data["CircuitLength"] = circuits_len_df[
-                        circuits_len_df["Circuit"] == race.circuitId.values[0]
-                    ]["LapLength_km"].item()
-
-                    joined_data["TrackAirDiff"] = None
-                    joined_data["IsHighHumidity"] = None
-                    joined_data["DriverQualiPace"] = None
-                    joined_data["DriverSeasons"] = None
-                    joined_data["TeamPointsContribution"] = None
-                    joined_data["CarEngine"] = None
-
-                    drivers_season_df = get_driver_seasons(season=year)
-                    engine_season_df = get_engine_seasons(season=year)
-
-                    for i, row in joined_data.iterrows():
-                        air_temp = row["AirTemp"]
-                        track_temp = row["TrackTemp"]
-                        humidity = row["Humidity"]
-                        driver_avg_quali = row["DriverAvgQualiPos"]
-                        team_avg_quali = row["TeamAvgQualiPos"]
-                        driver_code = row["Driver"]
-                        driver_points = row["DriverPoints"]
-                        team_points = row["TeamPoints"]
-                        team_name = row["Team"]
-
-                        track_air_diff = round((track_temp - air_temp), 2)
-                        is_high_humidity = humidity > 70.0
-
-                        if driver_avg_quali != 0.0:
-                            driver_quali_pace = round(
-                                (team_avg_quali - driver_avg_quali), 2
-                            )
-                        else:
-                            driver_quali_pace = 0.0
-
-                        if team_points != 0.0:
-                            team_points_contribution = round(
-                                (driver_points / team_points), 2
-                            )
-                        else:
-                            team_points_contribution = 0.5
-
-                        joined_data.at[i, "TeamPointsContribution"] = (
-                            team_points_contribution
-                        )
-                        joined_data.at[i, "TrackAirDiff"] = track_air_diff
-                        joined_data.at[i, "IsHighHumidity"] = is_high_humidity
-                        joined_data.at[i, "DriverQualiPace"] = driver_quali_pace
-
-                        print(driver_code)
-                        print(drivers_season_df)
-                        seasons_count = drivers_season_df[
-                            drivers_season_df["driverCode"] == driver_code
-                        ]["seasonsCount"].values
-
-                        car_engine = engine_season_df[
-                            engine_season_df["teamName"] == team_name
-                        ]["engine"].values
-
-                        if car_engine.size != 0:
-                            joined_data.at[i, "CarEngine"] = car_engine.item()
-                        else:
-                            joined_data.at[i, "CarEngine"] = None
-
-                        if seasons_count.size != 0:
-                            joined_data.at[i, "DriverSeasons"] = seasons_count.item()
-                        else:
-                            k = year - 1
-                            while k > 2017:
-                                prev_drivers_season_df = get_driver_seasons(season=k)
-                                new_seasons_count = prev_drivers_season_df[
-                                    prev_drivers_season_df["driverCode"] == driver_code
-                                ]["seasonsCount"].values
-                                if new_seasons_count.size != 0:
-                                    joined_data.at[i, "DriverSeasons"] = (
-                                        new_seasons_count.item()
-                                    )
-                                    break
-                                else:
-                                    k -= 1
-                                if k == 2017:
-                                    joined_data.at[i, "DriverSeasons"] = 0.0
-
-                    final_csv = pd.concat([df, joined_data])
-                    df = final_csv
-
-    new_dataset_path = DATASET_DIR / f"QualiData_{current_year}.csv"
-    df.to_csv(new_dataset_path, index=False)
+    raise RuntimeError(
+        f"Не удалось прочитать файл {file_path}."
+    )
 
 
-def get_current_season_quali(ergast, year: int, race_round: int):
-    quali_frames = []
+def get_current_season_quali(ergast: Ergast, year: int, race_round: int) -> pd.DataFrame:
+    new_round = race_round - 1
+    quali_df = pd.DataFrame(columns=["driverCode", "constructorId", "position"])
 
-    for round_number in range(1, race_round):
-        quali_res = request_with_backoff(
-            ergast.get_qualifying_results,
-            season=year,
-            round=round_number,
-            result_type="pandas",
+    while new_round > 0:
+        quali_res = ergast.get_qualifying_results(
+            season=year, round=new_round, result_type="pandas"
         ).content[0]
 
-        quali_frames.append(
-            quali_res[
-                ["driverCode", "constructorId", "position"]
-            ]
-        )
+        results = pd.DataFrame(columns=["driverCode", "constructorId", "position"])
+        results["driverCode"] = quali_res["driverCode"]
+        results["constructorId"] = quali_res["constructorId"]
+        results["position"] = quali_res["position"]
 
-        time.sleep(0.5)
+        quali_df = pd.concat([quali_df, results])
+        new_round -= 1
 
-    if not quali_frames:
-        return pd.DataFrame(
-            columns=["driverCode", "constructorId", "position"]
-        )
-
-    return pd.concat(quali_frames, ignore_index=True)
+    quali_df = quali_df.reset_index(drop=True)
+    return quali_df
 
 
 def add_season_stats(df: pd.DataFrame,
@@ -458,9 +86,7 @@ def add_season_stats(df: pd.DataFrame,
                      current_season_qualis: Optional[pd.DataFrame],
                      event,
                      ergast: Ergast,
-                     prev_constructor_standings: pd.DataFrame,
                      ) -> pd.DataFrame:
-
     drivers_df = load_single_file(ERGAST_DIR / "drivers.csv")
     qualifying_df = load_single_file(ERGAST_DIR / "qualifying.csv")
     races_df = load_single_file(ERGAST_DIR / "races.csv")
@@ -502,7 +128,7 @@ def add_season_stats(df: pd.DataFrame,
             other_drivers = event_laps[event_laps["Team"] == driver_team]
             other_driver_code = other_drivers[
                 other_drivers["Driver"] != driver_code
-            ]["Driver"].values[0]
+                ]["Driver"].values[0]
 
             team_id = driver[driver["Driver"] == other_driver_code]["TeamId"].values
 
@@ -510,7 +136,7 @@ def add_season_stats(df: pd.DataFrame,
                 team_id = np.array(["red_bull"])
 
         team_df = constructor[constructor["Constructor"].isin(team_id)]
-
+        prev_constructor_standings = get_constructor_standings(ergast, year, 1)
         prev_team_df = prev_constructor_standings[
             prev_constructor_standings["Constructor"].isin(team_id)
         ]
@@ -520,7 +146,7 @@ def add_season_stats(df: pd.DataFrame,
             if prev_team_id_val is not None:
                 prev_team_df = prev_constructor_standings[
                     prev_constructor_standings["Constructor"] == prev_team_id_val
-                ]
+                    ]
 
         if team_df.size != 0:
             df.at[i, "TeamPoints"] = float(team_df["Points"].values[0])
@@ -694,7 +320,7 @@ def add_season_stats(df: pd.DataFrame,
 
         if prev_season_race_count_driver != 0:
             prev_season_avg_grid_driver = (
-                prev_season_driver_quali_sum / prev_season_race_count_driver
+                    prev_season_driver_quali_sum / prev_season_race_count_driver
             )
             if (race_round == 1) and (year > 2024):
                 df.at[i, "DriverAvgQualiPos"] = round(prev_season_avg_grid_driver, 2)
@@ -703,7 +329,7 @@ def add_season_stats(df: pd.DataFrame,
 
         if prev_season_race_count_team != 0:
             prev_season_avg_grid_team = (
-                prev_season_team_quali_sum / (prev_season_race_count_team * 2)
+                    prev_season_team_quali_sum / (prev_season_race_count_team * 2)
             )
             if (race_round == 1) and (year > 2024):
                 df.at[i, "TeamAvgQualiPos"] = round(prev_season_avg_grid_team, 2)
@@ -783,6 +409,53 @@ def is_street_circuit(circuitId: str) -> bool:
     return circuitId in street_circuits
 
 
+def get_circuit_corners(circuit_id: str) -> int:
+    corners_by_circuit = {
+        "albert_park": 14,
+        "americas": 20,
+        "bahrain": 15,
+        "baku": 20,
+        "catalunya": 14,
+        "hockenheimring": 16,
+        "hungaroring": 14,
+        "imola": 19,
+        "interlagos": 15,
+        "istanbul": 14,
+        "jeddah": 27,
+        "losail": 16,
+        "madring": 22,
+        "magny_cours": 17,
+        "marina_bay": 19,
+        "miami": 19,
+        "monaco": 19,
+        "monza": 11,
+        "mugello": 15,
+        "nurburgring": 15,
+        "portimao": 15,
+        "red_bull_ring": 10,
+        "ricard": 15,
+        "rodriguez": 17,
+        "sakhir": 11,
+        "sepang": 15,
+        "shanghai": 16,
+        "silverstone": 18,
+        "sochi": 18,
+        "spa": 19,
+        "suzuka": 18,
+        "vegas": 17,
+        "villeneuve": 14,
+        "yas_marina": 16,
+        "zandvoort": 14
+    }
+
+    if circuit_id not in corners_by_circuit:
+        raise ValueError(
+            f"Не указано количество поворотов для {circuit_id!r}"
+        )
+
+    return corners_by_circuit[circuit_id]
+
+
 def get_circuits_len() -> pd.DataFrame:
     data = {
         'Circuit': [
@@ -796,708 +469,636 @@ def get_circuits_len() -> pd.DataFrame:
     return df
 
 
-def get_driver_seasons(season: int) -> pd.DataFrame:
-    data_by_year = {
-        2018: {
-            "driverCode": [
-                "ALO",
-                "BOT",
-                "ERI",
-                "GAS",
-                "GRO",
-                "HAM",
-                "HAR",
-                "HUL",
-                "LEC",
-                "MAG",
-                "OCO",
-                "PER",
-                "RAI",
-                "RIC",
-                "SAI",
-                "SIR",
-                "STR",
-                "VAN",
-                "VER",
-                "VET",
-            ],
-            "seasonsCount": [
-                16,
-                5,
-                4,
-                1,
-                7,
-                11,
-                1,
-                7,
-                0,
-                3,
-                2,
-                7,
-                15,
-                7,
-                3,
-                0,
-                1,
-                1,
-                3,
-                11,
-            ],
-        },
-        2019: {
-            "driverCode": [
-                "HAM",
-                "BOT",
-                "VER",
-                "LEC",
-                "VET",
-                "SAI",
-                "GAS",
-                "ALB",
-                "RIC",
-                "PER",
-                "NOR",
-                "RAI",
-                "KVY",
-                "HUL",
-                "STR",
-                "MAG",
-                "GIO",
-                "GRO",
-                "KUB",
-                "RUS",
-            ],
-            "seasonsCount": [
-                12,
-                6,
-                4,
-                1,
-                12,
-                4,
-                2,
-                0,
-                8,
-                8,
-                0,
-                16,
-                4,
-                8,
-                2,
-                4,
-                1,
-                8,
-                5,
-                0,
-            ],
-        },
-        2020: {
-            "driverCode": [
-                "HAM",
-                "BOT",
-                "VER",
-                "PER",
-                "RIC",
-                "SAI",
-                "ALB",
-                "LEC",
-                "NOR",
-                "GAS",
-                "STR",
-                "OCO",
-                "VET",
-                "KVY",
-                "HUL",
-                "RAI",
-                "GIO",
-                "RUS",
-                "GRO",
-                "MAG",
-                "LAT",
-                "AIT",
-                "FIT",
-            ],
-            "seasonsCount": [
-                13,
-                7,
-                5,
-                9,
-                9,
-                5,
-                1,
-                2,
-                1,
-                3,
-                3,
-                4,
-                13,
-                5,
-                9,
-                17,
-                2,
-                1,
-                9,
-                5,
-                0,
-                0,
-                0,
-            ],
-        },
-        2021: {
-            "driverCode": [
-                "VER",
-                "HAM",
-                "BOT",
-                "PER",
-                "SAI",
-                "NOR",
-                "LEC",
-                "RIC",
-                "GAS",
-                "ALO",
-                "OCO",
-                "VET",
-                "STR",
-                "TSU",
-                "RUS",
-                "RAI",
-                "LAT",
-                "GIO",
-                "MSC",
-                "KUB",
-                "MAZ",
-            ],
-            "seasonsCount": [
-                6,
-                14,
-                8,
-                10,
-                6,
-                2,
-                3,
-                10,
-                4,
-                17,
-                5,
-                14,
-                4,
-                0,
-                2,
-                18,
-                1,
-                3,
-                0,
-                7,
-                0,
-            ],
-        },
-        2022: {
-            "driverCode": [
-                "VER",
-                "LEC",
-                "PER",
-                "RUS",
-                "SAI",
-                "HAM",
-                "NOR",
-                "OCO",
-                "ALO",
-                "BOT",
-                "RIC",
-                "VET",
-                "MAG",
-                "GAS",
-                "STR",
-                "MSC",
-                "TSU",
-                "ZHO",
-                "ALB",
-                "LAT",
-                "DEV",
-                "HUL",
-            ],
-            "seasonsCount": [
-                7,
-                4,
-                11,
-                3,
-                7,
-                15,
-                3,
-                6,
-                18,
-                9,
-                11,
-                15,
-                7,
-                5,
-                5,
-                1,
-                1,
-                0,
-                2,
-                2,
-                0,
-                10,
-            ],
-        },
-        2023: {
-            "driverCode": [
-                "VER",
-                "PER",
-                "HAM",
-                "ALO",
-                "LEC",
-                "NOR",
-                "SAI",
-                "RUS",
-                "PIA",
-                "STR",
-                "GAS",
-                "OCO",
-                "ALB",
-                "TSU",
-                "BOT",
-                "HUL",
-                "RIC",
-                "ZHO",
-                "MAG",
-                "LAW",
-                "SAR",
-                "DEV",
-            ],
-            "seasonsCount": [
-                8,
-                12,
-                16,
-                19,
-                5,
-                4,
-                8,
-                4,
-                0,
-                6,
-                6,
-                7,
-                4,
-                2,
-                10,
-                10,
-                12,
-                1,
-                8,
-                0,
-                0,
-                0,
-            ],
-        },
-        2024: {
-            "driverCode": [
-                "VER",
-                "NOR",
-                "LEC",
-                "PIA",
-                "SAI",
-                "RUS",
-                "HAM",
-                "PER",
-                "ALO",
-                "GAS",
-                "HUL",
-                "TSU",
-                "STR",
-                "OCO",
-                "MAG",
-                "ALB",
-                "RIC",
-                "BEA",
-                "COL",
-                "ZHO",
-                "LAW",
-                "BOT",
-                "SAR",
-                "DOO",
-            ],
-            "seasonsCount": [
-                9,
-                5,
-                6,
-                1,
-                9,
-                5,
-                17,
-                13,
-                20,
-                7,
-                13,
-                3,
-                7,
-                8,
-                9,
-                4,
-                13,
-                0,
-                0,
-                2,
-                1,
-                11,
-                1,
-                0,
-            ],
-        },
-        2025: {
-            "driverCode": [
-                "PIA",
-                "NOR",
-                "VER",
-                "RUS",
-                "LEC",
-                "ANT",
-                "HAM",
-                "ALB",
-                "OCO",
-                "STR",
-                "HUL",
-                "GAS",
-                "BEA",
-                "HAD",
-                "SAI",
-                "TSU",
-                "ALO",
-                "LAW",
-                "DOO",
-                "BOR",
-            ],
-            "seasonsCount": [
-                2,
-                6,
-                10,
-                6,
-                7,
-                5,
-                18,
-                6,
-                9,
-                8,
-                12,
-                8,
-                1,
-                1,
-                10,
-                4,
-                21,
-                1,
-                0,
-                0,
-            ],
-        },
-        2026: {
-            "driverCode": [
-                "PIA",
-                "NOR",
-                "VER",
-                "RUS",
-                "LEC",
-                "ANT",
-                "HAM",
-                "ALB",
-                "OCO",
-                "STR",
-                "HUL",
-                "GAS",
-                "BEA",
-                "HAD",
-                "SAI",
-                "ALO",
-                "LAW",
-                "BOR",
-                "LIN",
-                "BOT",
-                "PER",
-                "COL",
-            ],
-            "seasonsCount": [
-                3,
-                8,
-                11,
-                7,
-                8,
-                1,
-                19,
-                6,
-                10,
-                9,
-                15,
-                9,
-                1,
-                1,
-                11,
-                22,
-                2,
-                1,
-                0,
-                12,
-                13,
-                2,
-            ],
-        },
-    }
+class OpenF1Client:
+    def __init__(self):
+        self.http = requests.Session()
+        self.cache = {}
 
-    data = data_by_year.get(season, {"driverCode": [], "seasonsCount": []})
-    return pd.DataFrame(data)
+    def rows(self, endpoint, **params):
+        key = (endpoint, tuple(sorted(params.items())))
+        if key in self.cache:
+            return self.cache[key]
+        for attempt in range(4):
+            response = self.http.get(
+                f"{BASE_URL}/{endpoint}", params=params, timeout=(10, 90)
+            )
+            logging.info("OpenF1 %s %s HTTP %s", endpoint, params, response.status_code)
+            if response.status_code >= 400:
+                logging.error(
+                    "OpenF1 error: status=%s url=%s body=%s",
+                    response.status_code,
+                    response.url,
+                    response.text[:2000],
+                )
+
+            response.raise_for_status()
+            if (
+                    response.status_code in (429, 500, 502, 503, 504)
+                    and attempt < 3
+            ):
+                retry_after = response.headers.get("Retry-After")
+
+                delay = None
+
+                if retry_after:
+                    try:
+                        # Retry-After может содержать количество секунд.
+                        delay = max(0.0, float(retry_after))
+                    except ValueError:
+                        # Либо HTTP-дату.
+                        try:
+                            from email.utils import parsedate_to_datetime
+                            from datetime import datetime, timezone
+
+                            retry_at = parsedate_to_datetime(retry_after)
+
+                            if retry_at.tzinfo is None:
+                                retry_at = retry_at.replace(tzinfo=timezone.utc)
+
+                            delay = max(
+                                0.0,
+                                (
+                                        retry_at
+                                        - datetime.now(timezone.utc)
+                                ).total_seconds(),
+                            )
+                        except (TypeError, ValueError, OverflowError):
+                            pass
+
+                if delay is None:
+                    if response.status_code == 429:
+                        delay = 60 * (attempt + 1)
+                    else:
+                        delay = 2 ** (attempt + 1)
+
+                logging.warning(
+                    "OpenF1 retry: endpoint=%s status=%s "
+                    "attempt=%s wait_seconds=%.1f body=%s",
+                    endpoint,
+                    response.status_code,
+                    attempt + 1,
+                    delay,
+                    response.text[:500],
+                )
+
+                time.sleep(delay)
+                continue
+            response.raise_for_status()
+            rows = response.json()
+            if not isinstance(rows, list):
+                raise RuntimeError(f"OpenF1 {endpoint}: expected a JSON array")
+            self.cache[key] = rows
+            time.sleep(3.0)
+            return rows
+        raise RuntimeError(f"OpenF1 {endpoint}: retries exhausted")
 
 
-def get_engine_seasons(season: int) -> pd.DataFrame:
-    """
-    Возвращает DataFrame с двигателями команд по сезону.
-    """
-    data_by_year = {
-        2018: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Renault",
-                "Haas F1 Team",
-                "McLaren",
-                "Force India",
-                "Racing Point",
-                "Toro Rosso",
-                "Sauber",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Renault",
-                "Renault",
-                "Ferrari",
-                "Renault",
-                "Mercedes",
-                "Mercedes",
-                "Honda",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2019: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Renault",
-                "Haas F1 Team",
-                "McLaren",
-                "Racing Point",
-                "Toro Rosso",
-                "Alfa Romeo Racing",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda",
-                "Renault",
-                "Ferrari",
-                "Renault",
-                "Mercedes",
-                "Honda",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2020: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Renault",
-                "Haas F1 Team",
-                "McLaren",
-                "Racing Point",
-                "AlphaTauri",
-                "Alfa Romeo Racing",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda",
-                "Renault",
-                "Ferrari",
-                "Renault",
-                "Mercedes",
-                "Honda",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2021: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "AlphaTauri",
-                "Alfa Romeo Racing",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda",
-                "Renault",
-                "Ferrari",
-                "Mercedes",
-                "Mercedes",
-                "Honda",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2022: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "AlphaTauri",
-                "Alfa Romeo",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda RBPT",
-                "Renault",
-                "Ferrari",
-                "Mercedes",
-                "Mercedes",
-                "Honda RBPT",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2023: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "AlphaTauri",
-                "Alfa Romeo",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda RBPT",
-                "Renault",
-                "Ferrari",
-                "Mercedes",
-                "Mercedes",
-                "Honda RBPT",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2024: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "RB",
-                "Kick Sauber",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda RBPT",
-                "Renault",
-                "Ferrari",
-                "Mercedes",
-                "Mercedes",
-                "Honda RBPT",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2025: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "Racing Bulls",
-                "Kick Sauber",
-                "Williams",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Honda RBPT",
-                "Renault",
-                "Ferrari",
-                "Mercedes",
-                "Mercedes",
-                "Honda RBPT",
-                "Ferrari",
-                "Mercedes",
-            ],
-        },
-        2026: {
-            "teamName": [
-                "Mercedes",
-                "Ferrari",
-                "Red Bull Racing",
-                "Alpine",
-                "Haas F1 Team",
-                "McLaren",
-                "Aston Martin",
-                "Racing Bulls",
-                "Audi",
-                "Williams",
-                "Cadillac",
-            ],
-            "engine": [
-                "Mercedes",
-                "Ferrari",
-                "Ford RBPT",
-                "Mercedes",
-                "Ferrari",
-                "Mercedes",
-                "Honda",
-                "Ford RBPT",
-                "Audi",
-                "Mercedes",
-                "Ferrari",
-            ],
-        },
-    }
-
-    data = data_by_year.get(season, {"teamName": [], "engine": []})
-    return pd.DataFrame(data)
+def _timestamp(value):
+    return pd.to_datetime(value, utc=True, errors="raise")
 
 
-def dataset_main():
-    add_quali_data()
+def _meeting(meetings, gp):
+    fields = ("location", "country_name", "circuit_short_name", "meeting_name", "meeting_official_name")
+    needle = gp.strip().casefold()
+    candidates = [m for m in meetings if not m.get("is_cancelled", False)]
+    exact = [m for m in candidates if any(str(m.get(f, "")).casefold() == needle for f in fields)]
+    matches = exact or [m for m in candidates if any(needle in str(m.get(f, "")).casefold() for f in fields)]
+    if len(matches) != 1:
+        raise ValueError(f"Cannot resolve GP {gp!r}; matches={[m.get('meeting_name') for m in matches]}")
+    return matches[0]
 
 
-if __name__ == '__main__':
+def _race_for_meeting(schedule, meeting):
+    dates = pd.to_datetime(schedule["raceDate"], utc=True).dt.normalize()
+    start = _timestamp(meeting["date_start"]).normalize()
+    candidates = schedule[(dates >= start) & (dates <= start + pd.Timedelta(days=7))]
+    if len(candidates) != 1:
+        raise ValueError(f"Cannot map meeting to Jolpica calendar: {meeting['meeting_name']}")
+    return candidates.iloc[0]
+
+
+def _corners(client, meeting):
+    url = meeting.get("circuit_info_url")
+    if not url or not url.startswith("https://api.multiviewer.app/api/v1/circuits/"):
+        raise ValueError("Missing/unsupported circuit_info_url; cannot invent CircuitCorners")
+    response = client.http.get(url, timeout=(10, 60))
+    response.raise_for_status()
+    corners = response.json().get("corners", [])
+    numbers = [int(c["number"]) for c in corners if c.get("number") is not None]
+    if not numbers:
+        raise ValueError("Circuit metadata has no corner numbers")
+    return max(numbers)
+
+
+def _phase_timeline(messages):
+    events = []
+    for msg in messages:
+        phase = msg.get("qualifying_phase")
+        if str(phase) in {"1", "2", "3"}:
+            events.append((_timestamp(msg["date"]), int(phase)))
+    return sorted(events, key=lambda item: item[0])
+
+
+def _deleted_times(messages):
+    states = {}
+    for msg in sorted(messages, key=lambda m: m["date"]):
+        text = str(msg.get("message", "")).upper()
+        if "LAP TIME" not in text or not any(word in text for word in ("DELETED", "REINSTATED")):
+            continue
+        car = msg.get("driver_number")
+        if car is None:
+            match = re.search(r"CAR\s+(\d+)", text)
+            car = int(match.group(1)) if match else None
+        match = re.search(r"LAP TIME\s+(\d+):(\d{2}\.\d+)", text)
+        if car is None or match is None:
+            raise ValueError(f"Cannot safely interpret lap deletion: {text}")
+        duration_ms = round((60 * int(match.group(1)) + float(match.group(2))) * 1000)
+        states[(int(car), duration_ms)] = "REINSTATED" not in text
+    return {key for key, deleted in states.items() if deleted}
+
+
+def _flag_intervals(messages, session):
+    # Conservative approximation; this is not FastF1 TrackStatus reconstruction.
+    active = {}
+    intervals = []
+    for msg in sorted(messages, key=lambda m: m["date"]):
+        scope = msg.get("scope")
+        flag = str(msg.get("flag") or "").upper()
+        if scope not in {"Track", "Sector"}:
+            continue
+        key = (scope, msg.get("sector") if scope == "Sector" else None)
+        date = _timestamp(msg["date"])
+        if flag in {"YELLOW", "DOUBLE YELLOW", "RED"}:
+            active.setdefault(key, date)
+        elif flag in {"GREEN", "CLEAR"}:
+            if scope == "Track":
+                for start in active.values():
+                    intervals.append((start, date))
+                active.clear()
+            elif key in active:
+                intervals.append((active.pop(key), date))
+    end = _timestamp(session["date_end"]) + pd.Timedelta(hours=2)
+    intervals.extend((start, end) for start in active.values())
+    return intervals
+
+
+def _session_frame(client, session):
+    key = session["session_key"]
+    payload = {name: client.rows(name, session_key=key) for name in
+               ("laps", "drivers", "stints", "weather", "race_control")}
+    if not payload["laps"] or not payload["weather"] or not payload["stints"]:
+        raise ValueError(f"Session {key}: missing laps/weather/stints")
+    drivers = {int(d["driver_number"]): d for d in payload["drivers"]}
+
+    debug_drivers = {"PIA", "BEA", "STR"}
+
+    for code in sorted(debug_drivers):
+        entries = [
+            driver
+            for driver in drivers.values()
+            if driver.get("name_acronym") == code
+        ]
+
+        numbers = {
+            int(driver["driver_number"])
+            for driver in entries
+        }
+
+        raw_laps = [
+            lap
+            for lap in payload["laps"]
+            if int(lap["driver_number"]) in numbers
+        ]
+
+        logging.warning(
+            "QUALI_RAW session=%s driver=%s "
+            "in_roster=%s numbers=%s raw_laps=%s",
+            key,
+            code,
+            bool(entries),
+            sorted(numbers),
+            len(raw_laps),
+        )
+
+    all_drivers = pd.DataFrame([
+        {"Driver": d.get("name_acronym"), "Team": d.get("team_name")}
+        for d in drivers.values()
+    ])
+    phases = _phase_timeline(payload["race_control"])
+    if not phases:
+        raise ValueError(f"Session {key}: no qualifying_phase data; refusing to guess Q1/Q2/Q3")
+    phase_dates = [item[0] for item in phases]
+    deleted = _deleted_times(payload["race_control"])
+    flags = _flag_intervals(payload["race_control"], session)
+    weather = sorted(payload["weather"], key=lambda w: w["date"])
+    weather_dates = [_timestamp(w["date"]) for w in weather]
+    stints = payload["stints"]
+    prefix = "Q" if session["session_name"] == "Qualifying" else "SQ"
+    rows = []
+    unknown_phase = 0
+    for lap in payload["laps"]:
+
+        number = int(lap["driver_number"])
+        driver_info = drivers.get(number, {})
+        debug_code = driver_info.get("name_acronym")
+        debug_lap_number = lap.get("lap_number")
+
+        duration = lap.get("lap_duration")
+
+        if duration is None or duration <= 0 or not lap.get("date_start"):
+            if debug_code in debug_drivers:
+                logging.warning(
+                    "QUALI_DROP session=%s driver=%s lap=%s "
+                    "reason=missing_time_or_start duration=%s date_start=%s",
+                    key,
+                    debug_code,
+                    debug_lap_number,
+                    duration,
+                    lap.get("date_start"),
+                )
+
+            continue
+
+        number = int(lap["driver_number"])
+        lap_number = int(lap["lap_number"])
+        start = _timestamp(lap["date_start"])
+        end = start + pd.Timedelta(seconds=float(duration))
+        phase_index = bisect_right(phase_dates, start) - 1
+
+        if phase_index < 0:
+            unknown_phase += 1
+
+            if debug_code in debug_drivers:
+                logging.warning(
+                    "QUALI_DROP session=%s driver=%s lap=%s "
+                    "reason=unknown_phase start=%s",
+                    key,
+                    debug_code,
+                    debug_lap_number,
+                    start.isoformat(),
+                )
+
+            continue
+
+        driver = drivers.get(number)
+        if not driver or not driver.get("name_acronym") or not driver.get("team_name"):
+            raise ValueError(f"Missing driver identity: {key}/{number}")
+        matching = [st for st in stints if int(st["driver_number"]) == number
+                    and st.get("lap_start") is not None and st.get("lap_end") is not None
+                    and int(st["lap_start"]) <= lap_number <= int(st["lap_end"])]
+        if len(matching) != 1:
+            raise ValueError(f"Ambiguous/missing tyre stint: {key}/{number}/{lap_number}")
+        compound = str(matching[0].get("compound", "")).upper()
+
+        if compound not in {"SOFT", "MEDIUM"}:
+            if debug_code in debug_drivers:
+                logging.warning(
+                    "QUALI_DROP session=%s driver=%s lap=%s "
+                    "reason=compound compound=%s",
+                    key,
+                    debug_code,
+                    debug_lap_number,
+                    compound,
+                )
+
+            continue
+
+        wi = bisect_right(weather_dates, start) - 1
+        if wi < 0 or start - weather_dates[wi] > pd.Timedelta(minutes=3):
+            raise ValueError(f"No recent weather observation: {key}/{number}/{lap_number}")
+        w = weather[wi]
+
+        pit_out = lap.get("is_pit_out_lap") is True
+
+        deleted_lap = (
+                          number,
+                          round(float(duration) * 1000),
+                      ) in deleted
+
+        flag_hits = [
+            (a.isoformat(), b.isoformat())
+            for a, b in flags
+            if a < end and b > start
+        ]
+
+        pit_sector = 2064 in (
+                lap.get("segments_sector_3") or []
+        )
+
+        quality_reasons = []
+
+        if pit_out:
+            quality_reasons.append("pit_out")
+
+        if deleted_lap:
+            quality_reasons.append("deleted_lap")
+
+        if flag_hits:
+            quality_reasons.append("flag_overlap")
+
+        if pit_sector:
+            quality_reasons.append("pit_sector")
+
+        row = {
+            "Driver": driver["name_acronym"], "Team": driver["team_name"],
+            "LapTime": float(duration), "AirTemp": w.get("air_temperature"),
+            "Humidity": w.get("humidity"), "Pressure": w.get("pressure"),
+            "Rainfall": bool(w["rainfall"]) if w.get("rainfall") is not None else None,
+            "TrackTemp": w.get("track_temperature"),
+            "Event": f"{prefix}{phases[phase_index][1]}",
+            "SessionKey": key, "LapNumber": lap_number,
+            "LapStart": start.isoformat(), "Compound": compound,
+            "Source": "OpenF1", "QualityMode": "race_control_approximation_v1",
+            "_excluded": bool(quality_reasons),
+        }
+
+        if debug_code in debug_drivers:
+            logging.warning(
+                "QUALI_CANDIDATE session=%s driver=%s lap=%s "
+                "phase=%s duration=%.3f compound=%s "
+                "start=%s end=%s quality_reasons=%s flag_hits=%s",
+                key,
+                debug_code,
+                debug_lap_number,
+                row["Event"],
+                float(duration),
+                compound,
+                start.isoformat(),
+                end.isoformat(),
+                quality_reasons,
+                flag_hits,
+            )
+
+        rows.append(row)
+    if unknown_phase:
+        logging.warning("Session %s: excluded %s laps before first known phase", key, unknown_phase)
+    frame = pd.DataFrame(rows)
+    if frame.empty:
+        raise ValueError(f"No usable timed laps in session {key}")
+    # Same order as original: tyre selection, session-wide quick-lap threshold, quality filter.
+    threshold = frame["LapTime"].min() * 1.07
+
+    for _, item in frame[
+        frame["Driver"].isin(debug_drivers)
+    ].iterrows():
+        reasons = []
+
+        if item["LapTime"] >= threshold:
+            reasons.append("not_quick")
+
+        if item["_excluded"]:
+            reasons.append("quality_filter")
+
+        logging.warning(
+            "QUALI_DECISION session=%s driver=%s lap=%s "
+            "phase=%s duration=%.3f threshold=%.3f "
+            "decision=%s reasons=%s",
+            key,
+            item["Driver"],
+            item["LapNumber"],
+            item["Event"],
+            item["LapTime"],
+            threshold,
+            "DROP" if reasons else "KEEP",
+            reasons,
+        )
+
+    frame = frame[
+        (frame["LapTime"] < threshold)
+        & ~frame["_excluded"]
+        ].drop(columns="_excluded")
+
+    if frame.empty:
+        raise ValueError(f"No laps survive quality filtering in session {key}")
+    required = ["AirTemp", "Humidity", "Pressure", "Rainfall", "TrackTemp"]
+    if frame[required].isna().any().any():
+        raise ValueError(f"Session {key}: incomplete weather fields")
+    return frame.reset_index(drop=True), all_drivers
+
+
+def _season_meeting_names(year):
+    """Names of all finished, non-cancelled race weekends of the season."""
+    client = OpenF1Client()
+    try:
+        meetings = client.rows("meetings", year=year)
+    finally:
+        client.http.close()
+    now = pd.Timestamp.now(tz="UTC")
+    names = [
+        m["meeting_name"] for m in sorted(meetings, key=lambda m: m["date_start"])
+        if not m.get("is_cancelled", False)
+           and "testing" not in str(m.get("meeting_name", "")).lower()
+           and _timestamp(m["date_end"]) < now
+    ]
+    if not names:
+        raise ValueError(f"No finished race weekends found for {year}")
+    return names
+
+
+def add_quali_data(year=2026, gp_list=None, include_existing=False):
+    if isinstance(year, bool) or not isinstance(year, int) or year < 2023:
+        raise ValueError("year must be an integer >= 2023")
+    if not isinstance(include_existing, bool):
+        raise ValueError("include_existing must be boolean")
+    gp_list = _season_meeting_names(year) if gp_list is None else gp_list
+    if not isinstance(gp_list, list) or not gp_list or any(not isinstance(gp, str) or not gp.strip() for gp in gp_list):
+        raise ValueError("gp_list must be a nonempty list of names")
+    client = OpenF1Client()
+    try:
+        meetings = client.rows("meetings", year=year)
+        ergast = Ergast(result_type="pandas", auto_cast=True)
+        schedule = ergast.get_race_schedule(season=year)
+        outputs = []
+        if include_existing:
+            outputs.append(load_single_file(DATASET_DIR / f"QualiData_{year}_cleaned.csv"))
+        for gp in dict.fromkeys(gp.strip() for gp in gp_list):
+            meeting = _meeting(meetings, gp)
+            race = _race_for_meeting(schedule, meeting)
+            race_round = int(race["round"])
+            circuit_id = str(race["circuitId"])
+            lengths = get_circuits_len()
+            values = lengths.loc[lengths["Circuit"] == circuit_id, "LapLength_km"]
+            if len(values) != 1:
+                raise ValueError(f"Missing circuit length: {circuit_id}")
+            corners = get_circuit_corners(circuit_id)
+            sessions = client.rows("sessions", meeting_key=meeting["meeting_key"])
+            selected = sorted([ss for ss in sessions if ss.get("session_name") in
+                               {"Qualifying", "Sprint Qualifying", "Sprint Shootout"}
+                               and not ss.get("is_cancelled", False)], key=lambda ss: ss["date_start"])
+            if not any(ss["session_name"] == "Qualifying" for ss in selected):
+                raise ValueError(f"No main qualifying session for {gp}")
+            standings = get_driver_standings(ergast, year, race_round)
+            constructors = get_constructor_standings(ergast, year, race_round)
+            current_qualis = get_current_season_quali(ergast, year, race_round) if year > 2024 else None
+            for session in selected:
+                if _timestamp(session["date_end"]) > pd.Timestamp.now(tz="UTC"):
+                    raise ValueError(f"Session not finished: {gp}/{session['session_name']}")
+                frame, roster = _session_frame(client, session)
+                frame = add_season_stats(frame, standings, constructors, race_round, year,
+                                         current_qualis, SimpleNamespace(laps=roster), ergast)
+                frame["CircuitId"] = circuit_id
+                frame["Year"] = year
+                frame["IsStreetCircuit"] = is_street_circuit(circuit_id)
+                frame["F1Era"] = f1_era(year)
+                frame["CircuitCorners"] = corners
+                frame["CircuitLength"] = float(values.iloc[0])
+                frame["TrackAirDiff"] = (frame["TrackTemp"] - frame["AirTemp"]).round(2)
+                frame["IsHighHumidity"] = frame["Humidity"] > 70.0
+                frame["DriverQualiPace"] = (frame["TeamAvgQualiPos"] - frame["DriverAvgQualiPos"]).round(2)
+                frame.loc[frame["DriverAvgQualiPos"] == 0, "DriverQualiPace"] = 0.0
+                frame["TeamPointsContribution"] = (
+                            frame["DriverPoints"] / frame["TeamPoints"].replace(0, np.nan)).round(2).fillna(0.5)
+
+                seasons_df = get_driver_seasons(year).copy()
+
+                seasons_df["driverCode"] = (
+                    seasons_df["driverCode"]
+                    .astype("string")
+                    .str.strip()
+                    .str.upper()
+                )
+
+                driver_codes = (
+                    frame["Driver"]
+                    .astype("string")
+                    .str.strip()
+                    .str.upper()
+                )
+
+                if seasons_df["driverCode"].duplicated().any():
+                    duplicates = seasons_df.loc[
+                        seasons_df["driverCode"].duplicated(keep=False),
+                        "driverCode",
+                    ].tolist()
+
+                    raise ValueError(
+                        f"Повторяющиеся коды в справочнике DriverSeasons: {duplicates}"
+                    )
+
+                seasons_map = seasons_df.set_index("driverCode")["seasonsCount"]
+
+                frame["DriverSeasons"] = driver_codes.map(seasons_map)
+
+                missing_mask = frame["DriverSeasons"].isna()
+
+                if missing_mask.any():
+                    missing_rows = (
+                        frame.loc[missing_mask, ["Driver", "Team"]]
+                        .drop_duplicates()
+                        .to_dict(orient="records")
+                    )
+
+                    raise ValueError(
+                        f"Не найден DriverSeasons для year={year}. "
+                        f"Пилоты: {missing_rows}. "
+                        f"Коды в справочнике: {seasons_df['driverCode'].tolist()}"
+                    )
+
+                frame["DriverSeasons"] = (
+                    pd.to_numeric(frame["DriverSeasons"], errors="raise")
+                    .astype("int64")
+                )
+
+                frame["CarEngine"] = frame["Team"].map(get_engine_seasons(year).set_index("teamName")["engine"])
+                outputs.append(frame)
+        if not outputs:
+            raise ValueError("No data collected")
+        return pd.concat(outputs, ignore_index=True)
+    finally:
+        client.http.close()
+
+
+def collect_years(years, skip_errors=True, save=True):
+    """Parse every finished race weekend of the given seasons (OpenF1, 2023+)."""
+    if isinstance(years, int):
+        years = [years]
+    parts, failed = [], []
+    for year in years:
+        for name in _season_meeting_names(year):
+            try:
+                frame = add_quali_data(year=year, gp_list=[name])
+            except Exception as error:
+                if not skip_errors:
+                    raise
+                failed.append((year, name, str(error)))
+                print(f"FAIL {year} {name}: {error}")
+                continue
+            parts.append(frame)
+            print(f"OK   {year} {name}: {len(frame)} laps")
+        year_parts = [p for p in parts if (p["Year"] == year).all()]
+        if save and year_parts:
+            DATASET_DIR.mkdir(exist_ok=True)
+            pd.concat(year_parts, ignore_index=True).to_csv(
+                DATASET_DIR / f"QualiData_{year}_raw.csv", index=False)
+    print(f"\nDone: {len(parts)} weekends, {len(failed)} failed")
+    for year, name, reason in failed:
+        print(f"  {year} {name}: {reason}")
+    if not parts:
+        raise ValueError("No data collected")
+    return pd.concat(parts, ignore_index=True)
+
+
+def parse_quali_json(year=2026, gp_list=None, include_existing=False):
+    frame = add_quali_data(year, gp_list, include_existing)
+    return frame.to_json(orient="records", force_ascii=False, date_format="iso", double_precision=10)
+
+
+# def dataset_main(years=None):
+#     import sys
+#     if years is None:
+#         years = [int(a) for a in sys.argv[1:]] or [2026]
+#     return collect_years(years)
+
+
+def _parse_years(args):
+    years = []
+    for arg in args:
+        if "-" in arg:
+            start, end = (int(x) for x in arg.split("-"))
+            years.extend(range(start, end + 1))
+        else:
+            years.append(int(arg))
+    return years
+
+
+def dataset_main(years=None):
+    import sys
+    if years is None:
+        years = _parse_years(sys.argv[1:]) or [2026]
+    frame = collect_years(years)
+    out = DATASET_DIR / f"QualiData_{min(years)}_{max(years)}_raw.csv"
+    frame.to_csv(out, index=False)
+    print(f"Saved {len(frame)} laps to {out}")
+    return frame
+
+
+if __name__ == "__main__":
     dataset_main()
+
+
+def parse_quali_csv(
+        year=2026,
+        gp_list=None,
+        include_existing=False,
+):
+    result_df = add_quali_data(
+        year=year,
+        gp_list=gp_list,
+        include_existing=include_existing,
+    )
+
+    return quali_csv(result_df)
+
+
+def parse_quali_json(
+        year=2026,
+        gp_list=None,
+        include_existing=False,
+):
+    result_df = add_quali_data(
+        year=year,
+        gp_list=gp_list,
+        include_existing=include_existing,
+    )
+
+    return quali_json(result_df)
