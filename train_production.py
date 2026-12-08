@@ -111,7 +111,6 @@ def build_nn(data):
 
 
 def train_nn(data):
-    set_seed()
     pace = (data[TARGET] / data["CircuitLength"]).to_numpy(dtype=float).reshape(-1, 1)
     x_scaler = RobustScaler().fit(data[NUMERIC_FEATURES].astype(float))
     y_scaler = RobustScaler().fit(pace)
