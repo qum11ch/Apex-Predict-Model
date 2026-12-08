@@ -1,0 +1,120 @@
+{
+  "chosen": {
+    "catboost": {
+      "depth": 4.0,
+      "l2": 30.0,
+      "iterations": 468.0,
+      "val_MAE": 1.391277242879169
+    },
+    "nn": {
+      "units": [
+        256,
+        128
+      ],
+      "dropout": 0.2,
+      "lr": 0.001,
+      "epochs": 55,
+      "val_MAE": 1.2913598897189864
+    },
+    "ensemble_catboost_weight": 0.30000000000000004
+  },
+  "validation": {
+    "catboost_pace": {
+      "laps": {
+        "MAE_seconds": 1.391277242879169,
+        "RMSE_seconds": 1.7857709683210476,
+        "MAPE": 0.01650951621461304,
+        "R2": 0.966737545940376
+      },
+      "MAE_unseen_circuits": null,
+      "MAE_seen_circuits": 1.391277242879169,
+      "ranking": {
+        "Sessions": 87,
+        "MeanSpearman": 0.6181520288565839,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.8841087935942213,
+        "FastestDriverHitRate": 0.2413793103448276,
+        "MeanTop3Overlap": 0.586206896551724,
+        "BestLapMAE_seconds": 1.5058059712767575
+      }
+    },
+    "nn_embeddings_pace": {
+      "laps": {
+        "MAE_seconds": 1.2913598897189864,
+        "RMSE_seconds": 1.8904460424667338,
+        "MAPE": 0.015000820693154832,
+        "R2": 0.9627238248664708
+      },
+      "MAE_unseen_circuits": null,
+      "MAE_seen_circuits": 1.2913598897189864,
+      "ranking": {
+        "Sessions": 87,
+        "MeanSpearman": 0.42241443942804235,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 3.618318548664444,
+        "FastestDriverHitRate": 0.20689655172413793,
+        "MeanTop3Overlap": 0.4942528735632183,
+        "BestLapMAE_seconds": 1.371937856852936
+      }
+    }
+  },
+  "test": {
+    "catboost_pace": {
+      "laps": {
+        "MAE_seconds": 3.1356501014348575,
+        "RMSE_seconds": 3.525338120054526,
+        "MAPE": 0.03636962513888386,
+        "R2": 0.8875366961238407
+      },
+      "MAE_unseen_circuits": 6.030912639950615,
+      "MAE_seen_circuits": 2.9012925002779757,
+      "ranking": {
+        "Sessions": 72,
+        "MeanSpearman": 0.7389679293991597,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.2505318298903827,
+        "FastestDriverHitRate": 0.2361111111111111,
+        "MeanTop3Overlap": 0.4861111111111111,
+        "BestLapMAE_seconds": 2.841226659376643
+      }
+    },
+    "nn_embeddings_pace": {
+      "laps": {
+        "MAE_seconds": 3.795484408336019,
+        "RMSE_seconds": 4.259041202844721,
+        "MAPE": 0.04418725154772304,
+        "R2": 0.8358529936396699
+      },
+      "MAE_unseen_circuits": 5.883514240454444,
+      "MAE_seen_circuits": 3.6264684189086345,
+      "ranking": {
+        "Sessions": 72,
+        "MeanSpearman": 0.5354229182718142,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 3.3177349095096127,
+        "FastestDriverHitRate": 0.1111111111111111,
+        "MeanTop3Overlap": 0.34259259259259256,
+        "BestLapMAE_seconds": 3.540195453486301
+      }
+    },
+    "ensemble": {
+      "laps": {
+        "MAE_seconds": 3.551266642701501,
+        "RMSE_seconds": 3.9949688480710495,
+        "MAPE": 0.04134523985578881,
+        "R2": 0.8555770945196741
+      },
+      "MAE_unseen_circuits": 5.312297916056397,
+      "MAE_seen_circuits": 3.408719616552613,
+      "ranking": {
+        "Sessions": 72,
+        "MeanSpearman": 0.6519036630018428,
+        "SessionsWithoutSpearman": 0,
+        "MeanPositionError": 2.8162345115921616,
+        "FastestDriverHitRate": 0.1527777777777778,
+        "MeanTop3Overlap": 0.3935185185185185,
+        "BestLapMAE_seconds": 3.2701297731486005
+      }
+    }
+  }
+}

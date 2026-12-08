@@ -2,118 +2,118 @@
   "chosen": {
     "catboost": {
       "depth": 4.0,
-      "l2": 30.0,
-      "iterations": 468.0,
-      "val_MAE": 1.391277242879169
+      "l2": 3.0,
+      "iterations": 317.0,
+      "val_MAE": 1.4376722448788757
     },
     "nn": {
       "units": [
-        256,
-        128
+        128,
+        64
       ],
-      "dropout": 0.2,
+      "dropout": 0.1,
       "lr": 0.001,
-      "epochs": 55,
-      "val_MAE": 1.2913598897189864
+      "epochs": 44,
+      "val_MAE": 1.3255215456462737
     },
-    "ensemble_catboost_weight": 0.30000000000000004
+    "ensemble_catboost_weight": 0.4
   },
   "validation": {
     "catboost_pace": {
       "laps": {
-        "MAE_seconds": 1.391277242879169,
-        "RMSE_seconds": 1.7857709683210476,
-        "MAPE": 0.01650951621461304,
-        "R2": 0.966737545940376
+        "MAE_seconds": 1.4376722448788757,
+        "RMSE_seconds": 1.849405913950062,
+        "MAPE": 0.017198920145040285,
+        "R2": 0.9643249466238079
       },
       "MAE_unseen_circuits": null,
-      "MAE_seen_circuits": 1.391277242879169,
+      "MAE_seen_circuits": 1.4376722448788757,
       "ranking": {
         "Sessions": 87,
-        "MeanSpearman": 0.6181520288565839,
+        "MeanSpearman": 0.6065285033311765,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.8841087935942213,
-        "FastestDriverHitRate": 0.2413793103448276,
-        "MeanTop3Overlap": 0.586206896551724,
-        "BestLapMAE_seconds": 1.5058059712767575
+        "MeanPositionError": 2.9127629931088888,
+        "FastestDriverHitRate": 0.27586206896551724,
+        "MeanTop3Overlap": 0.582375478927203,
+        "BestLapMAE_seconds": 1.5548145456751252
       }
     },
     "nn_embeddings_pace": {
       "laps": {
-        "MAE_seconds": 1.2913598897189864,
-        "RMSE_seconds": 1.8904460424667338,
-        "MAPE": 0.015000820693154832,
-        "R2": 0.9627238248664708
+        "MAE_seconds": 1.3255215456462737,
+        "RMSE_seconds": 1.8621828834483256,
+        "MAPE": 0.01547444574778521,
+        "R2": 0.9638303081873438
       },
       "MAE_unseen_circuits": null,
-      "MAE_seen_circuits": 1.2913598897189864,
+      "MAE_seen_circuits": 1.3255215456462737,
       "ranking": {
         "Sessions": 87,
-        "MeanSpearman": 0.42241443942804235,
+        "MeanSpearman": 0.4938102537509837,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 3.618318548664444,
-        "FastestDriverHitRate": 0.20689655172413793,
-        "MeanTop3Overlap": 0.4942528735632183,
-        "BestLapMAE_seconds": 1.371937856852936
+        "MeanPositionError": 3.328426493062983,
+        "FastestDriverHitRate": 0.21839080459770116,
+        "MeanTop3Overlap": 0.5172413793103449,
+        "BestLapMAE_seconds": 1.362647716727015
       }
     }
   },
   "test": {
     "catboost_pace": {
       "laps": {
-        "MAE_seconds": 3.1356501014348575,
-        "RMSE_seconds": 3.525338120054526,
-        "MAPE": 0.03636962513888386,
-        "R2": 0.8875366961238407
+        "MAE_seconds": 2.9940090590737323,
+        "RMSE_seconds": 3.42339565226168,
+        "MAPE": 0.034740508378289146,
+        "R2": 0.891462886480966
       },
-      "MAE_unseen_circuits": 6.030912639950615,
-      "MAE_seen_circuits": 2.9012925002779757,
+      "MAE_unseen_circuits": 5.649584947107971,
+      "MAE_seen_circuits": 2.7992264996324963,
       "ranking": {
-        "Sessions": 72,
-        "MeanSpearman": 0.7389679293991597,
+        "Sessions": 78,
+        "MeanSpearman": 0.7240634804835501,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.2505318298903827,
-        "FastestDriverHitRate": 0.2361111111111111,
-        "MeanTop3Overlap": 0.4861111111111111,
-        "BestLapMAE_seconds": 2.841226659376643
+        "MeanPositionError": 2.359475806844228,
+        "FastestDriverHitRate": 0.1794871794871795,
+        "MeanTop3Overlap": 0.4273504273504273,
+        "BestLapMAE_seconds": 2.6705169180714923
       }
     },
     "nn_embeddings_pace": {
       "laps": {
-        "MAE_seconds": 3.795484408336019,
-        "RMSE_seconds": 4.259041202844721,
-        "MAPE": 0.04418725154772304,
-        "R2": 0.8358529936396699
+        "MAE_seconds": 3.898140041831798,
+        "RMSE_seconds": 4.270023088083556,
+        "MAPE": 0.04522207628313229,
+        "R2": 0.8311408788582336
       },
-      "MAE_unseen_circuits": 5.883514240454444,
-      "MAE_seen_circuits": 3.6264684189086345,
+      "MAE_unseen_circuits": 5.970333825004764,
+      "MAE_seen_circuits": 3.7461476960045332,
       "ranking": {
-        "Sessions": 72,
-        "MeanSpearman": 0.5354229182718142,
+        "Sessions": 78,
+        "MeanSpearman": 0.4274786694816324,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 3.3177349095096127,
-        "FastestDriverHitRate": 0.1111111111111111,
-        "MeanTop3Overlap": 0.34259259259259256,
-        "BestLapMAE_seconds": 3.540195453486301
+        "MeanPositionError": 3.712045328395948,
+        "FastestDriverHitRate": 0.1282051282051282,
+        "MeanTop3Overlap": 0.32478632478632474,
+        "BestLapMAE_seconds": 3.616059498870069
       }
     },
     "ensemble": {
       "laps": {
-        "MAE_seconds": 3.551266642701501,
-        "RMSE_seconds": 3.9949688480710495,
-        "MAPE": 0.04134523985578881,
-        "R2": 0.8555770945196741
+        "MAE_seconds": 3.482591518267143,
+        "RMSE_seconds": 3.8781427491847893,
+        "MAPE": 0.040453666075616845,
+        "R2": 0.8607126551739234
       },
-      "MAE_unseen_circuits": 5.312297916056397,
-      "MAE_seen_circuits": 3.408719616552613,
+      "MAE_unseen_circuits": 5.0643118164448735,
+      "MAE_seen_circuits": 3.36657467635069,
       "ranking": {
-        "Sessions": 72,
-        "MeanSpearman": 0.6519036630018428,
+        "Sessions": 78,
+        "MeanSpearman": 0.6146898354706737,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.8162345115921616,
-        "FastestDriverHitRate": 0.1527777777777778,
-        "MeanTop3Overlap": 0.3935185185185185,
-        "BestLapMAE_seconds": 3.2701297731486005
+        "MeanPositionError": 2.9119735778211004,
+        "FastestDriverHitRate": 0.16666666666666666,
+        "MeanTop3Overlap": 0.4059829059829059,
+        "BestLapMAE_seconds": 3.179038617913309
       }
     }
   }

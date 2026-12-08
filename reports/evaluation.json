@@ -1,6 +1,6 @@
 {
-  "dataset": "C:\\Users\\PC\\Desktop\\f1_py\\dataset\\QualiData_2026_cleaned.csv",
-  "dataset_sha1_prefix": "8668ce585f",
+  "dataset": "dataset\\QualiData_2026.csv",
+  "dataset_sha1_prefix": "820378ba6f",
   "split": {
     "train_years": [
       2018,
@@ -23,181 +23,181 @@
     ]
   },
   "best_hyperparameters": {
-    "units1": 160,
-    "units2": 64,
-    "dropout": 0.25,
+    "units1": 224,
+    "units2": 160,
+    "dropout": 0.2,
     "reg_type": "l1",
-    "reg_factor": 0.00018704656029838528,
-    "learning_rate": 0.0005,
-    "activation": "relu",
+    "reg_factor": 0.00032906633933568047,
+    "learning_rate": 0.003,
+    "activation": "swish",
     "batch_norm": true
   },
-  "best_epoch": 41,
-  "native_catboost_iterations": 204,
+  "best_epoch": 19,
+  "native_catboost_iterations": 279,
   "test_actual_weather": {
     "neural_network": {
       "laps": {
-        "MAE_seconds": 3.7698390868647835,
-        "RMSE_seconds": 5.099192654842028,
-        "MAPE": 0.04318016958828478,
-        "R2": 0.7408293823399884
+        "MAE_seconds": 3.88493991700255,
+        "RMSE_seconds": 5.160116742744437,
+        "MAPE": 0.04352032665877449,
+        "R2": 0.7534056438943277
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.5292720994038279,
+        "Sessions": 78,
+        "MeanSpearman": 0.597482382805268,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.931003754372563,
-        "FastestDriverHitRate": 0.16666666666666666,
-        "MeanTop3Overlap": 0.34444444444444444,
-        "BestLapMAE_seconds": 3.620863465549658
+        "MeanPositionError": 3.0809448198573586,
+        "FastestDriverHitRate": 0.14102564102564102,
+        "MeanTop3Overlap": 0.34188034188034183,
+        "BestLapMAE_seconds": 3.551029396558857
       }
     },
     "catboost_processed": {
       "laps": {
-        "MAE_seconds": 3.325925257124188,
-        "RMSE_seconds": 4.7592235212856115,
-        "MAPE": 0.03742932300312432,
-        "R2": 0.7742357732784935
+        "MAE_seconds": 3.9637326489529063,
+        "RMSE_seconds": 8.366982714304129,
+        "MAPE": 0.042004598987075946,
+        "R2": 0.3516614855593897
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.6776741711246058,
+        "Sessions": 78,
+        "MeanSpearman": 0.7305595120341177,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.5433195371450013,
-        "FastestDriverHitRate": 0.26666666666666666,
-        "MeanTop3Overlap": 0.4166666666666667,
-        "BestLapMAE_seconds": 3.7896528717381606
+        "MeanPositionError": 2.376327737879596,
+        "FastestDriverHitRate": 0.21794871794871795,
+        "MeanTop3Overlap": 0.4487179487179489,
+        "BestLapMAE_seconds": 3.8668980807492566
       }
     },
     "catboost_native": {
       "laps": {
-        "MAE_seconds": 2.1531454964932166,
-        "RMSE_seconds": 2.840687912454165,
-        "MAPE": 0.02449136123226288,
-        "R2": 0.919567796029852
+        "MAE_seconds": 2.0308930436384323,
+        "RMSE_seconds": 2.8589926016094984,
+        "MAPE": 0.022798225601483417,
+        "R2": 0.9243010002364036
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.6617496033636777,
+        "Sessions": 78,
+        "MeanSpearman": 0.6844512899082409,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.5336412536838235,
-        "FastestDriverHitRate": 0.23333333333333334,
-        "MeanTop3Overlap": 0.43333333333333335,
-        "BestLapMAE_seconds": 2.1438800072475757
+        "MeanPositionError": 2.613751841983266,
+        "FastestDriverHitRate": 0.20512820512820512,
+        "MeanTop3Overlap": 0.4102564102564102,
+        "BestLapMAE_seconds": 1.8219395096100623
       }
     },
     "median_baseline": {
       "laps": {
-        "MAE_seconds": 2.808063148788927,
-        "RMSE_seconds": 4.444044703288546,
-        "MAPE": 0.03204622750725296,
-        "R2": 0.8031480322064584
+        "MAE_seconds": 2.6953851867572163,
+        "RMSE_seconds": 4.111328577841814,
+        "MAPE": 0.030843570324335313,
+        "R2": 0.8434588744582895
       },
       "ranking": {
-        "Sessions": 60,
+        "Sessions": 78,
         "MeanSpearman": NaN,
-        "SessionsWithoutSpearman": 60,
-        "MeanPositionError": 7.0147916666666665,
-        "FastestDriverHitRate": 0.16666666666666666,
-        "MeanTop3Overlap": 0.2555555555555556,
-        "BestLapMAE_seconds": 2.621645379449626
+        "SessionsWithoutSpearman": 78,
+        "MeanPositionError": 7.287019230769231,
+        "FastestDriverHitRate": 0.15384615384615385,
+        "MeanTop3Overlap": 0.22649572649572647,
+        "BestLapMAE_seconds": 2.4639853544932886
       }
     }
   },
   "test_predicted_tracktemp_other_weather_actual": {
     "neural_network": {
       "laps": {
-        "MAE_seconds": 3.764342906665912,
-        "RMSE_seconds": 5.085797383657821,
-        "MAPE": 0.04312852022495582,
-        "R2": 0.7421892449769585
+        "MAE_seconds": 3.862806854222141,
+        "RMSE_seconds": 5.125018393691258,
+        "MAPE": 0.043278382145817126,
+        "R2": 0.7567488316613632
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.5239274695103114,
+        "Sessions": 78,
+        "MeanSpearman": 0.5982079223903445,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.9319555340743424,
-        "FastestDriverHitRate": 0.15,
-        "MeanTop3Overlap": 0.34444444444444444,
-        "BestLapMAE_seconds": 3.615478575066943
+        "MeanPositionError": 3.0637119710068625,
+        "FastestDriverHitRate": 0.14102564102564102,
+        "MeanTop3Overlap": 0.3547008547008546,
+        "BestLapMAE_seconds": 3.526295573003066
       }
     },
     "catboost_processed": {
       "laps": {
-        "MAE_seconds": 3.047614724342038,
-        "RMSE_seconds": 4.469540728915137,
-        "MAPE": 0.03451807349665531,
-        "R2": 0.8008828254884268
+        "MAE_seconds": 3.8320823650255997,
+        "RMSE_seconds": 8.385923529538383,
+        "MAPE": 0.0405542075996383,
+        "R2": 0.3487228014562602
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.6979495139005188,
+        "Sessions": 78,
+        "MeanSpearman": 0.7242293566377398,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.421765155424211,
-        "FastestDriverHitRate": 0.25,
-        "MeanTop3Overlap": 0.45000000000000007,
-        "BestLapMAE_seconds": 3.423400594305614
+        "MeanPositionError": 2.3917407361873306,
+        "FastestDriverHitRate": 0.19230769230769232,
+        "MeanTop3Overlap": 0.435897435897436,
+        "BestLapMAE_seconds": 3.763529991851286
       }
     },
     "catboost_native": {
       "laps": {
-        "MAE_seconds": 2.117126187315626,
-        "RMSE_seconds": 2.7699236090249593,
-        "MAPE": 0.0241960416112456,
-        "R2": 0.9235251724151401
+        "MAE_seconds": 2.019443184752172,
+        "RMSE_seconds": 2.813681525362759,
+        "MAPE": 0.022698356402805018,
+        "R2": 0.9266814350416971
       },
       "ranking": {
-        "Sessions": 60,
-        "MeanSpearman": 0.6845195405254351,
+        "Sessions": 78,
+        "MeanSpearman": 0.6804075484200561,
         "SessionsWithoutSpearman": 0,
-        "MeanPositionError": 2.3466436190371947,
-        "FastestDriverHitRate": 0.23333333333333334,
-        "MeanTop3Overlap": 0.46111111111111114,
-        "BestLapMAE_seconds": 2.11350226549314
+        "MeanPositionError": 2.6178604526708247,
+        "FastestDriverHitRate": 0.15384615384615385,
+        "MeanTop3Overlap": 0.4273504273504273,
+        "BestLapMAE_seconds": 1.7949298783324241
       }
     }
   },
   "weather_models": {
     "AirTemp": {
       "validation": {
-        "MAE_seconds": 2.035124408326334,
-        "RMSE_seconds": 2.7265427473361306,
-        "MAPE": 0.09079976350638563,
-        "R2": 0.5946633181877192
+        "MAE_seconds": 2.6192983458783075,
+        "RMSE_seconds": 3.446475381221526,
+        "MAPE": 0.11506731981477997,
+        "R2": 0.3600515543166094
       },
       "test": {
-        "MAE_seconds": 1.909804744674731,
-        "RMSE_seconds": 2.327452411390288,
-        "MAPE": 0.0819487733052723,
-        "R2": 0.8543546116677131
+        "MAE_seconds": 2.7640212219104097,
+        "RMSE_seconds": 3.430595681697826,
+        "MAPE": 0.12175039767391965,
+        "R2": 0.6896061784669947
       }
     },
     "TrackTemp": {
       "validation": {
-        "MAE_seconds": 3.579519507240071,
-        "RMSE_seconds": 4.594052843320468,
-        "MAPE": 0.09911846100064611,
-        "R2": 0.5060043033743509
+        "MAE_seconds": 3.679040490947519,
+        "RMSE_seconds": 4.580724358549059,
+        "MAPE": 0.1017541043863313,
+        "R2": 0.521267158674104
       },
       "test": {
-        "MAE_seconds": 5.601617332961647,
-        "RMSE_seconds": 6.935541639912598,
-        "MAPE": 0.13874663709096136,
-        "R2": 0.4433354800922933
+        "MAE_seconds": 4.801534155763252,
+        "RMSE_seconds": 6.374337412896092,
+        "MAPE": 0.12293479723246536,
+        "R2": 0.5828301180329287
       }
     },
     "Pressure": {
       "validation": {
-        "MAE_seconds": 13.02548968615347,
-        "RMSE_seconds": 22.07877498116452,
-        "MAPE": 0.013392353981286772,
-        "R2": 0.8095629278324722
+        "MAE_seconds": 10.153510103302658,
+        "RMSE_seconds": 18.070221177920253,
+        "MAPE": 0.010813721778659403,
+        "R2": 0.8713462285642801
       },
       "test": {
-        "MAE_seconds": 27.906238696678273,
-        "RMSE_seconds": 72.78627737879064,
-        "MAPE": 0.028734068832119933,
-        "R2": -8.21607762161024
+        "MAE_seconds": 11.961307022645137,
+        "RMSE_seconds": 17.503135967047555,
+        "MAPE": 0.01239198296502851,
+        "R2": 0.8752185633623724
       }
     }
   },

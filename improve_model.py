@@ -94,6 +94,7 @@ def tune_catboost(train, val):
 # ---------- Neural network with entity embeddings ----------
 class EmbeddingNet:
     def __init__(self, units=(256, 128), dropout=0.2, lr=1e-3, epochs=300):
+        self.reseed = True
         self.units, self.dropout, self.lr, self.epochs = units, dropout, lr, epochs
 
     def _inputs(self, frame):
@@ -133,7 +134,8 @@ class EmbeddingNet:
         return model
 
     def fit(self, train, val=None, epochs=None):
-        set_seed()
+        if self.reseed:
+            set_seed()
         self.x_scaler = RobustScaler().fit(train[NUMERIC_FEATURES].astype(float))
         self.y_scaler = RobustScaler().fit(to_pace(train).reshape(-1, 1))
         self.model = self._build(train)
@@ -279,6 +281,7 @@ class EnsembleNet:
         for seed in self.seeds:
             tf.keras.utils.set_random_seed(seed)
             net = EmbeddingNet(**self.params)
+            net.reseed = False
             net.fit(frame, epochs=epochs or self.epochs)
             self.nets.append(net)
         return self
@@ -299,6 +302,7 @@ def compare_ensemble(past, current, size=5, repeats=3, n_folds=6):
         def make_single(seed=100 + r):
             tf.keras.utils.set_random_seed(seed)
             net = EmbeddingNet(units=(128, 64), dropout=0.1, lr=1e-3)
+            net.reseed = False
             net.epochs = 32
             return net
 
